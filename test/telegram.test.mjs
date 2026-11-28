@@ -91,8 +91,8 @@ test('telegramText: Rückblick-Links zeigen auf die Fund-Seiten, unbekannte auf 
 
 test('telegram: Querverweis „Auch bei Telegram“ wird im Telegram-Post zu „Auch bei WhatsApp“ (Mo 28.11.2026)', async () => {
   const { telegramText } = await import('../werkzeug/telegram.mjs');
-  const p = { quer_whatsapp: 'Auch bei Telegram: t.me/papillionsfund', quer_telegram: 'Auch bei WhatsApp: https://whatsapp.com/channel/x' };
-  const t = telegramText('A\n\nAuch bei Telegram: t.me/papillionsfund\n\nB', () => 'https://schmetterlingsfutter.de/funde/', p);
-  assert.ok(t.includes('Auch bei WhatsApp: https://whatsapp.com/channel/x') && !t.includes('t.me/papillionsfund'));
+  const p = { quer_whatsapp: 'Auch bei Telegram: t.me/papillonsfund', quer_telegram: 'Auch bei WhatsApp: https://whatsapp.com/channel/x' };
+  const t = telegramText('A\n\nAuch bei Telegram: t.me/papillonsfund\n\nB', () => 'https://schmetterlingsfutter.de/funde/', p);
+  assert.ok(t.includes('Auch bei WhatsApp: https://whatsapp.com/channel/x') && !t.includes('t.me/papillonsfund'));
   assert.equal(telegramText('A', () => '', {}), 'A');
 });
