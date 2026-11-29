@@ -19,6 +19,11 @@
       "datum": "2026-11-28",
       "message_id": 6,
       "zeit": "2026-11-28T06:38:48.408Z"
+    },
+    {
+      "datum": "2026-11-29",
+      "message_id": 7,
+      "zeit": "2026-11-29T06:35:59.971Z"
     }
   ],
   "letzter_fehler": null

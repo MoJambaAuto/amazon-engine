@@ -109,5 +109,12 @@
     "ton": "begeistert",
     "format": "mini-geschichte",
     "fassung": 0
+  },
+  "2026-12-12": {
+    "art": "fund",
+    "fund": "f-0006",
+    "ton": "pruefend",
+    "format": "papillon-spricht",
+    "fassung": 0
   }
 }

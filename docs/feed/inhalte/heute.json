@@ -1,27 +1,28 @@
 {
-  "erzeugt": "2026-11-28T12:53:10.858Z",
-  "datum": "2026-11-28",
+  "erzeugt": "2026-11-29T06:35:59.893Z",
+  "datum": "2026-11-29",
   "anlaesse": [
+    "advent",
     "wichteln",
     "herbst"
   ],
   "frage": {
-    "id": "fr-0061",
-    "t": "Wenn du ein Tier wärst: welches?"
+    "id": "fr-0094",
+    "t": "Welcher Weihnachtsduft bedeutet für dich Zuhause?"
   },
   "piek": {
-    "id": "pk-0021",
-    "c": "unaufgefordert",
-    "t": "Bring heute den Müll raus, bevor jemand fragt."
+    "id": "pk-0068",
+    "c": "neu",
+    "t": "Schaut heute zusammen euren Lieblings-Weihnachtsfilm. Mit Decke."
   },
   "wissen": {
-    "id": "wi-0038",
-    "t": "Die Raupen des Ameisenbläulings tarnen sich mit einem Duft und bestechen Ameisen mit Honigdrüsen."
+    "id": "wi-0025",
+    "t": "Ob ein Landkärtchen in Frühlings- oder Sommerfarben schlüpft, entscheidet vor allem die Tageslänge während der Puppenruhe."
   },
   "quiz": {
-    "id": "qz-0008",
-    "w": 0,
-    "s": "Beim Landkärtchen sehen Männchen und Weibchen völlig verschieden aus.",
-    "x": "Sie sehen gleich aus. Verschieden sind die Frühjahrs- und die Sommergeneration."
+    "id": "qz-0015",
+    "w": 1,
+    "s": "Der Ameisenbläuling schlüpft im Nest von Ameisen.",
+    "x": "Seine Raupe lässt sich von Ameisen hineintragen und verpuppt sich dort."
   }
 }

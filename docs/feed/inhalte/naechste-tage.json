@@ -1,32 +1,6 @@
 {
-  "erzeugt": "2026-11-28T12:53:10.858Z",
+  "erzeugt": "2026-11-29T06:35:59.893Z",
   "tage": [
-    {
-      "datum": "2026-11-28",
-      "anlaesse": [
-        "wichteln",
-        "herbst"
-      ],
-      "frage": {
-        "id": "fr-0061",
-        "t": "Wenn du ein Tier wärst: welches?"
-      },
-      "piek": {
-        "id": "pk-0021",
-        "c": "unaufgefordert",
-        "t": "Bring heute den Müll raus, bevor jemand fragt."
-      },
-      "wissen": {
-        "id": "wi-0038",
-        "t": "Die Raupen des Ameisenbläulings tarnen sich mit einem Duft und bestechen Ameisen mit Honigdrüsen."
-      },
-      "quiz": {
-        "id": "qz-0008",
-        "w": 0,
-        "s": "Beim Landkärtchen sehen Männchen und Weibchen völlig verschieden aus.",
-        "x": "Sie sehen gleich aus. Verschieden sind die Frühjahrs- und die Sommergeneration."
-      }
-    },
     {
       "datum": "2026-11-29",
       "anlaesse": [
@@ -376,6 +350,33 @@
         "w": 1,
         "s": "Taubenschwänzchen wurden schon auf Alpengletschern beobachtet.",
         "x": "In bis zu 2.500 Metern Höhe."
+      }
+    },
+    {
+      "datum": "2026-12-12",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0051",
+        "t": "Was ist dir in einer Beziehung am wichtigsten?"
+      },
+      "piek": {
+        "id": "pk-0056",
+        "c": "neu",
+        "t": "Kocht heute zusammen – jeder sucht eine Zutat aus, die andere bestimmt den Rest."
+      },
+      "wissen": {
+        "id": "wi-0007",
+        "t": "Schmetterlinge bestäuben Wild- und Kulturpflanzen und sind Futter für Vögel und Fledermäuse."
+      },
+      "quiz": {
+        "id": "qz-0002",
+        "w": 0,
+        "s": "Das Taubenschwänzchen ist ein kleiner Kolibri.",
+        "x": "Es ist ein Schmetterling aus der Familie der Schwärmer."
       }
     }
   ]
