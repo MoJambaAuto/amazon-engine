@@ -2788,5 +2788,1083 @@
       "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)",
       "hinweis": "UNSICHER: Damenmodell. Der Text richtet sich an alle."
     }
+  },
+  {
+    "id": "f-0031",
+    "titel": "Handschuh für zwei zum Händchenhalten",
+    "gattung": "paar-handschuh",
+    "suchbegriff": "Partnerhandschuhe Händchenhalten",
+    "haendler": "amazon",
+    "asin": "B0G936F8Y5",
+    "kategorie": "bekleidung",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "weihnachten",
+      "winter",
+      "valentinstag"
+    ],
+    "zielgruppe": [
+      "sie",
+      "er"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "In der Mitte ein großer Handschuh für zwei Hände. So geht Händchenhalten im Winter ohne kalte Finger.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Handschuh, in dem zwei Hände Platz haben.",
+      "k2": "Verbindet Winterkleidung mit Händchenhalten.",
+      "k3": "Die zwei Hände im selben Handschuh sieht man sofort.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Passt gut unter den Weihnachtsbaum für den Schatz.",
+      "k6": "Paare zeigen das gern herum.",
+      "n1": "Passt zu Weihnachten und Winter.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "OpenRush: rund 480 Suchen im Monat im Jahresmittel, nur im November und Dezember darüber.",
+      "p3": "Für sie und für ihn."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 65
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Handschuh für zwei: Händchenhalten im Winter",
+        "p": "In der Mitte ein großer Handschuh für zwei Hände. So geht Händchenhalten im Winter ohne kalte Finger. Für den Spaziergang über den Weihnachtsmarkt. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "frage",
+          "ton": "begeistert",
+          "text": "Ein Handschuh, in dem zwei Hände Platz haben. Händchenhalten im Winter, ohne kalte Finger. Mit wem würdest du dir den teilen?"
+        },
+        {
+          "format": "steckbrief",
+          "ton": "trocken",
+          "text": "Name: Handschuh für zwei.\nBesonderheit: zwei Hände, ein Handschuh.\nGeeignet für: Paare, die beim Spaziergang nicht loslassen wollen."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "absurd",
+          "text": "Ich habe Flügel und keine Hände. Trotzdem habe ich heute einen Handschuh für zwei gesehen und sofort beschlossen: Ich, Papillon, will einen für meine zwei Flügel."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein Handschuh, zwei Hände. Händchenhalten im Winter ohne kalte Finger.",
+          "hashtags": "#funddestages #geschenkidee #gibteswirklich"
+        },
+        {
+          "text": "Händchenhalten, auch wenn es friert: In diesem Handschuh ist Platz für zwei. Wem würdest du ihn schenken?",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "Partnerhandschuhe für Zwei Pärchen Handschuhe Winterhandschuhe …",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0G4PRBP7N",
+        "B0FYNVPSHZ"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Titel nur gekürzt in der Suche gesehen; vermutlich Set aus drei Teilen (zwei einzelne, ein gemeinsamer)."
+    }
+  },
+  {
+    "id": "f-0032",
+    "titel": "Rentier-Kostüm fürs Auto",
+    "gattung": "auto-deko",
+    "suchbegriff": "Rentier Auto Set Geweih Nase",
+    "haendler": "amazon",
+    "asin": "B0CKN1LM9F",
+    "kategorie": "auto",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "weihnachten",
+      "wichteln"
+    ],
+    "zielgruppe": [
+      "familie",
+      "er",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Zwei Geweihe für die Fenster, eine rote Nase für vorne. Ab jetzt fährt das Auto als Rentier.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Geweih und Nase machen aus dem Auto ein Rentier.",
+      "k2": "Verbindet Auto und Rentier.",
+      "k3": "Auf der Straße sieht man es sofort.",
+      "k4": "Steht nicht im Supermarktregal.",
+      "k5": "Lässt sich gut einpacken und überreichen.",
+      "k6": "Wer so ein Auto sieht, erzählt davon.",
+      "n1": "Passt zu Weihnachten.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "OpenRush: rund 140 Suchen im Monat in Deutschland, also unter 1.000.",
+      "p3": "Für Familien und für Autofahrer jeder Art."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 22,
+      "grund": 62
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Rentier-Kostüm fürs Auto: Geweih und rote Nase",
+        "p": "Zwei Geweihe für die Fenster, eine rote Nase für vorne. Ab jetzt fährt das Auto als Rentier – zumindest bis Neujahr. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "mini-geschichte",
+          "ton": "begeistert",
+          "text": "Stau vor dem Einkaufszentrum, alle schauen genervt. Dann rollt ein Auto mit Geweih an den Fenstern und roter Nase vorne vorbei, und plötzlich lächeln alle."
+        },
+        {
+          "format": "urteil",
+          "ton": "pruefend",
+          "text": "Prüfpunkt: Geweih an beiden Fenstern, rote Nase vorne. Ergebnis: Das Fahrzeug ist ab sofort ein Rentier. Braucht das jemand? Jeder, der im Dezember im Stau steht."
+        },
+        {
+          "format": "frage",
+          "ton": "trocken",
+          "text": "Zwei Geweihe, eine rote Nase, ein ganz normales Auto. Wer in deiner Familie würde damit zur Weihnachtsfeier fahren?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Geweih an die Fenster, rote Nase nach vorne. Das Auto fährt ab heute als Rentier.",
+          "hashtags": "#funddestages #kurios #gibteswirklich"
+        },
+        {
+          "text": "Ein Rentier-Kostüm, aber fürs Auto. Wer traut sich damit zur Weihnachtsfeier?",
+          "hashtags": "#funddestages #wichtelgeschenk #lustigegeschenke"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "Rentier Auto Set, Rentier Auto Deko Weihnachten mit Geweih und Nase",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0DGXFQT87",
+        "B0FMF1YPRH"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0033",
+    "titel": "Eiskratzer mit eingebautem Handschuh",
+    "gattung": "eiskratzer",
+    "suchbegriff": "Eiskratzer mit Handschuh gefüttert",
+    "haendler": "amazon",
+    "asin": "B01NAG8IPA",
+    "kategorie": "auto",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "winter",
+      "wichteln"
+    ],
+    "zielgruppe": [
+      "kollegen",
+      "er",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Eiskratzer, an dem gleich ein gefütterter Handschuh hängt. Die Scheibe wird frei, die Hand bleibt warm.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": false,
+      "k5": true,
+      "k6": false,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Eiskratzer mit Handschuh dran.",
+      "k2": "Verbindet Werkzeug und Handschuh.",
+      "k3": "Der Handschuh am Kratzer ist sofort zu sehen.",
+      "k4": "Gibt es im Winter oft auch im Supermarkt.",
+      "k5": "Ein nützliches kleines Wichtelgeschenk.",
+      "k6": "Eher praktisch als zum Weitererzählen.",
+      "n1": "Passt zum Winter und zum Wichteln.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "OpenRush: rund 480 Suchen im Monat im Jahresmittel, nur im Winter darüber.",
+      "p3": "Für Kollegen und jeden mit Auto."
+    },
+    "score": {
+      "kurios": 20,
+      "nachfrage": 10,
+      "kauf": 22,
+      "grund": 52
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Eiskratzer mit Handschuh: warme Hand am Morgen",
+        "p": "Ein Eiskratzer, an dem gleich ein gefütterter Handschuh hängt. Die Scheibe wird frei, die Hand bleibt warm. Ein kleines Wichtelgeschenk für alle, die morgens kratzen müssen. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "urteil",
+          "ton": "trocken",
+          "text": "Ein Eiskratzer mit gefüttertem Handschuh dran. Braucht das jemand? Jeder, der um sieben Uhr morgens vor einer vereisten Scheibe steht."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "absurd",
+          "text": "Minus fünf Grad, die Scheibe ist zu. Die Hand im Handschuh am Eiskratzer bleibt warm und fragt sich, warum der Rest des Körpers keinen hat."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Ich, Papillon, mag keine Kälte. Deshalb finde ich diesen Eiskratzer mit eingebautem Handschuh großartig: Scheibe frei, Hand warm."
+        }
+      ],
+      "social": [
+        {
+          "text": "Eiskratzer und Handschuh in einem. Die Scheibe wird frei, die Hand bleibt warm.",
+          "hashtags": "#funddestages #wichteln #geschenkidee"
+        },
+        {
+          "text": "Morgens kratzen, ohne kalte Finger: Am Eiskratzer hängt gleich ein Handschuh. Wer bekommt den bei euch?",
+          "hashtags": "#funddestages #wichtelgeschenk #geschenkidee"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "AUPROTEC Eiskratzer mit Handschuh gefüttert/ …",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B089M873GL",
+        "B0DH8G47HD"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0034",
+    "titel": "Hängematte für die Füße unterm Schreibtisch",
+    "gattung": "buero-fuesse",
+    "suchbegriff": "Fußhängematte Schreibtisch",
+    "haendler": "amazon",
+    "asin": "B07BMRXQGN",
+    "kategorie": "buero",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "wichteln",
+      "weihnachten"
+    ],
+    "zielgruppe": [
+      "kollegen",
+      "er",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine kleine Hängematte, die man unter den Schreibtisch hängt. Für die Füße, nicht für den Rest.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Eine Hängematte für die Füße unter dem Tisch.",
+      "k2": "Verbindet Urlaub mit Büro.",
+      "k3": "Füße in der Hängematte sieht man sofort.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Klassisches Wichtelgeschenk fürs Büro.",
+      "k6": "Kollegen erzählen davon weiter.",
+      "n1": "Passt zum Wichteln.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "OpenRush: rund 140 Suchen im Monat in Deutschland, also unter 1.000.",
+      "p3": "Für Kollegen und alle am Schreibtisch."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 19,
+      "grund": 59
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Hängematte unterm Schreibtisch: Urlaub für die Füße",
+        "p": "Eine kleine Hängematte, die man unter den Schreibtisch hängt. Für die Füße, nicht für den Rest. Der Kopf arbeitet weiter, die Füße sind schon im Urlaub. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "begeistert",
+          "text": "Name: Hängematte für die Füße.\nBesonderheit: hängt unter dem Schreibtisch.\nGeeignet für: alle, deren Füße schon im Urlaub sind."
+        },
+        {
+          "format": "urteil",
+          "ton": "absurd",
+          "text": "Unter dem Schreibtisch hängt jetzt eine kleine Hängematte. Braucht das jemand? Die Füße sagen ja. Der Chef hat noch nicht geantwortet."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "pruefend",
+          "text": "Testlauf im Büro: Montag, neun Uhr, Füße in die Hängematte unterm Tisch. Ergebnis nach einer Stunde: Arbeit erledigt, Füße entspannt, Kollegen neidisch."
+        }
+      ],
+      "social": [
+        {
+          "text": "Eine Hängematte unter dem Schreibtisch. Für die Füße, nicht für den Rest.",
+          "hashtags": "#funddestages #wichteln #kurios"
+        },
+        {
+          "text": "Der Kopf arbeitet, die Füße liegen in der Hängematte. Wer im Büro braucht das am dringendsten?",
+          "hashtags": "#funddestages #wichtelgeschenk #lustigegeschenke"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "Abree Fuß Hängematte Verstellbar Praktische Fußhängematte …",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0B93Z5QC2",
+        "B0H1FJBDDY"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0035",
+    "titel": "Seifenspender als Nase",
+    "gattung": "nasen-spender",
+    "suchbegriff": "Seifenspender Nase lustig",
+    "haendler": "amazon",
+    "asin": "B0GL21V2MZ",
+    "kategorie": "haushalt",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "wichteln",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "kollegen",
+      "er",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine Nase für die Wand, gefüllt mit Seife. Wer drückt, bekommt genau das, was er befürchtet.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Seifenspender in Form einer Nase.",
+      "k2": "Verbindet Seife und Nase.",
+      "k3": "Der Witz ist auf einen Blick klar.",
+      "k4": "Gibt es nicht in der Drogerie.",
+      "k5": "Ein typisches Wichtelgeschenk.",
+      "k6": "Gäste erzählen davon.",
+      "n1": "Passt zum Wichteln.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Kollegen und für Freunde mit Humor."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 65
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Seifenspender als Nase: drücken auf eigene Gefahr",
+        "p": "Eine Nase für die Wand, gefüllt mit Seife. Wer drückt, bekommt genau das, was er befürchtet. Hände waschen wird so zum Gesprächsthema. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "frage",
+          "ton": "absurd",
+          "text": "An der Wand hängt eine Nase. Du drückst drauf, und es kommt Seife. Wer bei dir zu Hause würde als Erster schreien?"
+        },
+        {
+          "format": "urteil",
+          "ton": "begeistert",
+          "text": "Ein Seifenspender, der aussieht wie eine Nase. Braucht das jemand? Jedes Gäste-Bad, das noch zu wenig Gesprächsstoff hat."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "pruefend",
+          "text": "Name: Seifenspender als Nase.\nBesonderheit: Seife kommt dort heraus, wo man es befürchtet.\nGeeignet für: Gäste-Bäder mit Humor."
+        }
+      ],
+      "social": [
+        {
+          "text": "Eine Nase an der Wand, gefüllt mit Seife. Wer drückt, bekommt, was er befürchtet.",
+          "hashtags": "#funddestages #lustigegeschenke #gibteswirklich"
+        },
+        {
+          "text": "Hände waschen mit einer Nase. Mutig oder zu viel?",
+          "hashtags": "#funddestages #kurios #wichteln"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "Lustiger Seifenspender mit realistischer Nase, Wandmontage …",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0G4N1TVRW",
+        "B0G433R9K4"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0036",
+    "titel": "Kuschelkissen mit Arm",
+    "gattung": "kissen-arm",
+    "suchbegriff": "Kuschelkissen mit Arm Boyfriend",
+    "haendler": "amazon",
+    "asin": "B005IF8LD0",
+    "kategorie": "haushalt",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "weihnachten",
+      "valentinstag",
+      "wichteln"
+    ],
+    "zielgruppe": [
+      "sie",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Kissen in Form eines Oberkörpers mit Arm, im Schlafanzug-Oberteil. Für Nächte, in denen der Schatz unterwegs ist.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Kissen mit Arm zum Ankuscheln.",
+      "k2": "Verbindet Kissen und Umarmung.",
+      "k3": "Der Arm am Kissen ist sofort zu sehen.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Gut als Geschenk für Fernbeziehungen.",
+      "k6": "Darüber wird gelacht und erzählt.",
+      "n1": "Passt zu Weihnachten und zum Wichteln.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Paare auf Abstand und für die Wichtelrunde."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 65
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Kuschelkissen mit Arm: Ersatz für den Schatz",
+        "p": "Ein Kissen in Form eines Oberkörpers mit Arm, im Schlafanzug-Oberteil. Für Nächte, in denen der Schatz unterwegs ist. Schnarcht nicht und klaut keine Decke. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "papillon-spricht",
+          "ton": "trocken",
+          "text": "Ich, Papillon, habe heute ein Kissen mit Arm gesehen. Es trägt ein Schlafanzug-Oberteil, schnarcht nicht und klaut keine Decke. Bessere Zeugnisse bekommt kaum jemand."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "begeistert",
+          "text": "Er ist drei Tage auf Dienstreise, sie liegt allein auf dem Sofa. Zum Glück hält das Kissen mit Arm sie fest, bis er wieder da ist."
+        },
+        {
+          "format": "frage",
+          "ton": "absurd",
+          "text": "Ein Kissen mit Arm und Schlafanzug-Oberteil. Ehrliche Frage: Würdest du es deinem Schatz schenken oder heimlich selbst behalten?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein Kissen mit Arm, im Schlafanzug-Oberteil. Für Nächte, in denen der Schatz unterwegs ist.",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        },
+        {
+          "text": "Schnarcht nicht, klaut keine Decke, hat einen Arm: dieses Kissen. Wem würdest du es schenken?",
+          "hashtags": "#funddestages #lustigegeschenke #gibteswirklich"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "infactory Kuschel-Kissen \"Boyfriend\" | Boyfriendkissen, Armkissen, …",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B079GWM71S"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Markenprodukt; der Witz hängt nicht an der Marke."
+    }
+  },
+  {
+    "id": "f-0037",
+    "titel": "Becherhalter für die Sofalehne",
+    "gattung": "sofa-helfer",
+    "suchbegriff": "Couch Becherhalter Armlehne Silikon",
+    "haendler": "amazon",
+    "asin": "B0D4KPZN3L",
+    "kategorie": "haushalt",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "weihnachten",
+      "wichteln"
+    ],
+    "zielgruppe": [
+      "familie",
+      "er",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine Ablage aus Silikon, die man über die Sofalehne legt. Tasse, Fernbedienung und Handy haben ihren festen Platz.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": false,
+      "k3": false,
+      "k4": true,
+      "k5": true,
+      "k6": false,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ablage über der Sofalehne.",
+      "k2": "Eher ein schlauer Helfer als eine verrückte Mischung.",
+      "k3": "Der Witz zeigt sich erst beim Benutzen.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Gut einzupacken.",
+      "k6": "Eher praktisch als zum Weitererzählen.",
+      "n1": "Passt zu Weihnachten und Sofa-Abenden im Winter.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Familien und jeden mit Sofa."
+    },
+    "score": {
+      "kurios": 15,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 50
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Becherhalter für die Sofalehne: alles in Griffweite",
+        "p": "Eine Ablage aus Silikon, die man über die Sofalehne legt. Tasse, Fernbedienung und Handy haben ihren festen Platz. Für Filmabende ohne Suchen. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "trocken",
+          "text": "Name: Becherhalter für die Sofalehne.\nBesonderheit: Tasse, Fernbedienung und Handy an einem Platz.\nGeeignet für: Filmabende ohne Suchen."
+        },
+        {
+          "format": "urteil",
+          "ton": "begeistert",
+          "text": "Eine Ablage aus Silikon über der Sofalehne, mit Platz für Tasse und Fernbedienung. Braucht das jemand? Alle, die beim Film schon einmal den Tee umgestoßen haben."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "pruefend",
+          "text": "Ich, Papillon, habe die Sofalehne geprüft. Befund: Tasse sicher, Fernbedienung auffindbar, Handy griffbereit. Urteil: Das Sofa ist jetzt ein Büro."
+        }
+      ],
+      "social": [
+        {
+          "text": "Über die Sofalehne gelegt, und Tasse, Fernbedienung und Handy haben ihren Platz.",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        },
+        {
+          "text": "Nie wieder die Fernbedienung suchen. Wer bei euch verliert sie am häufigsten?",
+          "hashtags": "#funddestages #wichteln #geschenkidee"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "Couch-Becherhalter, Silikon, rutschfest, auslaufsicher, Sofa-Armlehne mit Getränkehalter …",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0CWMHNM18",
+        "B0CZMSLKKR"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0038",
+    "titel": "Pizzaschneider als Fahrrad",
+    "gattung": "pizza-rad",
+    "suchbegriff": "Pizzaschneider Fahrrad",
+    "haendler": "amazon",
+    "asin": "B09PDL5XTN",
+    "kategorie": "kueche",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "wichteln",
+      "weihnachten"
+    ],
+    "zielgruppe": [
+      "familie",
+      "er",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein kleines Fahrrad, dessen Räder die Pizza schneiden. Jedes Stück wird zur Radtour.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Fahrrad, das Pizza schneidet.",
+      "k2": "Verbindet Fahrrad und Küche.",
+      "k3": "Die Fahrradform sieht man sofort.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein gutes Wichtelgeschenk.",
+      "k6": "Beim Pizzaabend wird es herumgereicht.",
+      "n1": "Passt zum Wichteln.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Familien, Radfahrer und Kollegen."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 65
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Pizzaschneider als Fahrrad: jedes Stück eine Radtour",
+        "p": "Ein kleines Fahrrad, dessen Räder die Pizza schneiden. Jedes Stück wird zur Radtour. Für Pizzaabende mit Radfahrern. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "mini-geschichte",
+          "ton": "trocken",
+          "text": "Pizzaabend, alle warten hungrig. Dann fährt ein kleines Fahrrad einmal quer über die Pizza, und jedes Stück hat seine eigene Radtour hinter sich."
+        },
+        {
+          "format": "frage",
+          "ton": "pruefend",
+          "text": "Ein Fahrrad, dessen Räder die Pizza schneiden. Prüffrage an dich: Wie viele Runden fährst du, bis die Pizza fertig geteilt ist?"
+        },
+        {
+          "format": "urteil",
+          "ton": "absurd",
+          "text": "Ein kleines Fahrrad, das Pizza schneidet. Braucht das jemand? Ja, denn nur so kommt die Pizza auf ihre tägliche Radtour."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein kleines Fahrrad, das die Pizza schneidet. Jedes Stück wird zur Radtour.",
+          "hashtags": "#funddestages #kurios #geschenkidee"
+        },
+        {
+          "text": "Pizza schneiden mit dem Fahrrad. Wer bei euch fährt die erste Runde?",
+          "hashtags": "#funddestages #wichteln #lustigegeschenke"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "huihuijia Pizzaschneider Pizzaschneider Fahrrad Pizza Rad …",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0D9MB7VQ1",
+        "B0GKN2Q5DB"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0039",
+    "titel": "Partybrillen mit der Jahreszahl 2027",
+    "gattung": "silvester-brille",
+    "suchbegriff": "Silvester Brille 2027",
+    "haendler": "amazon",
+    "asin": "B0HKD7QLMK",
+    "kategorie": "spielwaren",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "silvester"
+    ],
+    "zielgruppe": [
+      "familie",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Brillen aus Papier in bunten Formen, eine davon zeigt die 2027. Für das Silvesterfoto, über das man noch lange lacht.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": false,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Partybrillen fürs neue Jahr.",
+      "k2": "Verbindet Brille und Jahreszahl.",
+      "k3": "Die 2027 auf der Nase sieht man sofort.",
+      "k4": "Im Dezember auch in manchen Supermärkten zu finden.",
+      "k5": "Gut als Mitbringsel zur Silvesterfeier.",
+      "k6": "Die Fotos damit werden herumgeschickt.",
+      "n1": "Passt zu Silvester.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "OpenRush: rund 90 Suchen im Monat in Deutschland, also unter 1.000.",
+      "p3": "Für Familien und Feiern mit Kollegen."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 10,
+      "kauf": 19,
+      "grund": 54
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Partybrillen mit 2027: das Silvesterfoto ist gerettet",
+        "p": "Brillen aus Papier in bunten Formen, eine davon zeigt die 2027. Für das Silvesterfoto, über das man noch lange lacht. Ein Mitbringsel für die Feier. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Ich, Papillon, plane schon Silvester. Auf meiner Nase sitzt eine Brille aus Papier mit der 2027, und das Foto davon schicke ich allen."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "absurd",
+          "text": "Name: Partybrillen mit 2027.\nBesonderheit: Man sieht durch das neue Jahr hindurch.\nGeeignet für: Silvesterfotos, die bis 2028 herumgeschickt werden."
+        },
+        {
+          "format": "urteil",
+          "ton": "trocken",
+          "text": "Brillen aus Papier, eine zeigt die 2027. Braucht das jemand? Für das Silvesterfoto gilt: ohne Brille kein Foto."
+        }
+      ],
+      "social": [
+        {
+          "text": "Brillen aus Papier, eine mit der 2027. Das Silvesterfoto ist gerettet.",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        },
+        {
+          "text": "Silvester ohne Partybrille? Wer setzt bei euch die 2027 auf?",
+          "hashtags": "#funddestages #lustigegeschenke #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "18 Stück Silvester Brille 2027, Bunte Partybrillen aus Papier, 9 …",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0G1BH9P8V",
+        "B0G698ZYP1"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Set mit mehreren Brillen in neun Formen; nur eine Form zeigt die Jahreszahl."
+    }
+  },
+  {
+    "id": "f-0040",
+    "titel": "Wintermütze mit Bart",
+    "gattung": "bart-muetze",
+    "suchbegriff": "Mütze mit Bart Strickmütze",
+    "haendler": "amazon",
+    "asin": "B0B6FPKFP9",
+    "kategorie": "bekleidung",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "winter",
+      "wichteln",
+      "weihnachten"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine warme Wintermütze mit Vollbart dran. Hält das Kinn warm und macht aus jedem einen Bergsteiger.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-11-29"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Eine Mütze mit Bart dran.",
+      "k2": "Verbindet Mütze und Vollbart.",
+      "k3": "Der Bart an der Mütze ist sofort zu sehen.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein typisches Wichtelgeschenk.",
+      "k6": "Fotos damit werden geteilt.",
+      "n1": "Passt zu Winter und Wichteln.",
+      "n2": "Kein Treffer in den Trend-Signalen; die Video-Suche war ohne Guthaben nicht möglich.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für ihn, für sie und für Kollegen."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 65
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-49",
+    "texte": {
+      "web": {
+        "h": "Wintermütze mit Bart: Vollbart in einer Minute",
+        "p": "Eine warme Wintermütze mit Vollbart dran. Hält das Kinn warm und macht aus jedem einen Bergsteiger. Ein Wichtelgeschenk, das sofort getragen wird. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "pruefend",
+          "text": "Name: Wintermütze mit Bart.\nBesonderheit: Vollbart ohne Wartezeit.\nGeeignet für: Kinne, die im Winter frieren."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "absurd",
+          "text": "Ich, Papillon, hatte noch nie einen Bart. Mit dieser Wintermütze hätte ich in einer Minute einen Vollbart und sähe aus wie ein Bergsteiger mit Flügeln."
+        },
+        {
+          "format": "frage",
+          "ton": "begeistert",
+          "text": "Eine warme Mütze mit Vollbart dran. Das Kinn bleibt warm, das Gesicht wird unkenntlich. Wem in deiner Wichtelrunde würde der Bart am besten stehen?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Eine Wintermütze mit Vollbart dran. Hält das Kinn warm und macht aus jedem einen Bergsteiger.",
+          "hashtags": "#funddestages #wichtelgeschenk #lustigegeschenke"
+        },
+        {
+          "text": "Vollbart in einer Minute, dank Mütze. Wer bei euch trägt ihn zuerst?",
+          "hashtags": "#funddestages #wichteln #kurios"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-11-29",
+    "geaendert": "2026-11-29",
+    "produkt": {
+      "titel_gesehen": "GothicBride Warme Mütze Winter Lustige Mütze mit Bart Cosplay Party …",
+      "gefunden_am": "2026-11-29",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B07V4CC3Q7",
+        "B0GYQ1DG81"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Markenname im Titel; der Witz hängt nicht an der Marke."
+    }
   }
 ]

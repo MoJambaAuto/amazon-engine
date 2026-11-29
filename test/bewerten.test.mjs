@@ -6,7 +6,7 @@ import { WURZEL, lesenJson } from '../werkzeug/lib.mjs';
 import { bewerteFund, bewerteAlle, p2Punkte } from '../werkzeug/bewerten.mjs';
 
 const config = lesenJson(join(WURZEL, 'config.json'));
-const startliste = () => lesenJson(join(WURZEL, 'daten', 'funde.json'));
+const startliste = () => lesenJson(join(WURZEL, 'daten', 'funde.json')).filter((f) => f.paket === 'start');
 
 function fund(aenderung = {}, kriterien = {}) {
   return {

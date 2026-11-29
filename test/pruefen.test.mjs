@@ -139,9 +139,11 @@ test('Dubletten: id, schluessel, asin', () => {
 
 test('Startliste: 30 Funde, alle gültig', () => {
   const funde = lesenJson(join(WURZEL, 'daten', 'funde.json'));
-  assert.equal(funde.length, 30);
+  // Nur das Startpaket zählen; spätere Wochenpakete kommen dazu.
+  const start = funde.filter((f) => f.paket === 'start');
+  assert.equal(start.length, 30);
   assert.deepEqual(pruefeAlle(funde, config), []);
-  assert.equal(funde[29].id, 'f-0030');
+  assert.equal(start[29].id, 'f-0030');
 });
 
 test('lib: slug, schluessel, Datumsformate', () => {

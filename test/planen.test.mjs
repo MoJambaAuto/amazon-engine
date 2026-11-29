@@ -145,7 +145,7 @@ test('nur freigegebene Funde; ohne Kandidaten wird der Tag zur Pause; vorrat_tag
 });
 
 test('Probelauf: Startliste komplett freigegeben ergibt 14 Plan-Tage nach allen Regeln', () => {
-  const funde = bewerteAlle(lesenJson(join(WURZEL, 'daten', 'funde.json')), config, '2026-11-19').map((f) => ({ ...f, status: 'freigegeben', produkt: { ...f.produkt, ...GEPRUEFT } }));
+  const funde = bewerteAlle(lesenJson(join(WURZEL, 'daten', 'funde.json')).filter((f) => f.paket === 'start'), config, '2026-11-19').map((f) => ({ ...f, status: 'freigegeben', produkt: { ...f.produkt, ...GEPRUEFT } }));
   for (const heute of ['2026-11-19', MONTAG, '2026-11-22']) {
     const { plan, vorrat } = planen({ funde, config, heute });
     assert.equal(Object.keys(plan).length, 14, heute);

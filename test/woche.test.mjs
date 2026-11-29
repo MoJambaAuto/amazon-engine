@@ -10,7 +10,8 @@ import { pruefeAlle } from '../werkzeug/pruefen.mjs';
 import { rssLesen, anlaesseNaechste, signale } from '../werkzeug/signale.mjs';
 
 const config = lesenJson(join(WURZEL, 'config.json'));
-const startliste = () => lesenJson(join(WURZEL, 'daten', 'funde.json'));
+// Nur das Startpaket: echte Wochenpakete (z. B. KW-2026-49) dürfen die Tests nicht beeinflussen.
+const startliste = () => lesenJson(join(WURZEL, 'daten', 'funde.json')).filter((f) => f.paket === 'start');
 const testPaket = () => startliste().slice(0, 3).map((f, i) => ({ ...f, id: `f-90${i + 1}0`, titel: f.titel + ' Test ' + i, asin: `B0WOCHE00${i + 1}`, status: 'vorschlag', paket: 'KW-2026-49', freigabe: '' }));
 
 test('freigeben (AE-14): Mos Ja trägt die Sichtprüfung ein; Ausnahme bleibt Vorschlag mit Ersatz, ohne Ersatz verworfen', () => {
