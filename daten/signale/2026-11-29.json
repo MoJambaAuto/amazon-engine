@@ -1,0 +1,84 @@
+{
+  "quelle": "https://trends.google.com/trending/rss?geo=DE",
+  "abgerufen": "2026-11-29T11:34:20.339Z",
+  "eintraege": [
+    {
+      "titel": "nino de angelo florian silbereisen",
+      "datum": "Sun, 29 Nov 2026 03:20:00 -0800"
+    },
+    {
+      "titel": "bautzen",
+      "datum": "Sun, 29 Nov 2026 03:20:00 -0800"
+    },
+    {
+      "titel": "radsport",
+      "datum": "Sun, 29 Nov 2026 03:20:00 -0800"
+    },
+    {
+      "titel": "everton – liverpool",
+      "datum": "Sun, 29 Nov 2026 03:10:00 -0800"
+    },
+    {
+      "titel": "playstation 5",
+      "datum": "Sun, 29 Nov 2026 03:10:00 -0800"
+    },
+    {
+      "titel": "oranienburg",
+      "datum": "Sun, 29 Nov 2026 03:10:00 -0800"
+    },
+    {
+      "titel": "biathlon mixed-staffel",
+      "datum": "Sun, 29 Nov 2026 03:10:00 -0800"
+    },
+    {
+      "titel": "kamen",
+      "datum": "Sun, 29 Nov 2026 03:10:00 -0800"
+    },
+    {
+      "titel": "udinese – fiorentina",
+      "datum": "Sun, 29 Nov 2026 03:00:00 -0800"
+    },
+    {
+      "titel": "drei haselnüsse für aschenbrödel im tv 2026",
+      "datum": "Sun, 29 Nov 2026 03:00:00 -0800"
+    }
+  ],
+  "anlaesse_naechste_45_tage": [
+    {
+      "schluessel": "wichteln",
+      "name": "Wichteln",
+      "von": "2026-11-15",
+      "bis": "2026-12-23"
+    },
+    {
+      "schluessel": "nikolaus",
+      "name": "Nikolaus",
+      "von": "2026-11-22",
+      "bis": "2026-12-06"
+    },
+    {
+      "schluessel": "weihnachten",
+      "name": "Weihnachten",
+      "von": "2026-11-15",
+      "bis": "2026-12-24"
+    },
+    {
+      "schluessel": "silvester",
+      "name": "Silvester",
+      "von": "2026-12-10",
+      "bis": "2026-12-31"
+    },
+    {
+      "schluessel": "winter",
+      "name": "Winter",
+      "von": "2026-12-01",
+      "bis": "2027-02-28"
+    },
+    {
+      "schluessel": "karneval",
+      "name": "Karneval",
+      "von": "2027-01-10",
+      "bis": "2027-02-09"
+    }
+  ]
+}
