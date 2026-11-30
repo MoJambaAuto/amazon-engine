@@ -1,33 +1,6 @@
 {
-  "erzeugt": "2026-11-29T13:15:05.928Z",
+  "erzeugt": "2026-11-30T06:36:04.545Z",
   "tage": [
-    {
-      "datum": "2026-11-29",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "herbst"
-      ],
-      "frage": {
-        "id": "fr-0094",
-        "t": "Welcher Weihnachtsduft bedeutet für dich Zuhause?"
-      },
-      "piek": {
-        "id": "pk-0068",
-        "c": "neu",
-        "t": "Schaut heute zusammen euren Lieblings-Weihnachtsfilm. Mit Decke."
-      },
-      "wissen": {
-        "id": "wi-0025",
-        "t": "Ob ein Landkärtchen in Frühlings- oder Sommerfarben schlüpft, entscheidet vor allem die Tageslänge während der Puppenruhe."
-      },
-      "quiz": {
-        "id": "qz-0015",
-        "w": 1,
-        "s": "Der Ameisenbläuling schlüpft im Nest von Ameisen.",
-        "x": "Seine Raupe lässt sich von Ameisen hineintragen und verpuppt sich dort."
-      }
-    },
     {
       "datum": "2026-11-30",
       "anlaesse": [
@@ -377,6 +350,33 @@
         "w": 0,
         "s": "Das Taubenschwänzchen ist ein kleiner Kolibri.",
         "x": "Es ist ein Schmetterling aus der Familie der Schwärmer."
+      }
+    },
+    {
+      "datum": "2026-12-13",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0011",
+        "t": "Was ist dein liebster Platz bei uns zu Hause?"
+      },
+      "piek": {
+        "id": "pk-0005",
+        "c": "aufmerksamkeit",
+        "t": "Sag {r} heute, was dir an der letzten gemeinsamen Woche gefallen hat."
+      },
+      "wissen": {
+        "id": "wi-0042",
+        "t": "Das Tagpfauenauge ist nicht wählerisch: An mehr als 200 verschiedenen Nektarpflanzen wurde es schon beobachtet."
+      },
+      "quiz": {
+        "id": "qz-0038",
+        "w": 0,
+        "s": "Das Landkärtchen ist seit 2005 häufiger geworden.",
+        "x": "Es ist seltener geworden."
       }
     }
   ]
