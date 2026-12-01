@@ -1,33 +1,6 @@
 {
-  "erzeugt": "2026-11-30T15:14:30.405Z",
+  "erzeugt": "2026-12-01T06:35:56.572Z",
   "tage": [
-    {
-      "datum": "2026-11-30",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "herbst"
-      ],
-      "frage": {
-        "id": "fr-0017",
-        "t": "Was kann ich tun, damit dein Tag morgen leichter wird?"
-      },
-      "piek": {
-        "id": "pk-0050",
-        "c": "frage",
-        "t": "Frag {r} heute, welche Musik {r} gerade am liebsten hört – und hört sie zusammen."
-      },
-      "wissen": {
-        "id": "wi-0013",
-        "t": "Auf Alpengletschern wurden Taubenschwänzchen schon in bis zu 2.500 Metern Höhe beobachtet."
-      },
-      "quiz": {
-        "id": "qz-0001",
-        "w": 1,
-        "s": "Weltweit gibt es mehr als 100.000 Schmetterlingsarten.",
-        "x": "Bekannt sind rund 160.000 Arten."
-      }
-    },
     {
       "datum": "2026-12-01",
       "anlaesse": [
@@ -377,6 +350,33 @@
         "w": 0,
         "s": "Das Landkärtchen ist seit 2005 häufiger geworden.",
         "x": "Es ist seltener geworden."
+      }
+    },
+    {
+      "datum": "2026-12-14",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0026",
+        "t": "Welche Tradition wollen wir zusammen anfangen?"
+      },
+      "piek": {
+        "id": "pk-0008",
+        "c": "aufmerksamkeit",
+        "t": "Lächle {r} heute an, ohne Grund. Mindestens dreimal."
+      },
+      "wissen": {
+        "id": "wi-0016",
+        "t": "Das Taubenschwänzchen überwintert bei uns als einzige Schwärmer-Art als fertiger Falter – Frost verträgt es aber nicht."
+      },
+      "quiz": {
+        "id": "qz-0007",
+        "w": 1,
+        "s": "Ob ein Landkärtchen in Frühlings- oder Sommerfarben schlüpft, hängt vor allem von der Tageslänge ab.",
+        "x": "Entscheidend ist die Tageslänge während der Puppenruhe, auch die Temperatur spielt mit."
       }
     }
   ]

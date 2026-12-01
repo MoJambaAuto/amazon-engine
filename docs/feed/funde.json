@@ -1,5 +1,19 @@
 [
   {
+    "id": "f-0011",
+    "slug": "f-0011-sudoku-toilettenpapier",
+    "datum": "2026-12-01",
+    "titel": "Sudoku-Toilettenpapier",
+    "text_h": "Sudoku-Toilettenpapier: ein Rätsel pro Blatt",
+    "text_p": "Auf jedem Blatt steht ein Rätsel. Für Sitzungen, die länger dauern. Ein kleines Wichtelgeschenk mit viel Gesprächsstoff. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B00175TFU8",
+    "link": "https://www.amazon.de/dp/B00175TFU8/ref=nosim?tag=schmetterlingsfutter-21",
+    "anlaesse": [
+      "wichteln"
+    ],
+    "kategorie": "haushalt"
+  },
+  {
     "id": "f-0014",
     "slug": "f-0014-wc-nachtlicht-mit-bewegungsmelder",
     "datum": "2026-11-30",

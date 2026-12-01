@@ -119,5 +119,12 @@
   },
   "2026-12-13": {
     "art": "rueckblick"
+  },
+  "2026-12-14": {
+    "art": "fund",
+    "fund": "f-0015",
+    "ton": "trocken",
+    "format": "papillon-spricht",
+    "fassung": 0
   }
 }
