@@ -95,7 +95,7 @@ test('bauen: keine Fund-Ausgabe enthält amazon.de/s?; ungeprüfter veröffentli
     const html = readFileSync(join(docs, 'heute', 'index.html'), 'utf8');
     assert.ok(html.includes(produktLink(funde[1].asin, config.kennungen.kanal, config)));
     const s = lesenJson(join(docs, 'status.json'));
-    assert.equal(s.warten_auf_sichtpruefung, 29);
+    assert.equal(s.warten_auf_sichtpruefung, funde.filter((f) => f.status === 'freigegeben').length - 1);
     assert.deepEqual(pruefeAusgaben({ daten, docs, funde, config, heute: HEUTE }), []);
     // Pause-Tag: heute.json art pause, Kopierseite mit Verweis auf die Funde-Seite, kein Amazon-Link
     schreibenJson(join(daten, 'plan.json'), { '2026-11-26': { art: 'pause' } });

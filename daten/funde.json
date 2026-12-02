@@ -2845,7 +2845,7 @@
       "kauf": 25,
       "grund": 65
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -2880,9 +2880,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "Partnerhandschuhe für Zwei Pärchen Handschuhe Winterhandschuhe …",
       "gefunden_am": "2026-11-29",
@@ -2891,9 +2895,9 @@
         "B0G4PRBP7N",
         "B0FYNVPSHZ"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": "Titel nur gekürzt in der Suche gesehen; vermutlich Set aus drei Teilen (zwei einzelne, ein gemeinsamer)."
     }
   },
@@ -2953,7 +2957,7 @@
       "kauf": 22,
       "grund": 62
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -2988,9 +2992,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "Rentier Auto Set, Rentier Auto Deko Weihnachten mit Geweih und Nase",
       "gefunden_am": "2026-11-29",
@@ -2999,9 +3007,9 @@
         "B0DGXFQT87",
         "B0FMF1YPRH"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": ""
     }
   },
@@ -3061,7 +3069,7 @@
       "kauf": 22,
       "grund": 52
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -3096,9 +3104,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "AUPROTEC Eiskratzer mit Handschuh gefüttert/ …",
       "gefunden_am": "2026-11-29",
@@ -3107,9 +3119,9 @@
         "B089M873GL",
         "B0DH8G47HD"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": ""
     }
   },
@@ -3169,7 +3181,7 @@
       "kauf": 19,
       "grund": 59
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -3204,9 +3216,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "Abree Fuß Hängematte Verstellbar Praktische Fußhängematte …",
       "gefunden_am": "2026-11-29",
@@ -3215,9 +3231,9 @@
         "B0B93Z5QC2",
         "B0H1FJBDDY"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": ""
     }
   },
@@ -3277,7 +3293,7 @@
       "kauf": 25,
       "grund": 65
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -3312,9 +3328,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "Lustiger Seifenspender mit realistischer Nase, Wandmontage …",
       "gefunden_am": "2026-11-29",
@@ -3323,9 +3343,9 @@
         "B0G4N1TVRW",
         "B0G433R9K4"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": ""
     }
   },
@@ -3385,7 +3405,7 @@
       "kauf": 25,
       "grund": 65
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -3420,9 +3440,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "infactory Kuschel-Kissen \"Boyfriend\" | Boyfriendkissen, Armkissen, …",
       "gefunden_am": "2026-11-29",
@@ -3430,9 +3454,9 @@
       "ersatz": [
         "B079GWM71S"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": "Markenprodukt; der Witz hängt nicht an der Marke."
     }
   },
@@ -3492,7 +3516,7 @@
       "kauf": 25,
       "grund": 50
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -3527,9 +3551,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "Couch-Becherhalter, Silikon, rutschfest, auslaufsicher, Sofa-Armlehne mit Getränkehalter …",
       "gefunden_am": "2026-11-29",
@@ -3538,9 +3566,9 @@
         "B0CWMHNM18",
         "B0CZMSLKKR"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": ""
     }
   },
@@ -3600,7 +3628,7 @@
       "kauf": 25,
       "grund": 65
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -3635,9 +3663,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "huihuijia Pizzaschneider Pizzaschneider Fahrrad Pizza Rad …",
       "gefunden_am": "2026-11-29",
@@ -3646,9 +3678,9 @@
         "B0D9MB7VQ1",
         "B0GKN2Q5DB"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": ""
     }
   },
@@ -3706,7 +3738,7 @@
       "kauf": 19,
       "grund": 54
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -3741,9 +3773,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "18 Stück Silvester Brille 2027, Bunte Partybrillen aus Papier, 9 …",
       "gefunden_am": "2026-11-29",
@@ -3752,9 +3788,9 @@
         "B0G1BH9P8V",
         "B0G698ZYP1"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": "Set mit mehreren Brillen in neun Formen; nur eine Form zeigt die Jahreszahl."
     }
   },
@@ -3815,7 +3851,7 @@
       "kauf": 25,
       "grund": 65
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-49",
     "texte": {
       "web": {
@@ -3850,9 +3886,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-02",
+      "bezug": "F-AE-20261129"
+    },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-11-29",
+    "geaendert": "2026-12-02",
     "produkt": {
       "titel_gesehen": "GothicBride Warme Mütze Winter Lustige Mütze mit Bart Cosplay Party …",
       "gefunden_am": "2026-11-29",
@@ -3861,9 +3901,9 @@
         "B07V4CC3Q7",
         "B0GYQ1DG81"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-02",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261129",
       "hinweis": "Markenname im Titel; der Witz hängt nicht an der Marke."
     }
   }
