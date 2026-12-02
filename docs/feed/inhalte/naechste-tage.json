@@ -1,33 +1,6 @@
 {
-  "erzeugt": "2026-12-01T22:29:54.702Z",
+  "erzeugt": "2026-12-02T00:17:32.882Z",
   "tage": [
-    {
-      "datum": "2026-12-01",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0093",
-        "t": "Welche Adventstradition aus deiner Kindheit vermisst du?"
-      },
-      "piek": {
-        "id": "pk-0065",
-        "c": "neu",
-        "t": "Macht heute einen Spaziergang über einen Weihnachtsmarkt oder durch beleuchtete Straßen."
-      },
-      "wissen": {
-        "id": "wi-0015",
-        "t": "Bleibt ein Taubenschwänzchen zu lange an einer Blüte, kühlt seine Flugmuskulatur aus. Deshalb ist es ständig in Bewegung."
-      },
-      "quiz": {
-        "id": "qz-0024",
-        "w": 1,
-        "s": "Ein Schwalbenschwanz-Weibchen legt etwa 150 Eier.",
-        "x": "Es verteilt sie, damit jede Pflanze nur wenige Raupen ernähren muss."
-      }
-    },
     {
       "datum": "2026-12-02",
       "anlaesse": [
@@ -377,6 +350,33 @@
         "w": 1,
         "s": "Ob ein Landkärtchen in Frühlings- oder Sommerfarben schlüpft, hängt vor allem von der Tageslänge ab.",
         "x": "Entscheidend ist die Tageslänge während der Puppenruhe, auch die Temperatur spielt mit."
+      }
+    },
+    {
+      "datum": "2026-12-15",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0043",
+        "t": "Worüber könntest du stundenlang reden?"
+      },
+      "piek": {
+        "id": "pk-0087",
+        "c": "aufmerksamkeit",
+        "t": "Mach {r} heute einen heißen Tee und bring ihn ans Sofa."
+      },
+      "wissen": {
+        "id": "wi-0061",
+        "t": "Die Raupen des Wolfsmilchschwärmers fressen an Zypressen-Wolfsmilch."
+      },
+      "quiz": {
+        "id": "qz-0045",
+        "w": 1,
+        "s": "Schachbrettfalter lassen ihre Eier einfach zu Boden fallen.",
+        "x": "Manchmal sogar im Flug."
       }
     }
   ]

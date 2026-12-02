@@ -1,28 +1,28 @@
 {
-  "erzeugt": "2026-12-01T22:29:54.702Z",
-  "datum": "2026-12-01",
+  "erzeugt": "2026-12-02T00:17:32.882Z",
+  "datum": "2026-12-02",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0093",
-    "t": "Welche Adventstradition aus deiner Kindheit vermisst du?"
+    "id": "fr-0002",
+    "t": "Was hast du als Kind geliebt, das du heute vermisst?"
   },
   "piek": {
-    "id": "pk-0065",
-    "c": "neu",
-    "t": "Macht heute einen Spaziergang über einen Weihnachtsmarkt oder durch beleuchtete Straßen."
+    "id": "pk-0002",
+    "c": "aufmerksamkeit",
+    "t": "Frag {r} heute, wie es wirklich geht – und frag einmal nach."
   },
   "wissen": {
-    "id": "wi-0015",
-    "t": "Bleibt ein Taubenschwänzchen zu lange an einer Blüte, kühlt seine Flugmuskulatur aus. Deshalb ist es ständig in Bewegung."
+    "id": "wi-0009",
+    "t": "Der Rüssel des Taubenschwänzchens ist gut drei Zentimeter lang – perfekt für Blüten mit langem Kelch."
   },
   "quiz": {
-    "id": "qz-0024",
-    "w": 1,
-    "s": "Ein Schwalbenschwanz-Weibchen legt etwa 150 Eier.",
-    "x": "Es verteilt sie, damit jede Pflanze nur wenige Raupen ernähren muss."
+    "id": "qz-0016",
+    "w": 0,
+    "s": "Für die Raupen des Ameisenbläulings sind Ameisen ungefährlich.",
+    "x": "Ameisen gehören zu ihren ärgsten Feinden. Die Raupen tarnen sich mit einem Duft."
   }
 }

@@ -126,5 +126,12 @@
     "ton": "trocken",
     "format": "papillon-spricht",
     "fassung": 0
+  },
+  "2026-12-15": {
+    "art": "fund",
+    "fund": "f-0016",
+    "ton": "absurd",
+    "format": "frage",
+    "fassung": 0
   }
 }

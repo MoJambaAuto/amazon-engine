@@ -1,20 +1,21 @@
 {
-  "datum": "2026-12-01",
+  "datum": "2026-12-02",
   "art": "fund",
   "fund": {
-    "id": "f-0011",
-    "slug": "f-0011-sudoku-toilettenpapier",
-    "datum": "2026-12-01",
-    "titel": "Sudoku-Toilettenpapier",
-    "text_h": "Sudoku-Toilettenpapier: ein Rätsel pro Blatt",
-    "text_p": "Auf jedem Blatt steht ein Rätsel. Für Sitzungen, die länger dauern. Ein kleines Wichtelgeschenk mit viel Gesprächsstoff. Der Knopf führt direkt zum Produkt bei Amazon.",
-    "asin": "B00175TFU8",
-    "link": "https://www.amazon.de/dp/B00175TFU8/ref=nosim?tag=schmetterlingsfutter-21",
+    "id": "f-0030",
+    "slug": "f-0030-weihnachtspullover-mit-lichtern",
+    "datum": "2026-12-02",
+    "titel": "Weihnachtspullover mit Lichtern",
+    "text_h": "Weihnachtspullover mit Lichtern: hässlich mit Absicht",
+    "text_p": "Strick mit eingebauten Lämpchen. Je hässlicher, desto besser für die Weihnachtsfeier – und dieser leuchtet sogar dabei. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B08NGRSLNM",
+    "link": "https://www.amazon.de/dp/B08NGRSLNM/ref=nosim?tag=schmetterlingsfutter-21",
     "anlaesse": [
+      "weihnachten",
       "wichteln"
     ],
-    "kategorie": "haushalt"
+    "kategorie": "bekleidung"
   },
-  "kanal_text": "Anzeige · Papillons Fund des Tages\n\nSudoku-Toilettenpapier hat ein Rätsel auf jedem Blatt. Was machst du, wenn das Rätsel halb gelöst ist und das Blatt schon gebraucht wird?\n\n👉 Bei Amazon ansehen: https://www.amazon.de/dp/B00175TFU8/ref=nosim?tag=schmetterlingsfutter-21\n\n💌 Gefällt dir? Schick den Fund an deinen Schatz.\n\nAlle Funde: schmetterlingsfutter.de/funde\n\nAuch bei Telegram: t.me/papillonsfund\n\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
-  "social_text": "Anzeige · Rätsel auf jedem Blatt. Für Sitzungen, die länger dauern.\n\nDen Link gibt es im WhatsApp- und Telegram-Kanal „Papillons Fund des Tages“ (Link im Profil).\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.\n\n#funddestages #gibteswirklich #lustigegeschenke"
+  "kanal_text": "Anzeige · Papillons Fund des Tages\n\nStrick mit eingebauten Lämpchen. Braucht das jemand? Für die Weihnachtsfeier gilt: je hässlicher, desto besser. Also ja.\n\n👉 Bei Amazon ansehen: https://www.amazon.de/dp/B08NGRSLNM/ref=nosim?tag=schmetterlingsfutter-21\n\n💌 Gefällt dir? Schick den Fund an deinen Schatz.\n\nAlle Funde: schmetterlingsfutter.de/funde\n\nAuch bei Telegram: t.me/papillonsfund\n\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
+  "social_text": "Anzeige · Strick mit eingebauten Lämpchen. Je hässlicher, desto besser für die Weihnachtsfeier.\n\nDen Link gibt es im WhatsApp- und Telegram-Kanal „Papillons Fund des Tages“ (Link im Profil).\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.\n\n#funddestages #wichteln #lustigegeschenke"
 }
