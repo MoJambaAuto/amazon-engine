@@ -1,28 +1,28 @@
 {
-  "erzeugt": "2026-12-02T12:00:39.402Z",
-  "datum": "2026-12-02",
+  "erzeugt": "2026-12-02T23:03:28.427Z",
+  "datum": "2026-12-03",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0002",
-    "t": "Was hast du als Kind geliebt, das du heute vermisst?"
+    "id": "fr-0097",
+    "t": "Wie sähe unser perfekter Adventssonntag aus?"
   },
   "piek": {
-    "id": "pk-0002",
+    "id": "pk-0067",
     "c": "aufmerksamkeit",
-    "t": "Frag {r} heute, wie es wirklich geht – und frag einmal nach."
+    "t": "Zündet heute eine Kerze an und erzählt euch, was in diesem Jahr gut war."
   },
   "wissen": {
-    "id": "wi-0009",
-    "t": "Der Rüssel des Taubenschwänzchens ist gut drei Zentimeter lang – perfekt für Blüten mit langem Kelch."
+    "id": "wi-0031",
+    "t": "Landkärtchen werden regional wieder seltener: Es wird ihnen zu warm und zu trocken."
   },
   "quiz": {
-    "id": "qz-0016",
-    "w": 0,
-    "s": "Für die Raupen des Ameisenbläulings sind Ameisen ungefährlich.",
-    "x": "Ameisen gehören zu ihren ärgsten Feinden. Die Raupen tarnen sich mit einem Duft."
+    "id": "qz-0011",
+    "w": 1,
+    "s": "Schwalbenschwanz-Raupen können bei Gefahr Abwehrstoffe verströmen.",
+    "x": "Dafür haben sie eine orange Nackengabel."
   }
 }

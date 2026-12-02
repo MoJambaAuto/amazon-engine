@@ -16,9 +16,10 @@ export const PIEK_KATEGORIEN = ['aufmerksamkeit', 'unaufgefordert', 'dankbar', '
 export const ANLAESSE = ['wichteln', 'advent', 'weihnachten', 'silvester', 'valentinstag', 'ostern', 'muttertag',
   'vatertag', 'halloween', 'fruehling', 'sommer', 'herbst', 'winter'];
 const JAHRESZEITEN = new Set(['fruehling', 'sommer', 'herbst', 'winter']);
-const SPERRE_MAX = 180;     // gezeigte Inhalte frühestens nach 180 Tagen wieder …
-const SPERRE_ANTEIL = 0.8;  // … oder wenn der Vorrat kleiner ist: nach 80 % des passenden Vorrats
+const SPERRE_MAX = 365;     // gezeigte Inhalte frühestens nach 365 Tagen wieder …
+const SPERRE_ANTEIL = 0.9;  // … oder wenn der Vorrat kleiner ist: erst nach 90 % des passenden Vorrats (3.70.0, vorher 80 % / max. 180)
 const VORAUS = 14;
+const ZIEL = 250;           // Ziel je Art: darunter Warnung
 
 // ---------- Datum ----------
 const d2n = (d) => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10)) / 864e5;
@@ -175,7 +176,7 @@ export function inhalteLauf({ daten = join(WURZEL, 'daten'), docs = join(WURZEL,
   const warnungen = [];
   for (const a of ARTEN) {
     const n = vorrat[a].filter((e) => e.status === 'freigegeben').length;
-    if (n < SPERRE_MAX) warnungen.push(`${a}: nur ${n} freigegeben (Ziel ${SPERRE_MAX}, sonst Wiederholung früher)`);
+    if (n < ZIEL) warnungen.push(`${a}: nur ${n} freigegeben (Ziel ${ZIEL}, sonst Wiederholung früher)`);
     if (!tage[0][a]) warnungen.push(`${a}: heute nichts`);
   }
   return { heute: tage[0], warnungen };

@@ -1,33 +1,6 @@
 {
-  "erzeugt": "2026-12-02T12:00:39.402Z",
+  "erzeugt": "2026-12-02T23:03:28.427Z",
   "tage": [
-    {
-      "datum": "2026-12-02",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0002",
-        "t": "Was hast du als Kind geliebt, das du heute vermisst?"
-      },
-      "piek": {
-        "id": "pk-0002",
-        "c": "aufmerksamkeit",
-        "t": "Frag {r} heute, wie es wirklich geht – und frag einmal nach."
-      },
-      "wissen": {
-        "id": "wi-0009",
-        "t": "Der Rüssel des Taubenschwänzchens ist gut drei Zentimeter lang – perfekt für Blüten mit langem Kelch."
-      },
-      "quiz": {
-        "id": "qz-0016",
-        "w": 0,
-        "s": "Für die Raupen des Ameisenbläulings sind Ameisen ungefährlich.",
-        "x": "Ameisen gehören zu ihren ärgsten Feinden. Die Raupen tarnen sich mit einem Duft."
-      }
-    },
     {
       "datum": "2026-12-03",
       "anlaesse": [
@@ -377,6 +350,33 @@
         "w": 1,
         "s": "Schachbrettfalter lassen ihre Eier einfach zu Boden fallen.",
         "x": "Manchmal sogar im Flug."
+      }
+    },
+    {
+      "datum": "2026-12-16",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0049",
+        "t": "Was würde dich gerade richtig freuen?"
+      },
+      "piek": {
+        "id": "pk-0127",
+        "c": "unaufgefordert",
+        "t": "Mach heute das Bett, bevor {r} danach schaut."
+      },
+      "wissen": {
+        "id": "wi-0045",
+        "t": "Tagpfauenaugen können mit den Flügeln knisternd-zischende Geräusche machen, um Feinde zu erschrecken."
+      },
+      "quiz": {
+        "id": "qz-0050",
+        "w": 0,
+        "s": "Der Große Fuchs wird in Deutschland immer häufiger.",
+        "x": "Er ist langfristig sehr stark zurückgegangen."
       }
     }
   ]

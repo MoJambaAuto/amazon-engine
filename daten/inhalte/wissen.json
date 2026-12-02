@@ -789,5 +789,584 @@
     "von": "Claude",
     "status": "freigegeben",
     "pruefung": "Claude (Quelle) + OpenAI GPT-5.4 mini, 25.11.2026: ok"
+  },
+  {
+    "id": "wi-0067",
+    "t": "Der Zitronenfalter verbringt den Winter nahezu ungeschützt: in einer Baumspalte, unter einem Brombeerblatt, im Efeu oder in einem Grasbüschel.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0068",
+    "t": "Der Zitronenfalter hat ein eingebautes Frostschutzmittel: Eingelagertes Glyzerin verhindert, dass seine Körperflüssigkeit gefriert. So übersteht er bis zu minus 20 Grad.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0069",
+    "t": "Zu Beginn der kalten Tage lässt der Zitronenfalter einen Teil seiner Körperflüssigkeit ab – praktisch alles Wasser, das er nicht braucht.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0070",
+    "t": "Beim Sonnen breitet der Zitronenfalter seine Flügel nicht aus. Er faltet sie zusammen und stellt sich seitlich zur Sonne.",
+    "anlaesse": [],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0071",
+    "t": "Nur die Zitronenfalter-Männchen sind leuchtend gelb. Die Weibchen sind weißlich-grün – der Name passt also nur zu den Männchen.",
+    "anlaesse": [],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0072",
+    "t": "Eine Zitronenfalter-Paarung kann bis zu drei Stunden dauern.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4,
+      5
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0073",
+    "t": "Der Zitronenfalter wird zehn bis elf Monate alt und ist damit unser langlebigster Tagfalter.",
+    "anlaesse": [],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0074",
+    "t": "Frisch geschlüpfte Zitronenfalter fallen im Sommer schon nach etwa zwei Wochen in einen Sommerschlaf. Erst im Frühherbst werden sie wieder munter.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0075",
+    "t": "Ein Zitronenfalter-Weibchen legt rund 100 Eier, einzeln oder zu zweit, an Blätter, Triebspitzen und Zweige.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4,
+      5
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0076",
+    "t": "Im Sommer bevorzugen frisch geschlüpfte Zitronenfalter rot und violett blühende Pflanzen wie Kratzdisteln, Blutweiderich und Sommerflieder.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0077",
+    "t": "Schon ein einzelner Faulbaumstrauch im Garten kann dem Zitronenfalter Platz für seine Eier bieten.",
+    "anlaesse": [],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0078",
+    "t": "Ein Zitronenfalter hat 50 bis 60 Millimeter Flügelspannweite.",
+    "anlaesse": [],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0079",
+    "t": "Zitronenfalter verlassen ihre Winterquartiere meist im März. Die meisten sieht man im April und bis in die erste Maihälfte.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4,
+      5
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0080",
+    "t": "Weil schon wenige Sonnenstrahlen sie wecken, kann man Zitronenfalter bei günstigem Wetter theoretisch an jedem Tag des Jahres sehen.",
+    "anlaesse": [],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/fruehlingsbote-mit-eingebautem-frostschutz",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0081",
+    "t": "Beim Aurorafalter sind nur die Männchen an den Flügelspitzen kräftig orange. Die Weibchen haben nahezu rein weiße Vorderflügel.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      6
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-aurorafalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0082",
+    "t": "Beide Aurorafalter-Geschlechter tragen mittig auf der Vorderflügel-Oberseite einen kleinen schwarzen Punkt.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-aurorafalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0083",
+    "t": "Aurorafalter-Weibchen erkennt man an der Unterseite der Hinterflügel: Dort sitzen gelblich-grünliche bis graugrüne Flecken auf weißem Grund.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      6
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-aurorafalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0084",
+    "t": "Der Aurorafalter hat 35 bis 45 Millimeter Flügelspannweite.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-aurorafalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0085",
+    "t": "Der Aurorafalter fliegt nur eine Generation pro Jahr, ab Anfang April bis in den Juni.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      6
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-aurorafalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0086",
+    "t": "Der Aurorafalter überwintert als Puppe.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-aurorafalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0087",
+    "t": "Die Raupen des Aurorafalters fressen vor allem Wiesen-Schaumkraut und Knoblauchsrauke.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-aurorafalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0088",
+    "t": "Aurorafalter-Raupen sitzen oft mit dem Rücken nach unten an ihrer Futterpflanze. Diese Haltung nehmen sie instinktiv ein – so sind sie besonders gut getarnt.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-aurorafalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0089",
+    "t": "Das Verbreitungsgebiet des Aurorafalters reicht von Europa bis nach Japan.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-aurorafalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0090",
+    "t": "Der C-Falter heißt so wegen eines weißen „C“ auf der Unterseite seiner Hinterflügel.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-c-falter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0091",
+    "t": "Die Oberseite des C-Falters ist orange mit einem Muster aus gelblichen, braunen und schwarzen Flecken.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-c-falter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0092",
+    "t": "Der C-Falter hat 40 bis 50 Millimeter Flügelspannweite.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-c-falter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0093",
+    "t": "Der C-Falter überwintert als erwachsener Falter.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-c-falter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0094",
+    "t": "Die Raupen des C-Falters fressen vor allem Große Brennnessel, aber auch Sal-Weide und Hopfen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-c-falter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0095",
+    "t": "C-Falter saugen gern Nektar an Beerensträuchern und trinken mitunter auch Beerensaft. Im Hochsommer besuchen sie Fallobst.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-c-falter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0096",
+    "t": "Nach dem Winter trinken C-Falter im zeitigen Frühjahr an blühenden Weidenkätzchen.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-c-falter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0097",
+    "t": "Der C-Falter lebt in Europa bis etwa 66 Grad nördlicher Breite und kommt auch in Nordafrika und Asien bis nach Japan vor.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-c-falter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0098",
+    "t": "Sehr junge C-Falter-Raupen tragen lange Härchen. Erst die älteren haben Dornen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-c-falter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0099",
+    "t": "Der Distelfalter ist ein Wanderfalter: Er lässt sich vom Wind tragen und kommt so mit wenig Kraftaufwand sehr weit.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-distelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0100",
+    "t": "Der Distelfalter hat 45 bis 60 Millimeter Flügelspannweite.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-distelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0101",
+    "t": "Auf der Unterseite der Hinterflügel trägt der Distelfalter fünf verschieden große Augenflecken am Außenrand.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-distelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0102",
+    "t": "Der Distelfalter kommt in Europa, Afrika, Asien, Nordamerika und Australien vor.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-distelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0103",
+    "t": "Das eigentliche Fortpflanzungsgebiet des Distelfalters liegt vor allem in den Steppen der Subtropen. In Europa ist er hauptsächlich im Mittelmeerraum bodenständig.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-distelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0104",
+    "t": "Distelfalter-Raupen fressen oft an der Großen Brennnessel. Auch Wegerich und Malvengewächse stehen auf dem Speiseplan.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-distelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0105",
+    "t": "Erwachsene Distelfalter besuchen im Sommer gern Distelblüten und den Schmetterlingsflieder.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-distelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0106",
+    "t": "Distelfalter bevorzugen trockene Lebensräume wie Trockenrasen, kommen aber auch in Parks und Gärten mit nektarreichen Blüten vor.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-distelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0107",
+    "t": "Im Lauf des Jahres wandern erwachsene Distelfalter wieder nach Süden, um in wärmeren Regionen zu überwintern.",
+    "anlaesse": [],
+    "monate": [
+      9,
+      10
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-distelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0108",
+    "t": "Der Faulbaumbläuling hat nur 20 bis 30 Millimeter Flügelspannweite.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-faulbaumblaeuling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0109",
+    "t": "Der Faulbaumbläuling heißt auch Gartenbläuling. Als Kulturfolger findet man ihn immer häufiger in Gärten.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-faulbaumblaeuling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0110",
+    "t": "Die Raupen des Faulbaumbläulings fressen nicht nur an Faulbaum, sondern auch an Brombeeren, Kreuzdorn, Johannisbeeren und Apfelbäumen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-faulbaumblaeuling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0111",
+    "t": "Der Faulbaumbläuling fliegt in zwei Generationen und überwintert als Puppe.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-faulbaumblaeuling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0112",
+    "t": "Beim Faulbaumbläuling gibt es grüne und rosa Raupen. Die grünen tragen rosafarbene Längsstreifen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-faulbaumblaeuling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0113",
+    "t": "Beim Faulbaumbläuling reicht bei den Weibchen die blaue Färbung nicht bis zum Flügelrand: Ein dunkelgrauer bis schwarzer Saum umgibt das Blau.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-faulbaumblaeuling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0114",
+    "t": "Von rund 2.500 Schmetterlingsarten in Nordrhein-Westfalen sind nur etwa fünf Prozent Tagfalter. Die anderen 95 Prozent sind Nachtfalter.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/portraets-der-haeufigsten-schmetterlinge-in-nrw",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0115",
+    "t": "In Nordrhein-Westfalen gilt nur etwa ein Drittel der Schmetterlinge als nicht gefährdet.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/portraets-der-haeufigsten-schmetterlinge-in-nrw",
+    "status": "freigegeben",
+    "angelegt": "2026-12-02",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
   }
 ]

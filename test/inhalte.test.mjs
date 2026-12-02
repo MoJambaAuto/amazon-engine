@@ -48,7 +48,7 @@ test('Plan: ein Jahr ohne Lücke, Anlass-Inhalte nur im Fenster, keine Wiederhol
       const feiertag = ['12-24', '12-25', '12-26', '12-31', '01-01', '02-14'].includes(d.slice(5)); // dort bewusst Wiederholung erlaubt
       if (zuletzt.has(id) && !feiertag) {
         const abst = (Date.parse(d) - Date.parse(zuletzt.get(id))) / 864e5;
-        assert.ok(abst >= Math.min(30, Math.floor(frei * 0.5)), `${a} ${id} schon nach ${abst} Tagen wieder`);
+        assert.ok(abst >= Math.min(60, Math.floor(frei * 0.7)), `${a} ${id} schon nach ${abst} Tagen wieder`);
       }
       zuletzt.set(id, d);
     }
