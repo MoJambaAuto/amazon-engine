@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-03T03:41:57.351Z",
+  "erzeugt": "2026-12-03T06:42:39.792Z",
   "tage": [
     {
       "datum": "2026-12-03",
@@ -26,6 +26,14 @@
         "w": 1,
         "s": "Schwalbenschwanz-Raupen können bei Gefahr Abwehrstoffe verströmen.",
         "x": "Dafür haben sie eine orange Nackengabel."
+      },
+      "erinnerung": {
+        "id": "er-0032",
+        "t": "Weißt du noch, wie wir zum ersten Mal zusammen den Adventskranz oder Baum geschmückt haben?"
+      },
+      "date": {
+        "id": "dt-0057",
+        "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
       }
     },
     {
@@ -53,6 +61,14 @@
         "w": 0,
         "s": "Raupen fressen jede Pflanze, die sie finden.",
         "x": "Viele Arten sind auf ganz bestimmte Pflanzen spezialisiert."
+      },
+      "erinnerung": {
+        "id": "er-0016",
+        "t": "Weißt du noch unseren schönsten Sonnenuntergang?"
+      },
+      "date": {
+        "id": "dt-0057",
+        "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
       }
     },
     {
@@ -80,6 +96,14 @@
         "w": 1,
         "s": "Der Schwalbenschwanz gehört zu den größten Schmetterlingen Mitteleuropas.",
         "x": "Er erreicht bis zu acht Zentimeter Spannweite."
+      },
+      "erinnerung": {
+        "id": "er-0109",
+        "t": "Weißt du noch, wie wir zum ersten Mal zusammen Plätzchen gebacken haben?"
+      },
+      "date": {
+        "id": "dt-0057",
+        "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
       }
     },
     {
@@ -107,6 +131,14 @@
         "w": 1,
         "s": "Admiral-Männchen warten auf Hügeln auf die Weibchen.",
         "x": "Das nennt man „Hill-Topping“."
+      },
+      "erinnerung": {
+        "id": "er-0086",
+        "t": "Weißt du noch, was uns an einem Abend ohne Strom oder Internet eingefallen ist?"
+      },
+      "date": {
+        "id": "dt-0057",
+        "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
       }
     },
     {
@@ -134,6 +166,14 @@
         "w": 0,
         "s": "Taubenschwänzchen überwintern bei uns als Raupe.",
         "x": "Sie überwintern als fertige Falter, vertragen aber keinen Frost."
+      },
+      "erinnerung": {
+        "id": "er-0033",
+        "t": "Weißt du noch, was wir an einem Adventssonntag gemacht haben, der uns geblieben ist?"
+      },
+      "date": {
+        "id": "dt-0062",
+        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
       }
     },
     {
@@ -161,6 +201,14 @@
         "w": 0,
         "s": "Ein Taubenschwänzchen schafft in fünf Minuten höchstens zehn Blüten.",
         "x": "Es schafft mehr als hundert."
+      },
+      "erinnerung": {
+        "id": "er-0025",
+        "t": "Weißt du noch, wann ich zum ersten Mal bei dir war?"
+      },
+      "date": {
+        "id": "dt-0062",
+        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
       }
     },
     {
@@ -188,6 +236,14 @@
         "w": 1,
         "s": "Die Raupe des Landkärtchens hat zwei Dornen am Kopf.",
         "x": "Als einzige Raupe an Brennnesseln."
+      },
+      "erinnerung": {
+        "id": "er-0110",
+        "t": "Weißt du noch, was uns beim Wichteln einmal richtig überrascht hat?"
+      },
+      "date": {
+        "id": "dt-0062",
+        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
       }
     },
     {
@@ -215,6 +271,14 @@
         "w": 1,
         "s": "Das Tagpfauenauge überwintert als fertiger Falter.",
         "x": "Es sucht sich Höhlen, Keller, Garagen oder Dachböden."
+      },
+      "erinnerung": {
+        "id": "er-0096",
+        "t": "Weißt du noch, wie du mich einmal beim Lügen ertappt hast – und wir lachen mussten?"
+      },
+      "date": {
+        "id": "dt-0062",
+        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
       }
     },
     {
@@ -242,6 +306,14 @@
         "w": 1,
         "s": "Taubenschwänzchen wurden schon auf Alpengletschern beobachtet.",
         "x": "In bis zu 2.500 Metern Höhe."
+      },
+      "erinnerung": {
+        "id": "er-0100",
+        "t": "Weißt du noch, wann wir uns zuletzt richtig die Zeit füreinander genommen haben?"
+      },
+      "date": {
+        "id": "dt-0062",
+        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
       }
     },
     {
@@ -269,6 +341,14 @@
         "w": 0,
         "s": "Das Taubenschwänzchen ist ein kleiner Kolibri.",
         "x": "Es ist ein Schmetterling aus der Familie der Schwärmer."
+      },
+      "erinnerung": {
+        "id": "er-0043",
+        "t": "Weißt du noch, wie wir zusammen eine Aufgabe gemeistert haben, die schwer aussah?"
+      },
+      "date": {
+        "id": "dt-0062",
+        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
       }
     },
     {
@@ -296,6 +376,14 @@
         "w": 0,
         "s": "Das Landkärtchen ist seit 2005 häufiger geworden.",
         "x": "Es ist seltener geworden."
+      },
+      "erinnerung": {
+        "id": "er-0023",
+        "t": "Weißt du noch, wie wir uns zum ersten Mal verabschiedet haben – und wie schwer das war?"
+      },
+      "date": {
+        "id": "dt-0062",
+        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
       }
     },
     {
@@ -323,6 +411,14 @@
         "w": 1,
         "s": "Ob ein Landkärtchen in Frühlings- oder Sommerfarben schlüpft, hängt vor allem von der Tageslänge ab.",
         "x": "Entscheidend ist die Tageslänge während der Puppenruhe, auch die Temperatur spielt mit."
+      },
+      "erinnerung": {
+        "id": "er-0018",
+        "t": "Weißt du noch, was ich dir zuerst geschenkt habe?"
+      },
+      "date": {
+        "id": "dt-0016",
+        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
       }
     },
     {
@@ -350,6 +446,14 @@
         "w": 1,
         "s": "Schachbrettfalter lassen ihre Eier einfach zu Boden fallen.",
         "x": "Manchmal sogar im Flug."
+      },
+      "erinnerung": {
+        "id": "er-0026",
+        "t": "Weißt du noch, wie wir unseren ersten Abend zu zweit zu Hause verbracht haben?"
+      },
+      "date": {
+        "id": "dt-0016",
+        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
       }
     },
     {
@@ -377,6 +481,14 @@
         "w": 0,
         "s": "Der Große Fuchs wird in Deutschland immer häufiger.",
         "x": "Er ist langfristig sehr stark zurückgegangen."
+      },
+      "erinnerung": {
+        "id": "er-0055",
+        "t": "Weißt du noch, was uns durch eine schwierige Zeit gebracht hat?"
+      },
+      "date": {
+        "id": "dt-0016",
+        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
       }
     }
   ]

@@ -1368,5 +1368,450 @@
     "angelegt": "2026-12-02",
     "von": "Claude",
     "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 02.12.2026: ok"
+  },
+  {
+    "id": "wi-0116",
+    "t": "Der Große Fuchs sieht dem Kleinen Fuchs ähnlich, ist aber deutlich größer und weniger lebhaft gefärbt.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-fuchs",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0117",
+    "t": "Der Große Fuchs hat 50 bis 55 Millimeter Flügelspannweite.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-fuchs",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0118",
+    "t": "Die Raupen des Großen Fuchses sind dunkelgrau bis nahezu schwarz, mit orangen Binden und orangen, verästelten Dornen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-fuchs",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0119",
+    "t": "Die Raupen des Großen Fuchses fressen vor allem Blätter der Sal-Weide, außerdem Zitterpappel und Apfelbaum.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-fuchs",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0120",
+    "t": "Der Große Fuchs mag es warm: In Mitteleuropa ist er selten, im Mittelmeerraum und in den Südalpen aber noch häufig.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-fuchs",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0121",
+    "t": "In Mitteleuropa fliegt der Große Fuchs von Ende Juni bis August in einer Generation.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-fuchs",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0122",
+    "t": "Der Baum-Weißling gehört zu den größeren Weißlingen: Seine Flügelspannweite beträgt 60 bis 80 Millimeter.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-baum-weissling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0123",
+    "t": "Beim Baum-Weißling sind die Flügel weiß und leicht durchscheinend. Bei den Männchen sind die Flügeladern auffällig schwarz.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-baum-weissling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0124",
+    "t": "Baum-Weißling-Weibchen haben bräunliche Flügeladern, und ihnen fehlt häufig der schwarze Fleck auf den Vorderflügeln.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-baum-weissling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0125",
+    "t": "Der Baum-Weißling überwintert als Raupe, im dritten Raupenstadium.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-baum-weissling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0126",
+    "t": "Die Raupen des Baum-Weißlings fressen vor allem Rosengewächse, besonders Weißdorn und Schlehe.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-baum-weissling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0127",
+    "t": "Baum-Weißlinge landen gern an feuchten Stellen auf dem Boden und nehmen dort Mineralien auf.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-baum-weissling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0128",
+    "t": "Der Baum-Weißling fliegt in einer Generation, etwa von Mitte Mai bis in die letzten Juliwochen.",
+    "anlaesse": [],
+    "monate": [
+      5,
+      6,
+      7
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-baum-weissling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0129",
+    "t": "Der Baum-Weißling kommt vom Nordwesten Afrikas bis nach Japan vor.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-baum-weissling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0130",
+    "t": "Die Goldene Acht und der Hufeisenklee-Gelbling sehen sich so ähnlich, dass man sie meist nur unter dem Mikroskop unterscheiden kann.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-goldene-acht-und-der-hufeisenklee-gelbling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0131",
+    "t": "Bei der Goldenen Acht kann der Fleck auf der Hinterflügel-Unterseite durch seinen roten Rand wie eine „8“ aussehen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-goldene-acht-und-der-hufeisenklee-gelbling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0132",
+    "t": "Die Raupen des Hufeisenklee-Gelblings leben nur an Bunter Kronwicke und Hufeisenklee – daher sein Name.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-goldene-acht-und-der-hufeisenklee-gelbling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0133",
+    "t": "Die Goldene Acht hat viele Namen, zum Beispiel Kleines Posthörnchen, Weißklee-Gelbling oder Gelber Heufalter.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-goldene-acht-und-der-hufeisenklee-gelbling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0134",
+    "t": "Goldene Acht und Hufeisenklee-Gelbling fliegen in zwei bis drei Generationen pro Jahr und überwintern als Puppe.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-goldene-acht-und-der-hufeisenklee-gelbling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0135",
+    "t": "Goldene Acht und Hufeisenklee-Gelbling trinken Nektar unter anderem an Wiesen-Klee, Saat-Luzerne und Wiesen-Flockenblume.",
+    "anlaesse": [],
+    "monate": [
+      5,
+      6,
+      8,
+      9
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-goldene-acht-und-der-hufeisenklee-gelbling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0136",
+    "t": "Der Hufeisenklee-Gelbling liebt kalkreiche Mager- und Trockenrasen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-goldene-acht-und-der-hufeisenklee-gelbling",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0137",
+    "t": "Der Brombeer-Zipfelfalter hat grasgrüne Flügelunterseiten. Er ist die einzige Art in Mitteleuropa mit dieser Färbung.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-brombeer-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0138",
+    "t": "Der Brombeer-Zipfelfalter hält die Flügel meist geschlossen und ist durch das Grün auf Blättern kaum zu sehen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-brombeer-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0139",
+    "t": "Der Brombeer-Zipfelfalter ist mit etwa 25 Millimetern Flügelspannweite sehr klein.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-brombeer-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0140",
+    "t": "Der Brombeer-Zipfelfalter überwintert als Raupe und fliegt in einer Generation, etwa von März bis Juni oder Juli.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-brombeer-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0141",
+    "t": "Der Brombeer-Zipfelfalter wird auch Grüner Zipfelfalter genannt.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-brombeer-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0142",
+    "t": "Die Raupen des Brombeer-Zipfelfalters fressen unter anderem Färber-Ginster, Heidelbeere und Fingerkräuter.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-brombeer-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0143",
+    "t": "Der Blaue Eichen-Zipfelfalter hat an den Hinterflügeln einen kleinen Zipfel – das ist Teil seines Namens.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-blaue-eichen-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0144",
+    "t": "Der Blaue Eichen-Zipfelfalter hält sich die meiste Zeit in Baumkronen auf und ist deshalb schwer zu beobachten.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-blaue-eichen-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0145",
+    "t": "Erwachsene Blaue Eichen-Zipfelfalter ernähren sich vor allem von süßem Honigtau der Blattläuse.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-blaue-eichen-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0146",
+    "t": "Der Blaue Eichen-Zipfelfalter überwintert als Ei. Die Raupen leben von Blüten und Blättern der Eichen.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-blaue-eichen-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0147",
+    "t": "Beim Blauen Eichen-Zipfelfalter sind die Männchen oben fast komplett blau, die Weibchen nur mit einem blauen Fleck an der Basis der Vorderflügel.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-blaue-eichen-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0148",
+    "t": "Der Blaue Eichen-Zipfelfalter fliegt von Ende Juni bis Anfang August in einer Generation.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-blaue-eichen-zipfelfalter",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0149",
+    "t": "Der Braune Waldvogel heißt auch Schornsteinfeger.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-braune-waldvogel-schornsteinfeger",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0150",
+    "t": "Der Braune Waldvogel ist oben und unten einfarbig braun und trägt kleine Augenflecken mit gelblichem Rand.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-braune-waldvogel-schornsteinfeger",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0151",
+    "t": "Der Braune Waldvogel überwintert als Raupe, meist im dritten Larvenstadium.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-braune-waldvogel-schornsteinfeger",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0152",
+    "t": "Die Raupen des Braunen Waldvogels fressen verschiedene Gräser, zum Beispiel Wiesen-Knäuelgras.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-braune-waldvogel-schornsteinfeger",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0153",
+    "t": "Der Braune Waldvogel fliegt oft zusammen mit dem Großen Ochsenauge.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-braune-waldvogel-schornsteinfeger",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0154",
+    "t": "Der Braune Waldvogel hat 35 bis 42 Millimeter Flügelspannweite und fliegt von Mitte Juni bis Ende August.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-braune-waldvogel-schornsteinfeger",
+    "status": "freigegeben",
+    "angelegt": "2026-12-03",
+    "von": "Claude",
+    "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
   }
 ]

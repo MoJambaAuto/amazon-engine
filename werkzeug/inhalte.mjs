@@ -11,7 +11,8 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { WURZEL, lesenJson, schreibenJson, heuteBerlin } from './lib.mjs';
 
-export const ARTEN = ['frage', 'piek', 'wissen', 'quiz'];
+export const ARTEN = ['frage', 'piek', 'wissen', 'quiz', 'erinnerung', 'date'];
+export const WOECHENTLICH = new Set(['date']); // 3.71.0: Date-Idee der Woche – bleibt von Montag bis Sonntag gleich
 export const PIEK_KATEGORIEN = ['aufmerksamkeit', 'unaufgefordert', 'dankbar', 'frage', 'neu'];
 export const ANLAESSE = ['wichteln', 'advent', 'weihnachten', 'silvester', 'valentinstag', 'ostern', 'muttertag',
   'vatertag', 'halloween', 'fruehling', 'sommer', 'herbst', 'winter'];
@@ -20,6 +21,7 @@ const SPERRE_MAX = 365;     // gezeigte Inhalte frühestens nach 365 Tagen wiede
 const SPERRE_ANTEIL = 0.9;  // … oder wenn der Vorrat kleiner ist: erst nach 90 % des passenden Vorrats (3.70.0, vorher 80 % / max. 180)
 const VORAUS = 14;
 const ZIEL = 250;           // Ziel je Art: darunter Warnung
+const ZIEL_ART = { erinnerung: 100, date: 60 };
 
 // ---------- Datum ----------
 const d2n = (d) => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10)) / 864e5;
@@ -91,10 +93,12 @@ function zuletzt(plan, art) {
 
 export function waehle(art, vorrat, plan, d) {
   const aktiv = anlaesse(d);
-  const frei = vorrat.filter((e) => e.status === 'freigegeben' && passt(e, aktiv, d));
+  // Wöchentliche Arten: der Eintrag muss an allen sieben Tagen (Mo–So) passen, sonst steht z. B. am Heiligabend noch ein Advents-Date.
+  const woche = WOECHENTLICH.has(art) ? [0, 1, 2, 3, 4, 5, 6].map((k) => plusTage(d, k)) : [d];
+  const frei = vorrat.filter((e) => e.status === 'freigegeben' && woche.every((x) => passt(e, anlaesse(x), x)));
   if (!frei.length) return null;
   const z = zuletzt(Object.fromEntries(Object.entries(plan).filter(([k]) => k < d)), art);
-  const sperre = Math.max(1, Math.min(SPERRE_MAX, Math.floor(frei.length * SPERRE_ANTEIL)));
+  const sperre = Math.max(1, Math.min(SPERRE_MAX, Math.floor(frei.length * SPERRE_ANTEIL) * (WOECHENTLICH.has(art) ? 7 : 1)));
   const offen = frei.filter((e) => !z.has(e.id) || d2n(d) - d2n(z.get(e.id)) >= sperre);
   const kandidaten = offen.length ? offen : frei.slice().sort((a, b) => (z.get(a.id) || '') < (z.get(b.id) || '') ? -1 : 1).slice(0, 1);
   // An Anlass-Tagen kommt jeden zweiten Tag ein passender Anlass-Inhalt. Am Feiertag selbst immer –
@@ -115,7 +119,13 @@ export function planeInhalte({ vorrat, plan = {}, heute, tage = VORAUS }) {
     const d = plusTage(heute, i);
     if (neu[d] && ARTEN.every((a) => a in neu[d])) continue; // einmal geplant = fest
     const tag = { ...(neu[d] || {}) };
-    for (const art of ARTEN) if (!(art in tag)) { neu[d] = tag; tag[art] = waehle(art, vorrat[art] || [], neu, d); }
+    for (const art of ARTEN) if (!(art in tag)) {
+      neu[d] = tag;
+      if (WOECHENTLICH.has(art)) { // Montag der Woche wählt, die Woche übernimmt
+        const montag = plusTage(d, -((wochentag(d) + 6) % 7));
+        tag[art] = montag < d && neu[montag] && art in neu[montag] ? neu[montag][art] : waehle(art, vorrat[art] || [], neu, montag);
+      } else tag[art] = waehle(art, vorrat[art] || [], neu, d);
+    }
     neu[d] = tag;
   }
   // Verlauf älter als 400 Tage wird nicht mehr gebraucht (Sperre max. 180 Tage)
@@ -176,7 +186,7 @@ export function inhalteLauf({ daten = join(WURZEL, 'daten'), docs = join(WURZEL,
   const warnungen = [];
   for (const a of ARTEN) {
     const n = vorrat[a].filter((e) => e.status === 'freigegeben').length;
-    if (n < ZIEL) warnungen.push(`${a}: nur ${n} freigegeben (Ziel ${ZIEL}, sonst Wiederholung früher)`);
+    if (n < (ZIEL_ART[a] || ZIEL)) warnungen.push(`${a}: nur ${n} freigegeben (Ziel ${ZIEL_ART[a] || ZIEL}, sonst Wiederholung früher)`);
     if (!tage[0][a]) warnungen.push(`${a}: heute nichts`);
   }
   return { heute: tage[0], warnungen };

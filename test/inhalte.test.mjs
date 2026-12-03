@@ -45,6 +45,14 @@ test('Plan: ein Jahr ohne Lücke, Anlass-Inhalte nur im Fenster, keine Wiederhol
       const e = nachId[a].get(id);
       if (e.anlaesse.length) assert.ok(e.anlaesse.some((x) => anlaesse(d).includes(x)), `${id} außerhalb Anlass am ${d}`);
       if (e.monate) assert.ok(e.monate.includes(+d.slice(5, 7)), `${id} im falschen Monat am ${d}`);
+      if (a === 'date') { // wöchentlich: gleiche ID von Montag bis Sonntag, Abstand in Wochen
+        if (zuletzt.has(id) && zuletzt.get(id) !== plusTage(d, -1) && !(plan[plusTage(d, -1)] && plan[plusTage(d, -1)][a] === id)) {
+          const abst = (Date.parse(d) - Date.parse(zuletzt.get(id))) / 864e5;
+          assert.ok(abst >= 7 * Math.min(8, Math.floor(frei * 0.7)), `date ${id} schon nach ${abst} Tagen wieder`);
+        }
+        zuletzt.set(id, d);
+        continue;
+      }
       const feiertag = ['12-24', '12-25', '12-26', '12-31', '01-01', '02-14'].includes(d.slice(5)); // dort bewusst Wiederholung erlaubt
       if (zuletzt.has(id) && !feiertag) {
         const abst = (Date.parse(d) - Date.parse(zuletzt.get(id))) / 864e5;
@@ -52,6 +60,16 @@ test('Plan: ein Jahr ohne Lücke, Anlass-Inhalte nur im Fenster, keine Wiederhol
       }
       zuletzt.set(id, d);
     }
+  }
+});
+
+test('Date-Idee der Woche bleibt von Montag bis Sonntag gleich', () => {
+  const vorrat = vorratEcht();
+  let plan = {};
+  for (let i = 0; i < 60; i++) plan = planeInhalte({ vorrat, plan, heute: plusTage('2026-11-25', i) });
+  for (let m = '2026-11-30'; m < '2027-01-18'; m = plusTage(m, 7)) {
+    const id = plan[m].date;
+    for (let k = 1; k < 7; k++) assert.equal(plan[plusTage(m, k)].date, id, `Woche ab ${m}, Tag ${k}`);
   }
 });
 

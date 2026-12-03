@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-03T03:41:57.351Z",
+  "erzeugt": "2026-12-03T06:42:39.792Z",
   "datum": "2026-12-03",
   "anlaesse": [
     "advent",
@@ -24,5 +24,13 @@
     "w": 1,
     "s": "Schwalbenschwanz-Raupen können bei Gefahr Abwehrstoffe verströmen.",
     "x": "Dafür haben sie eine orange Nackengabel."
+  },
+  "erinnerung": {
+    "id": "er-0032",
+    "t": "Weißt du noch, wie wir zum ersten Mal zusammen den Adventskranz oder Baum geschmückt haben?"
+  },
+  "date": {
+    "id": "dt-0057",
+    "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
   }
 }

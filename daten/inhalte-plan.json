@@ -51,84 +51,112 @@
     "frage": "fr-0097",
     "piek": "pk-0067",
     "wissen": "wi-0031",
-    "quiz": "qz-0011"
+    "quiz": "qz-0011",
+    "erinnerung": "er-0032",
+    "date": "dt-0057"
   },
   "2026-12-04": {
     "frage": "fr-0053",
     "piek": "pk-0013",
     "wissen": "wi-0002",
-    "quiz": "qz-0012"
+    "quiz": "qz-0012",
+    "erinnerung": "er-0016",
+    "date": "dt-0057"
   },
   "2026-12-05": {
     "frage": "fr-0098",
     "piek": "pk-0066",
     "wissen": "wi-0028",
-    "quiz": "qz-0009"
+    "quiz": "qz-0009",
+    "erinnerung": "er-0109",
+    "date": "dt-0057"
   },
   "2026-12-06": {
     "frage": "fr-0005",
     "piek": "pk-0007",
     "wissen": "wi-0005",
-    "quiz": "qz-0022"
+    "quiz": "qz-0022",
+    "erinnerung": "er-0086",
+    "date": "dt-0057"
   },
   "2026-12-07": {
     "frage": "fr-0095",
     "piek": "pk-0063",
     "wissen": "wi-0017",
-    "quiz": "qz-0023"
+    "quiz": "qz-0023",
+    "erinnerung": "er-0033",
+    "date": "dt-0062"
   },
   "2026-12-08": {
     "frage": "fr-0028",
     "piek": "pk-0022",
     "wissen": "wi-0020",
-    "quiz": "qz-0014"
+    "quiz": "qz-0014",
+    "erinnerung": "er-0025",
+    "date": "dt-0062"
   },
   "2026-12-09": {
     "frage": "fr-0096",
     "piek": "pk-0064",
     "wissen": "wi-0039",
-    "quiz": "qz-0054"
+    "quiz": "qz-0054",
+    "erinnerung": "er-0110",
+    "date": "dt-0062"
   },
   "2026-12-10": {
     "frage": "fr-0066",
     "piek": "pk-0016",
     "wissen": "wi-0003",
-    "quiz": "qz-0026"
+    "quiz": "qz-0026",
+    "erinnerung": "er-0096",
+    "date": "dt-0062"
   },
   "2026-12-11": {
     "frage": "fr-0032",
     "piek": "pk-0069",
     "wissen": "wi-0032",
-    "quiz": "qz-0013"
+    "quiz": "qz-0013",
+    "erinnerung": "er-0100",
+    "date": "dt-0062"
   },
   "2026-12-12": {
     "frage": "fr-0051",
     "piek": "pk-0056",
     "wissen": "wi-0007",
-    "quiz": "qz-0002"
+    "quiz": "qz-0002",
+    "erinnerung": "er-0043",
+    "date": "dt-0062"
   },
   "2026-12-13": {
     "frage": "fr-0011",
     "piek": "pk-0005",
     "wissen": "wi-0042",
-    "quiz": "qz-0038"
+    "quiz": "qz-0038",
+    "erinnerung": "er-0023",
+    "date": "dt-0062"
   },
   "2026-12-14": {
     "frage": "fr-0026",
     "piek": "pk-0008",
     "wissen": "wi-0016",
-    "quiz": "qz-0007"
+    "quiz": "qz-0007",
+    "erinnerung": "er-0018",
+    "date": "dt-0016"
   },
   "2026-12-15": {
     "frage": "fr-0043",
     "piek": "pk-0087",
     "wissen": "wi-0061",
-    "quiz": "qz-0045"
+    "quiz": "qz-0045",
+    "erinnerung": "er-0026",
+    "date": "dt-0016"
   },
   "2026-12-16": {
     "frage": "fr-0049",
     "piek": "pk-0127",
     "wissen": "wi-0045",
-    "quiz": "qz-0050"
+    "quiz": "qz-0050",
+    "erinnerung": "er-0055",
+    "date": "dt-0016"
   }
 }
