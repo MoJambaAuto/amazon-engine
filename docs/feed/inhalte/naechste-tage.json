@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-03T06:42:39.792Z",
+  "erzeugt": "2026-12-04T05:07:50.691Z",
   "tage": [
-    {
-      "datum": "2026-12-03",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0097",
-        "t": "Wie sähe unser perfekter Adventssonntag aus?"
-      },
-      "piek": {
-        "id": "pk-0067",
-        "c": "aufmerksamkeit",
-        "t": "Zündet heute eine Kerze an und erzählt euch, was in diesem Jahr gut war."
-      },
-      "wissen": {
-        "id": "wi-0031",
-        "t": "Landkärtchen werden regional wieder seltener: Es wird ihnen zu warm und zu trocken."
-      },
-      "quiz": {
-        "id": "qz-0011",
-        "w": 1,
-        "s": "Schwalbenschwanz-Raupen können bei Gefahr Abwehrstoffe verströmen.",
-        "x": "Dafür haben sie eine orange Nackengabel."
-      },
-      "erinnerung": {
-        "id": "er-0032",
-        "t": "Weißt du noch, wie wir zum ersten Mal zusammen den Adventskranz oder Baum geschmückt haben?"
-      },
-      "date": {
-        "id": "dt-0057",
-        "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
-      }
-    },
     {
       "datum": "2026-12-04",
       "anlaesse": [
@@ -485,6 +450,41 @@
       "erinnerung": {
         "id": "er-0055",
         "t": "Weißt du noch, was uns durch eine schwierige Zeit gebracht hat?"
+      },
+      "date": {
+        "id": "dt-0016",
+        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
+      }
+    },
+    {
+      "datum": "2026-12-17",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0311",
+        "t": "Was hast du an Weihnachten als Kind am meisten geliebt?"
+      },
+      "piek": {
+        "id": "pk-0221",
+        "c": "unaufgefordert",
+        "t": "Pack heute ein Wichtelgeschenk für {r} ein – mit selbstgeschriebener Karte."
+      },
+      "wissen": {
+        "id": "wi-0146",
+        "t": "Der Blaue Eichen-Zipfelfalter überwintert als Ei. Die Raupen leben von Blüten und Blättern der Eichen."
+      },
+      "quiz": {
+        "id": "qz-0086",
+        "w": 1,
+        "s": "Auf der Unterseite der Hinterflügel trägt der Distelfalter fünf Augenflecken.",
+        "x": "Sie sitzen am Außenrand und sind unterschiedlich groß."
+      },
+      "erinnerung": {
+        "id": "er-0105",
+        "t": "Weißt du noch, wann ich dir gesagt habe, was ich an dir am meisten mag?"
       },
       "date": {
         "id": "dt-0016",

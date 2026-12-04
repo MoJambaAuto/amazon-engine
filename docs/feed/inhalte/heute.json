@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-03T06:42:39.792Z",
-  "datum": "2026-12-03",
+  "erzeugt": "2026-12-04T05:07:50.691Z",
+  "datum": "2026-12-04",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0097",
-    "t": "Wie sähe unser perfekter Adventssonntag aus?"
+    "id": "fr-0053",
+    "t": "Was war dein peinlichster Moment – den du heute lustig findest?"
   },
   "piek": {
-    "id": "pk-0067",
+    "id": "pk-0013",
     "c": "aufmerksamkeit",
-    "t": "Zündet heute eine Kerze an und erzählt euch, was in diesem Jahr gut war."
+    "t": "Begrüß {r} heute so, als hättest du dich den ganzen Tag gefreut."
   },
   "wissen": {
-    "id": "wi-0031",
-    "t": "Landkärtchen werden regional wieder seltener: Es wird ihnen zu warm und zu trocken."
+    "id": "wi-0002",
+    "t": "Die Muster auf Falterflügeln entstehen wie ein Bild aus Pixeln – aus winzigen, farbigen Schuppen."
   },
   "quiz": {
-    "id": "qz-0011",
-    "w": 1,
-    "s": "Schwalbenschwanz-Raupen können bei Gefahr Abwehrstoffe verströmen.",
-    "x": "Dafür haben sie eine orange Nackengabel."
+    "id": "qz-0012",
+    "w": 0,
+    "s": "Raupen fressen jede Pflanze, die sie finden.",
+    "x": "Viele Arten sind auf ganz bestimmte Pflanzen spezialisiert."
   },
   "erinnerung": {
-    "id": "er-0032",
-    "t": "Weißt du noch, wie wir zum ersten Mal zusammen den Adventskranz oder Baum geschmückt haben?"
+    "id": "er-0016",
+    "t": "Weißt du noch unseren schönsten Sonnenuntergang?"
   },
   "date": {
     "id": "dt-0057",
