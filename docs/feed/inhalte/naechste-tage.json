@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-04T05:07:50.691Z",
+  "erzeugt": "2026-12-05T06:35:57.696Z",
   "tage": [
-    {
-      "datum": "2026-12-04",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0053",
-        "t": "Was war dein peinlichster Moment – den du heute lustig findest?"
-      },
-      "piek": {
-        "id": "pk-0013",
-        "c": "aufmerksamkeit",
-        "t": "Begrüß {r} heute so, als hättest du dich den ganzen Tag gefreut."
-      },
-      "wissen": {
-        "id": "wi-0002",
-        "t": "Die Muster auf Falterflügeln entstehen wie ein Bild aus Pixeln – aus winzigen, farbigen Schuppen."
-      },
-      "quiz": {
-        "id": "qz-0012",
-        "w": 0,
-        "s": "Raupen fressen jede Pflanze, die sie finden.",
-        "x": "Viele Arten sind auf ganz bestimmte Pflanzen spezialisiert."
-      },
-      "erinnerung": {
-        "id": "er-0016",
-        "t": "Weißt du noch unseren schönsten Sonnenuntergang?"
-      },
-      "date": {
-        "id": "dt-0057",
-        "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
-      }
-    },
     {
       "datum": "2026-12-05",
       "anlaesse": [
@@ -485,6 +450,41 @@
       "erinnerung": {
         "id": "er-0105",
         "t": "Weißt du noch, wann ich dir gesagt habe, was ich an dir am meisten mag?"
+      },
+      "date": {
+        "id": "dt-0016",
+        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
+      }
+    },
+    {
+      "datum": "2026-12-18",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0228",
+        "t": "Wann warst du zuletzt richtig stolz auf mich?"
+      },
+      "piek": {
+        "id": "pk-0193",
+        "c": "neu",
+        "t": "Schreibt heute gemeinsam eine kleine Geschichte, jeder abwechselnd einen Satz."
+      },
+      "wissen": {
+        "id": "wi-0029",
+        "t": "Beim Landkärtchen sehen Männchen und Weibchen gleich aus."
+      },
+      "quiz": {
+        "id": "qz-0034",
+        "w": 1,
+        "s": "Die Puppe des Tagpfauenauges hängt kopfüber.",
+        "x": "Das nennt man Stürzpuppe."
+      },
+      "erinnerung": {
+        "id": "er-0060",
+        "t": "Weißt du noch unseren ersten gemeinsamen Kinoabend? Welcher Film lief?"
       },
       "date": {
         "id": "dt-0016",

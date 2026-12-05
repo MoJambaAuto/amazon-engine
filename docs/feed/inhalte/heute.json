@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-04T05:07:50.691Z",
-  "datum": "2026-12-04",
+  "erzeugt": "2026-12-05T06:35:57.696Z",
+  "datum": "2026-12-05",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0053",
-    "t": "Was war dein peinlichster Moment – den du heute lustig findest?"
+    "id": "fr-0098",
+    "t": "Welche Plätzchen müssen bei uns unbedingt auf den Teller?"
   },
   "piek": {
-    "id": "pk-0013",
-    "c": "aufmerksamkeit",
-    "t": "Begrüß {r} heute so, als hättest du dich den ganzen Tag gefreut."
+    "id": "pk-0066",
+    "c": "unaufgefordert",
+    "t": "Pack heute ein Geschenk für {r} ein – auch wenn es nur eine Kleinigkeit ist."
   },
   "wissen": {
-    "id": "wi-0002",
-    "t": "Die Muster auf Falterflügeln entstehen wie ein Bild aus Pixeln – aus winzigen, farbigen Schuppen."
+    "id": "wi-0028",
+    "t": "Die Raupe des Landkärtchens ist die einzige an Brennnesseln mit zwei Dornen am Kopf."
   },
   "quiz": {
-    "id": "qz-0012",
-    "w": 0,
-    "s": "Raupen fressen jede Pflanze, die sie finden.",
-    "x": "Viele Arten sind auf ganz bestimmte Pflanzen spezialisiert."
+    "id": "qz-0009",
+    "w": 1,
+    "s": "Der Schwalbenschwanz gehört zu den größten Schmetterlingen Mitteleuropas.",
+    "x": "Er erreicht bis zu acht Zentimeter Spannweite."
   },
   "erinnerung": {
-    "id": "er-0016",
-    "t": "Weißt du noch unseren schönsten Sonnenuntergang?"
+    "id": "er-0109",
+    "t": "Weißt du noch, wie wir zum ersten Mal zusammen Plätzchen gebacken haben?"
   },
   "date": {
     "id": "dt-0057",
