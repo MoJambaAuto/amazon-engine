@@ -3906,5 +3906,1083 @@
       "pruef_beleg": "F-AE-20261129",
       "hinweis": "Markenname im Titel; der Witz hängt nicht an der Marke."
     }
+  },
+  {
+    "id": "f-0041",
+    "titel": "Mikrowellenreiniger als wütende Mama",
+    "gattung": "mikrowellen-reiniger",
+    "suchbegriff": "Angry Mama Mikrowellenreiniger",
+    "haendler": "amazon",
+    "asin": "B07CX6SX4L",
+    "kategorie": "haushalt",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "wichteln",
+      "einzug"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine Figur mit wütendem Gesicht für die Mikrowelle. Mit Essig und Wasser gefüllt, dampft ihr der Ärger aus dem Kopf.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Eine Putzfigur für die Mikrowelle.",
+      "k2": "Verbindet Putzhilfe und Figur mit Gesicht.",
+      "k3": "Der Dampf aus dem Kopf ist sofort komisch.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein typisches Wichtelgeschenk fürs Büro.",
+      "k6": "Fotos der dampfenden Figur werden geteilt.",
+      "n1": "Passt zum Wichteln und zum Einzug.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für ihn, für sie und für Kollegen."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 65
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Mikrowellenreiniger als wütende Mama",
+        "p": "Eine Figur mit wütendem Gesicht für die Mikrowelle. Mit Essig und Wasser gefüllt, dampft ihr der Ärger aus dem Kopf. Danach ist die Mikrowelle sauber und die Mama wieder ruhig. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "urteil",
+          "ton": "trocken",
+          "text": "Eine Figur mit wütendem Gesicht, gefüllt mit Essig und Wasser, ab in die Mikrowelle. Dann dampft ihr der Ärger aus dem Kopf. Braucht das jemand? Jede Büroküche, in der seit Wochen keiner putzt."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "absurd",
+          "text": "Papillon hier. Ich habe eine kleine Mama gesehen, der vor Wut Dampf aus dem Kopf steigt. Danach war die Mikrowelle sauber. Ich halte mich ab jetzt von Mikrowellen fern, nur zur Sicherheit."
+        },
+        {
+          "format": "frage",
+          "ton": "begeistert",
+          "text": "Wütend sein und dabei putzen: Diese kleine Figur kann beides. Essig und Wasser rein, Mikrowelle an, schon dampft es aus ihrem Kopf. Wer bei euch kocht am meisten über?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Diese Mama ist wütend, und genau das macht die Mikrowelle sauber. Essig und Wasser rein, dann dampft der Ärger aus ihrem Kopf.",
+          "hashtags": "#funddestages #wichtelgeschenk #kurios"
+        },
+        {
+          "text": "Wer in deiner Büroküche bräuchte diese wütende Mama am dringendsten?",
+          "hashtags": "#funddestages #wichteln #lustigegeschenke"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "Brainstream Angry Mama Microwave Cleaner, Green + Purple, Cleaning Figure for Microwave …",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B07PJRWDRZ",
+        "B0838KQRHQ"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Viele Händler verkaufen dieselbe Figur; Farbe kann abweichen."
+    }
+  },
+  {
+    "id": "f-0042",
+    "titel": "Wachsgießen für Silvester",
+    "gattung": "wachsgiessen",
+    "suchbegriff": "Wachsgießen Set Silvester",
+    "haendler": "amazon",
+    "asin": "B07KGBLR4H",
+    "kategorie": "spielwaren",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "silvester"
+    ],
+    "zielgruppe": [
+      "familie",
+      "er",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Wachsfiguren schmelzen, ins kalte Wasser gießen und aus der neuen Form die Zukunft lesen. Mit Löffel und Heft zum Deuten.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": false,
+      "k3": true,
+      "k4": false,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Set, um zu Silvester Wachs zu gießen.",
+      "k2": "Ein klassischer Brauch, keine ungewöhnliche Verbindung.",
+      "k3": "Die gegossenen Formen sind sofort ein Gesprächsthema.",
+      "k4": "Gibt es zu Silvester auch im Supermarkt.",
+      "k5": "Ein beliebtes Mitbringsel für die Silvesterfeier.",
+      "k6": "Fotos der Formen mit Deutung werden geteilt.",
+      "n1": "Passt genau zu Silvester.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "OpenRush zeigt 2.900 Suchen im Monat, im Dezember deutlich mehr.",
+      "p3": "Für Familien und für Paare."
+    },
+    "score": {
+      "kurios": 20,
+      "nachfrage": 20,
+      "kauf": 19,
+      "grund": 59
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Wachsgießen für Silvester: Die Zukunft in Wachs",
+        "p": "Wachsfiguren schmelzen, ins kalte Wasser gießen und aus der neuen Form die Zukunft lesen. Mit Löffel und Heft zum Deuten. Ob es ein Schiff wird oder eine Kartoffel, entscheidet das Wachs. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "pruefend",
+          "text": "Name: Wachsgießen für Silvester.\nBesonderheit: Aus einem Klumpen Wachs wird eine Prophezeiung.\nGeeignet für: alle, die im neuen Jahr gern wissen wollen, was eine Kartoffel bedeutet."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "begeistert",
+          "text": "Kurz vor Mitternacht hält Tante Gisela den Löffel über die Kerze. Das Wachs zischt ins Wasser, und alle beugen sich über das Heft, um zu erfahren, was ein Klecks mit drei Beinen bedeutet."
+        },
+        {
+          "format": "frage",
+          "ton": "trocken",
+          "text": "Wachs schmelzen, ins Wasser gießen, Form deuten. Das Heft zum Nachschlagen liegt dabei. Was hat euch das Wachs letztes Jahr vorhergesagt, und hat es gestimmt?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Silvester ohne Orakel? Wachs schmelzen, ins Wasser gießen und im Heft nachlesen, was die Form bedeutet.",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        },
+        {
+          "text": "Dein Wachs wird ein Klecks mit drei Beinen. Was bedeutet das fürs neue Jahr?",
+          "hashtags": "#funddestages #lustigegeschenke #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "UNGROL Gießkit: Nico Silvester Gießen (6 extra große Hohlfiguren) - Wachsgießen für Teenager und Erwachsene …",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B078RNVGXS",
+        "B07JQR1VLF"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Laut Suchtreffer sechs große Hohlfiguren, Löffel und Orakelheft; Inhalt auf der Seite prüfen."
+    }
+  },
+  {
+    "id": "f-0043",
+    "titel": "Schneemann-Set zum Anziehen",
+    "gattung": "schneemann-set",
+    "suchbegriff": "Schneemann Set Hut Schal Karottennase",
+    "haendler": "amazon",
+    "asin": "B0DLL2MB32",
+    "kategorie": "outdoor",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "winter",
+      "weihnachten"
+    ],
+    "zielgruppe": [
+      "familie",
+      "sie",
+      "er"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Hut, Schal, Karottennase und Knöpfe in einem Set. Der Schneemann bekommt ein Outfit, fehlt nur noch der Schnee.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Kleidungs-Set für den Schneemann.",
+      "k2": "Verbindet Verkleidung und Schneemann.",
+      "k3": "Der fertig angezogene Schneemann ist sofort zu sehen.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein nettes kleines Wintergeschenk.",
+      "k6": "Fotos vom angezogenen Schneemann werden geteilt.",
+      "n1": "Passt zu Winter und Weihnachten.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "OpenRush zeigt nur 140 Suchen im Monat, daher Nein.",
+      "p3": "Für Familien, für sie und für ihn."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 22,
+      "grund": 62
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Schneemann-Set: Outfit für den Wintergast",
+        "p": "Hut, Schal, Karottennase und Knöpfe in einem Set. Der Schneemann bekommt ein Outfit, fehlt nur noch der Schnee. Wer keinen Schnee hat, legt das Set eben griffbereit und wartet. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Ich, Papillon, habe noch nie einen Schneemann gebaut, ich friere zu schnell. Aber dieses Set mit Hut, Schal, Karottennase und Knöpfen würde ich sofort verschenken. Der Schnee muss nur noch mitspielen."
+        },
+        {
+          "format": "urteil",
+          "ton": "trocken",
+          "text": "Hut, Schal, Nase, Knöpfe, alles in einem Set für den Schneemann. Braucht das jemand? Nur, wer im Winter nicht noch einmal die Karotten aus dem Kühlschrank opfern will."
+        },
+        {
+          "format": "frage",
+          "ton": "absurd",
+          "text": "Endlich muss kein Schneemann mehr nackt im Garten stehen. Dieses Set bringt Hut, Schal, Karottennase und Knöpfe mit. Wie würdet ihr euren Schneemann nennen?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Hut, Schal, Karottennase und Knöpfe: Der Schneemann ist angezogen, jetzt fehlt nur noch der Schnee.",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        },
+        {
+          "text": "Schneemann bauen ohne Karotten aus dem Kühlschrank. Wer baut bei euch den ersten?",
+          "hashtags": "#funddestages #lustigegeschenke #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "Marooma 16-teiliges Schneemann-Dekorationsset, Niedliches Schneemann-Bastelset, Lustiges Bau-Schneemann-Zubehör …",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B07JBTFZVB",
+        "B0BFQHQ5Z3"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Laut Suchtreffer 16 Teile mit Hut, Schal, Nase und Knöpfen; genaue Teile auf der Seite prüfen."
+    }
+  },
+  {
+    "id": "f-0044",
+    "titel": "Aufblasbares Dino-Kostüm",
+    "gattung": "kostuem-dino",
+    "suchbegriff": "aufblasbares T-Rex Kostüm Erwachsene",
+    "haendler": "amazon",
+    "asin": "B091PT2YYQ",
+    "kategorie": "bekleidung",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "karneval",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein T-Rex zum Anziehen, den ein kleiner Lüfter aufbläst. Aus einem Menschen wird ein Dinosaurier mit zu kurzen Armen.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein aufblasbares Dinosaurier-Kostüm.",
+      "k2": "Verbindet Kostüm und Luftballon.",
+      "k3": "Ein riesiger T-Rex fällt sofort auf.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein beliebtes Geschenk für Kostümfeste.",
+      "k6": "Videos von tanzenden T-Rex werden oft geteilt.",
+      "n1": "Passt zu Karneval, der im Januar beginnt.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "OpenRush zeigt 2.400 Suchen im Monat.",
+      "p3": "Für ihn, für sie und für Kollegen."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 20,
+      "kauf": 25,
+      "grund": 75
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Aufblasbares Dino-Kostüm: T-Rex in einer Minute",
+        "p": "Ein T-Rex zum Anziehen, den ein kleiner Lüfter aufbläst. Aus einem Menschen wird ein Dinosaurier mit zu kurzen Armen. Auf jedem Kostümfest ist damit klar, wer am größten ist. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "mini-geschichte",
+          "ton": "absurd",
+          "text": "Auf der Karnevalsfeier geht die Tür auf, und ein T-Rex quetscht sich hinein. Er bestellt am Tresen zwei Berliner, kann sie mit seinen kurzen Armen aber leider nicht erreichen."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "trocken",
+          "text": "Name: aufblasbares Dino-Kostüm.\nBesonderheit: Ein kleiner Lüfter macht aus dir einen T-Rex.\nGeeignet für: Feiern, auf denen niemand mit einem Dinosaurier rechnet."
+        },
+        {
+          "format": "urteil",
+          "ton": "pruefend",
+          "text": "Prüfpunkt Größe: deutlich größer als vorher. Prüfpunkt Arme: deutlich zu kurz. Der Lüfter bläst den T-Rex auf. Braucht das jemand? Laut Prüfung jede Karnevalsfeier mindestens einmal."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein kleiner Lüfter, und schon bist du ein T-Rex mit zu kurzen Armen. Karneval kann kommen.",
+          "hashtags": "#funddestages #kurios #lustigegeschenke"
+        },
+        {
+          "text": "Wen aus deinem Freundeskreis würdest du gern als T-Rex sehen?",
+          "hashtags": "#funddestages #gibteswirklich #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "LUVSHINE Dino Costume Inflatable Costume Giant T-Rex Costume for Adults Halloween, Christmas, Birthday, Gift …",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0752WWB78",
+        "B0FLXNL2J8"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Lüfter braucht laut Händlern Batterien; Preisklasse kann je nach Händler darüber liegen."
+    }
+  },
+  {
+    "id": "f-0045",
+    "titel": "Vokuhila-Perücke",
+    "gattung": "peruecke",
+    "suchbegriff": "Vokuhila Perücke Herren 80er",
+    "haendler": "amazon",
+    "asin": "B0CM6DCD5Z",
+    "kategorie": "bekleidung",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "karneval",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "er",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Vorne kurz, hinten lang: die Frisur der Achtziger zum Aufsetzen. Fertig ist der Auftritt, ganz ohne Friseurtermin.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": false,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": false,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Eine Perücke mit der Frisur der Achtziger.",
+      "k2": "Eine Perücke, keine ungewöhnliche Verbindung.",
+      "k3": "Der Vokuhila ist sofort zu erkennen.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein klassisches Spaßgeschenk.",
+      "k6": "Fotos mit Vokuhila werden gern geteilt.",
+      "n1": "Passt zu Karneval, der im Januar beginnt.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "OpenRush zeigt 1.000 Suchen im Monat, im Januar fast dreimal so viele.",
+      "p3": "Vor allem für ihn und für Kollegen."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 20,
+      "kauf": 20,
+      "grund": 65
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Vokuhila-Perücke: Vorne kurz, hinten lang",
+        "p": "Vorne kurz, hinten lang: die Frisur der Achtziger zum Aufsetzen. Fertig ist der Auftritt, ganz ohne Friseurtermin. Wer sie aufsetzt, wird auf jeder Mottoparty gegrüßt wie ein alter Bekannter. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "frage",
+          "ton": "begeistert",
+          "text": "Vorne kurz, hinten lang, und das ganz ohne Friseur. Diese Perücke bringt die Frisur der Achtziger zurück auf jede Feier. Wer aus deiner Runde hat insgeheim schon immer davon geträumt?"
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "pruefend",
+          "text": "Bericht von Papillon: Perücke aufgesetzt, Spiegel befragt. Vorne kurz, hinten lang, alles nach Vorschrift. Ergebnis: Ich sehe aus wie ein Schmetterling, der 1986 einen Song aufgenommen hat."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "trocken",
+          "text": "Herbert kommt zur Mottoparty und sagt kein Wort. Er muss auch nichts sagen, denn hinten hängt der Vokuhila bis auf die Schultern."
+        }
+      ],
+      "social": [
+        {
+          "text": "Vorne kurz, hinten lang: Die Achtziger zum Aufsetzen, ganz ohne Friseurtermin.",
+          "hashtags": "#funddestages #lustigegeschenke #kurios"
+        },
+        {
+          "text": "Wem in deinem Freundeskreis würde der Vokuhila am besten stehen?",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "Festicy Vokuhila Perücke Herren I 80er Jahre Accessoires …",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B00BBLAZVQ",
+        "B0CW9HHPDJ"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Markenname im Titel; der Witz hängt nicht an der Marke."
+    }
+  },
+  {
+    "id": "f-0046",
+    "titel": "Fensterliege für Katzen",
+    "gattung": "katzen-fenster",
+    "suchbegriff": "Katzen Fensterliege Saugnapf",
+    "haendler": "amazon",
+    "asin": "B0BW5ZB43S",
+    "kategorie": "haustier",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "winter",
+      "einzug"
+    ],
+    "zielgruppe": [
+      "familie",
+      "sie",
+      "er"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine kleine Hängematte, die mit Saugnäpfen an der Fensterscheibe hängt. Die Katze schwebt am Fenster und beobachtet die Straße.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Eine Hängematte für Katzen am Fenster.",
+      "k2": "Verbindet Katzenbett und Saugnapf-Halter.",
+      "k3": "Eine schwebende Katze am Fenster fällt sofort auf.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein schönes Geschenk für Katzenleute.",
+      "k6": "Katzenfotos am Fenster werden sehr oft geteilt.",
+      "n1": "Passt zum Winter, wenn die Katze drinnen bleibt.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Familien, für sie und für ihn."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 19,
+      "grund": 59
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Fensterliege für Katzen: Logenplatz am Glas",
+        "p": "Eine kleine Hängematte, die mit Saugnäpfen an der Fensterscheibe hängt. Die Katze schwebt am Fenster und beobachtet die Straße. Von außen sieht es aus, als hätte das Haus eine pelzige Gardine. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "begeistert",
+          "text": "Name: Fensterliege für Katzen.\nBesonderheit: hängt mit Saugnäpfen an der Scheibe.\nGeeignet für: Katzen, die im Winter die Straße im Blick behalten wollen."
+        },
+        {
+          "format": "urteil",
+          "ton": "absurd",
+          "text": "Eine Hängematte, die an der Scheibe klebt, und darin eine Katze, die schwebt. Braucht das jemand? Die Nachbarn ganz sicher, die winken jetzt jeden Morgen zurück."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "trocken",
+          "text": "Seit Dienstag hängt Minka am Wohnzimmerfenster, in einer kleinen Hängematte an Saugnäpfen. Der Briefträger grüßt inzwischen zuerst sie."
+        }
+      ],
+      "social": [
+        {
+          "text": "Eine Hängematte an der Fensterscheibe, und die Katze schwebt über der Straße. Logenplatz für den Winter.",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        },
+        {
+          "text": "Würde deine Katze hier einziehen oder nur skeptisch gucken?",
+          "hashtags": "#funddestages #gibteswirklich #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "SEELENTIER Cat Window Lounger Hammock Cat Bed Window Hammock for Cats up to 20 kg …",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0C2H7G254",
+        "B0CD3M5R2L"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Tragkraft je Modell unterschiedlich, laut Händler bis 20 kg; hält nur an glatten Scheiben."
+    }
+  },
+  {
+    "id": "f-0047",
+    "titel": "Schlüsselfinder, der auf Pfeifen antwortet",
+    "gattung": "schluessel-pfeife",
+    "suchbegriff": "Schlüsselfinder Pfeifen",
+    "haendler": "amazon",
+    "asin": "B071VCXQV6",
+    "kategorie": "elektronik",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "wichteln",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Schlüsselanhänger, der piept und blinkt, sobald jemand pfeift. Schlüssel suchen wird so ein bisschen wie Hundetraining.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": false,
+      "k4": true,
+      "k5": true,
+      "k6": false,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Schlüsselanhänger, der auf Pfeifen piept.",
+      "k2": "Verbindet Schlüsselanhänger und Pfiff-Erkennung.",
+      "k3": "Sieht aus wie ein normaler Anhänger, der Witz zeigt sich erst beim Pfeifen.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein typisches Wichtelgeschenk.",
+      "k6": "Eher ein nützlicher Gag, Fotos werden selten geteilt.",
+      "n1": "Passt zum Wichteln.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "OpenRush zeigt 5.400 Suchen im Monat für Schlüsselfinder.",
+      "p3": "Für ihn, für sie und für Kollegen."
+    },
+    "score": {
+      "kurios": 20,
+      "nachfrage": 20,
+      "kauf": 19,
+      "grund": 59
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Schlüsselfinder, der auf Pfeifen antwortet",
+        "p": "Ein Schlüsselanhänger, der piept und blinkt, sobald jemand pfeift. Schlüssel suchen wird so ein bisschen wie Hundetraining. Nur dass der Schlüssel nicht angelaufen kommt. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "urteil",
+          "ton": "begeistert",
+          "text": "Kurz pfeifen, und der Schlüsselbund piept und blinkt zurück. Braucht das jemand? Alle, die morgens fünf Minuten vor der Tür nach dem Schlüssel suchen."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "absurd",
+          "text": "Jeden Morgen steht Jens im Flur und pfeift. Aus der Sofaritze piept es zurück, und sein Hund schaut beleidigt, weil diesmal nicht er gemeint war."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "pruefend",
+          "text": "Mein Prüfprotokoll, gez. Papillon: einmal gepfiffen, Schlüssel piept. Zweimal gepfiffen, Schlüssel blinkt. Dreimal gepfiffen, die Nachbarn schauen aus dem Fenster. Ergebnis: funktioniert, mit Nebenwirkungen."
+        }
+      ],
+      "social": [
+        {
+          "text": "Einmal pfeifen, und der Schlüssel piept zurück. Suchen wie beim Hundetraining.",
+          "hashtags": "#funddestages #wichtelgeschenk #kurios"
+        },
+        {
+          "text": "Wo hast du deinen Schlüssel zuletzt wiedergefunden?",
+          "hashtags": "#funddestages #wichteln #gibteswirklich"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "LED-Schlüsselfinder zum Finden verlorener Schlüssel, Schlüsselanhänger zum Pfeifen, mit Signalton, blinkend Schwarz …",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0CQ2NQZHW",
+        "B07QKD5WZD"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Laut Kundenstimmen reagiert er teils auch auf andere laute Geräusche."
+    }
+  },
+  {
+    "id": "f-0048",
+    "titel": "Brillenhalter als Mops",
+    "gattung": "brillen-hund",
+    "suchbegriff": "Brillenhalter Hund Mops",
+    "haendler": "amazon",
+    "asin": "B09MT4GQNY",
+    "kategorie": "haushalt",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "geburtstag",
+      "einzug"
+    ],
+    "zielgruppe": [
+      "sie",
+      "er",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein kleiner Mops aus Kunstharz, auf dessen Nase die Brille abgelegt wird. Er trägt sie mit mehr Würde als man selbst.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": false,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Brillenständer in Form eines Mopses.",
+      "k2": "Verbindet Brillenablage und Hundefigur.",
+      "k3": "Der Mops mit Brille ist sofort komisch.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein kleines Geschenk für Brillenträger.",
+      "k6": "Fotos vom Mops mit Brille werden geteilt.",
+      "n1": "Kein Anlass in den nächsten 45 Tagen, passt eher zum Geburtstag.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für sie, für ihn und für Kollegen."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 0,
+      "kauf": 25,
+      "grund": 55
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Brillenhalter als Mops: Er trägt sie für dich",
+        "p": "Ein kleiner Mops aus Kunstharz, auf dessen Nase die Brille abgelegt wird. Er trägt sie mit mehr Würde als man selbst. Die Brille liegt nie wieder irgendwo herum, sie hat jetzt einen festen Besitzer. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "frage",
+          "ton": "trocken",
+          "text": "Die Brille kommt abends auf die Nase eines kleinen Mopses. Der trägt sie mit mehr Würde als man selbst. Wo liegt deine Brille gerade?"
+        },
+        {
+          "format": "steckbrief",
+          "ton": "absurd",
+          "text": "Name: Brillenhalter als Mops.\nBesonderheit: sieht mit deiner Brille klüger aus als du.\nGeeignet für: Menschen, die ihre Brille jeden Morgen im Kühlschrank suchen."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Papillon meldet sich vom Schreibtisch: Hier sitzt ein kleiner Mops und trägt eine Brille. Er sieht aus wie ein Professor. Ich habe ihm meine Flügel erklärt, er hat nur ernst genickt."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein kleiner Mops, der deine Brille trägt. Und zwar mit mehr Würde als du.",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        },
+        {
+          "text": "Wer in deinem Umfeld sucht ständig seine Brille?",
+          "hashtags": "#funddestages #lustigegeschenke #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "Cartoon-Brillenhalter, niedlicher Hund, Brillenständer, Kunstharz, Sonnenbrillen-Display, Tierform … (Mops)",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B09MT4485Y",
+        "B099RMQ7Y2"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Gleiche Reihe in mehreren Hunderassen; Mops ist eine Variante."
+    }
+  },
+  {
+    "id": "f-0049",
+    "titel": "Riesen-Gummibär",
+    "gattung": "riesen-suess",
+    "suchbegriff": "Gummibär extra groß 28 cm",
+    "haendler": "amazon",
+    "asin": "B008X6VWAU",
+    "kategorie": "lebensmittel",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "silvester",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "familie",
+      "kollegen",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein einzelner Gummibär, 28 Zentimeter groß und anderthalb Kilo schwer. Teilen ist ausdrücklich erlaubt.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein einzelner, riesiger Gummibär.",
+      "k2": "Verbindet Naschwerk und Übergröße.",
+      "k3": "Die Größe ist sofort zu sehen.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein typisches Spaßgeschenk für Feiern.",
+      "k6": "Fotos neben dem Riesenbären werden geteilt.",
+      "n1": "Passt zur Silvesterfeier.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Familien, für Kollegen und für sie."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 15,
+      "grund": 55
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Riesen-Gummibär: 28 Zentimeter zum Teilen",
+        "p": "Ein einzelner Gummibär, 28 Zentimeter groß und anderthalb Kilo schwer. Teilen ist ausdrücklich erlaubt. Wo man anfängt, bleibt eine Frage, die jede Runde anders beantwortet. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "urteil",
+          "ton": "pruefend",
+          "text": "Messung ergab: ein Gummibär, 28 Zentimeter groß, anderthalb Kilo schwer. Braucht das jemand? Nach Prüfung jede Silvesterrunde, die sich über die Reihenfolge streiten möchte."
+        },
+        {
+          "format": "frage",
+          "ton": "absurd",
+          "text": "Ein Gummibär so groß wie ein Unterarm. Er sitzt auf dem Tisch und sieht alle an. Wo fängst du an: Ohr, Bein oder doch der Bauch?"
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "begeistert",
+          "text": "Um halb zwölf stellt Sara einen Gummibären auf den Tisch, groß wie eine Thermoskanne. Bis Mitternacht hat jeder ein Stück, und der Bär hat nur noch ein Ohr."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein Gummibär, 28 Zentimeter groß. Teilen ist erlaubt, aber wer bekommt das Ohr?",
+          "hashtags": "#funddestages #kurios #lustigegeschenke"
+        },
+        {
+          "text": "Wo fängst du an, wenn dieser Bär vor dir sitzt?",
+          "hashtags": "#funddestages #gibteswirklich #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "Gummy Bear Extra Large 28 cm 1.5 kg Fruit Gum Pink …",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B007XR5314",
+        "B007O6KYGS"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Gibt es in mehreren Farben und Gewichten; der Hauptlink ist laut Titel pink."
+    }
+  },
+  {
+    "id": "f-0050",
+    "titel": "Handschuhe zum Kartoffelschälen",
+    "gattung": "schael-handschuh",
+    "suchbegriff": "Kartoffel Schälhandschuhe",
+    "haendler": "amazon",
+    "asin": "B000RNUD70",
+    "kategorie": "kueche",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "einzug",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "familie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Handschuhe mit rauen Noppen innen an der Hand. Die Kartoffel wird unter Wasser gerieben, und die Schale soll sich lösen.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-06"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": false,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Handschuhe, mit denen man Kartoffeln schält.",
+      "k2": "Verbindet Handschuh und Sparschäler.",
+      "k3": "Kartoffeln mit Handschuhen reiben sieht sofort seltsam aus.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein lustiges kleines Küchengeschenk.",
+      "k6": "Videos vom Schälen mit den Händen werden geteilt.",
+      "n1": "Kein Anlass in den nächsten 45 Tagen, passt eher zum Einzug.",
+      "n2": "Die Video-Suche (deutsch, letzte 30 Tage) zeigte keinen Treffer zu diesem Produkt.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für ihn, für sie und für Familien."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 0,
+      "kauf": 25,
+      "grund": 55
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-50",
+    "texte": {
+      "web": {
+        "h": "Handschuhe zum Kartoffelschälen",
+        "p": "Handschuhe mit rauen Noppen innen an der Hand. Die Kartoffel wird unter Wasser gerieben, und die Schale soll sich lösen. Wer sonst beim Schälen flucht, hat jetzt wenigstens warme Hände dabei. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "trocken",
+          "text": "Name: Handschuhe zum Kartoffelschälen.\nBesonderheit: raue Noppen an der Innenseite.\nGeeignet für: alle, die beim Schälen gern die Hände statt des Schälers benutzen."
+        },
+        {
+          "format": "frage",
+          "ton": "pruefend",
+          "text": "Versuchsaufbau: Handschuhe an, Kartoffel unter Wasser, kräftig reiben. Die Schale soll sich dabei lösen. Wer bei euch schält die Kartoffeln, und würde diese Person das testen?"
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "begeistert",
+          "text": "Am Sonntag gibt es Kartoffelsalat, und Opa zieht zum ersten Mal Handschuhe mit Noppen an. Er reibt jede Kartoffel unter dem Wasserhahn, als würde er sie trösten."
+        }
+      ],
+      "social": [
+        {
+          "text": "Handschuhe mit Noppen, Kartoffel unter Wasser reiben, und die Schale soll abgehen. Küche mit bloßen Händen.",
+          "hashtags": "#funddestages #kurios #gibteswirklich"
+        },
+        {
+          "text": "Schälst du lieber mit dem Schäler oder würdest du die Handschuhe testen?",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-06",
+    "geaendert": "2026-12-06",
+    "produkt": {
+      "titel_gesehen": "Tater Mitts Kartoffelhandschuhe zum schnellen Schälen …",
+      "gefunden_am": "2026-12-06",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B06XR4PK35",
+        "B07BWC1HTB"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Markenname im Titel; Kundenstimmen gemischt, bei glatten Kartoffeln klappt es besser."
+    }
   }
 ]
