@@ -3963,7 +3963,7 @@
       "kauf": 25,
       "grund": 65
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -3998,7 +3998,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4009,9 +4013,9 @@
         "B07PJRWDRZ",
         "B0838KQRHQ"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Viele Händler verkaufen dieselbe Figur; Farbe kann abweichen."
     }
   },
@@ -4070,7 +4074,7 @@
       "kauf": 19,
       "grund": 59
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -4105,7 +4109,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4116,9 +4124,9 @@
         "B078RNVGXS",
         "B07JQR1VLF"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Laut Suchtreffer sechs große Hohlfiguren, Löffel und Orakelheft; Inhalt auf der Seite prüfen."
     }
   },
@@ -4178,7 +4186,7 @@
       "kauf": 22,
       "grund": 62
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -4213,7 +4221,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4224,9 +4236,9 @@
         "B07JBTFZVB",
         "B0BFQHQ5Z3"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Laut Suchtreffer 16 Teile mit Hut, Schal, Nase und Knöpfen; genaue Teile auf der Seite prüfen."
     }
   },
@@ -4286,7 +4298,7 @@
       "kauf": 25,
       "grund": 75
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -4321,7 +4333,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4332,9 +4348,9 @@
         "B0752WWB78",
         "B0FLXNL2J8"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Lüfter braucht laut Händlern Batterien; Preisklasse kann je nach Händler darüber liegen."
     }
   },
@@ -4393,7 +4409,7 @@
       "kauf": 20,
       "grund": 65
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -4428,7 +4444,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4439,9 +4459,9 @@
         "B00BBLAZVQ",
         "B0CW9HHPDJ"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Markenname im Titel; der Witz hängt nicht an der Marke."
     }
   },
@@ -4501,7 +4521,7 @@
       "kauf": 19,
       "grund": 59
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -4536,7 +4556,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4547,9 +4571,9 @@
         "B0C2H7G254",
         "B0CD3M5R2L"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Tragkraft je Modell unterschiedlich, laut Händler bis 20 kg; hält nur an glatten Scheiben."
     }
   },
@@ -4609,7 +4633,7 @@
       "kauf": 19,
       "grund": 59
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -4644,7 +4668,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4655,9 +4683,9 @@
         "B0CQ2NQZHW",
         "B07QKD5WZD"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Laut Kundenstimmen reagiert er teils auch auf andere laute Geräusche."
     }
   },
@@ -4717,7 +4745,7 @@
       "kauf": 25,
       "grund": 55
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -4752,7 +4780,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4763,9 +4795,9 @@
         "B09MT4485Y",
         "B099RMQ7Y2"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Gleiche Reihe in mehreren Hunderassen; Mops ist eine Variante."
     }
   },
@@ -4825,7 +4857,7 @@
       "kauf": 15,
       "grund": 55
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -4860,7 +4892,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4871,9 +4907,9 @@
         "B007XR5314",
         "B007O6KYGS"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Gibt es in mehreren Farben und Gewichten; der Hauptlink ist laut Titel pink."
     }
   },
@@ -4933,7 +4969,7 @@
       "kauf": 25,
       "grund": 55
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-50",
     "texte": {
       "web": {
@@ -4968,7 +5004,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-06",
+      "bezug": "F-AE-20261206"
+    },
     "angelegt": "2026-12-06",
     "geaendert": "2026-12-06",
     "produkt": {
@@ -4979,9 +5019,9 @@
         "B06XR4PK35",
         "B07BWC1HTB"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-06",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261206",
       "hinweis": "Markenname im Titel; Kundenstimmen gemischt, bei glatten Kartoffeln klappt es besser."
     }
   }
