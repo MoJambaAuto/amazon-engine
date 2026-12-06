@@ -174,5 +174,13 @@
     "quiz": "qz-0034",
     "erinnerung": "er-0060",
     "date": "dt-0016"
+  },
+  "2026-12-19": {
+    "frage": "fr-0305",
+    "piek": "pk-0220",
+    "wissen": "wi-0119",
+    "quiz": "qz-0069",
+    "erinnerung": "er-0012",
+    "date": "dt-0016"
   }
 }

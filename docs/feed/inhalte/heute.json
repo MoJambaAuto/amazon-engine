@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-05T13:13:13.737Z",
-  "datum": "2026-12-05",
+  "erzeugt": "2026-12-06T06:35:41.373Z",
+  "datum": "2026-12-06",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0098",
-    "t": "Welche Plätzchen müssen bei uns unbedingt auf den Teller?"
+    "id": "fr-0005",
+    "t": "Was war unser bester Tag in diesem Jahr?"
   },
   "piek": {
-    "id": "pk-0066",
-    "c": "unaufgefordert",
-    "t": "Pack heute ein Geschenk für {r} ein – auch wenn es nur eine Kleinigkeit ist."
+    "id": "pk-0007",
+    "c": "aufmerksamkeit",
+    "t": "Merk dir heute einen Satz von {r} und greif ihn morgen wieder auf."
   },
   "wissen": {
-    "id": "wi-0028",
-    "t": "Die Raupe des Landkärtchens ist die einzige an Brennnesseln mit zwei Dornen am Kopf."
+    "id": "wi-0005",
+    "t": "Raupen sind wählerische Esser: Viele Arten fressen nur an ganz bestimmten Pflanzen."
   },
   "quiz": {
-    "id": "qz-0009",
+    "id": "qz-0022",
     "w": 1,
-    "s": "Der Schwalbenschwanz gehört zu den größten Schmetterlingen Mitteleuropas.",
-    "x": "Er erreicht bis zu acht Zentimeter Spannweite."
+    "s": "Admiral-Männchen warten auf Hügeln auf die Weibchen.",
+    "x": "Das nennt man „Hill-Topping“."
   },
   "erinnerung": {
-    "id": "er-0109",
-    "t": "Weißt du noch, wie wir zum ersten Mal zusammen Plätzchen gebacken haben?"
+    "id": "er-0086",
+    "t": "Weißt du noch, was uns an einem Abend ohne Strom oder Internet eingefallen ist?"
   },
   "date": {
     "id": "dt-0057",

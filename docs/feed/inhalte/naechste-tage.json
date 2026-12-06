@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-05T13:13:13.737Z",
+  "erzeugt": "2026-12-06T06:35:41.373Z",
   "tage": [
-    {
-      "datum": "2026-12-05",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0098",
-        "t": "Welche Plätzchen müssen bei uns unbedingt auf den Teller?"
-      },
-      "piek": {
-        "id": "pk-0066",
-        "c": "unaufgefordert",
-        "t": "Pack heute ein Geschenk für {r} ein – auch wenn es nur eine Kleinigkeit ist."
-      },
-      "wissen": {
-        "id": "wi-0028",
-        "t": "Die Raupe des Landkärtchens ist die einzige an Brennnesseln mit zwei Dornen am Kopf."
-      },
-      "quiz": {
-        "id": "qz-0009",
-        "w": 1,
-        "s": "Der Schwalbenschwanz gehört zu den größten Schmetterlingen Mitteleuropas.",
-        "x": "Er erreicht bis zu acht Zentimeter Spannweite."
-      },
-      "erinnerung": {
-        "id": "er-0109",
-        "t": "Weißt du noch, wie wir zum ersten Mal zusammen Plätzchen gebacken haben?"
-      },
-      "date": {
-        "id": "dt-0057",
-        "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
-      }
-    },
     {
       "datum": "2026-12-06",
       "anlaesse": [
@@ -485,6 +450,41 @@
       "erinnerung": {
         "id": "er-0060",
         "t": "Weißt du noch unseren ersten gemeinsamen Kinoabend? Welcher Film lief?"
+      },
+      "date": {
+        "id": "dt-0016",
+        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
+      }
+    },
+    {
+      "datum": "2026-12-19",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0305",
+        "t": "Wem würdest du gern heimlich eine Freude machen – und wie?"
+      },
+      "piek": {
+        "id": "pk-0220",
+        "c": "neu",
+        "t": "Schreibt heute einander einen Adventsgruß mit der Hand."
+      },
+      "wissen": {
+        "id": "wi-0119",
+        "t": "Die Raupen des Großen Fuchses fressen vor allem Blätter der Sal-Weide, außerdem Zitterpappel und Apfelbaum."
+      },
+      "quiz": {
+        "id": "qz-0069",
+        "w": 0,
+        "s": "Die meisten Zitronenfalter erwachen erst im Hochsommer aus der Winterruhe.",
+        "x": "Sie verlassen ihre Quartiere meist schon im März, die meisten fliegen im April."
+      },
+      "erinnerung": {
+        "id": "er-0012",
+        "t": "Weißt du noch, wann wir zum ersten Mal richtig gemeinsam gelacht haben?"
       },
       "date": {
         "id": "dt-0016",
