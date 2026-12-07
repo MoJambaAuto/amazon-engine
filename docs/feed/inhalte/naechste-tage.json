@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-06T13:17:09.201Z",
+  "erzeugt": "2026-12-07T10:02:23.327Z",
   "tage": [
-    {
-      "datum": "2026-12-06",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0005",
-        "t": "Was war unser bester Tag in diesem Jahr?"
-      },
-      "piek": {
-        "id": "pk-0007",
-        "c": "aufmerksamkeit",
-        "t": "Merk dir heute einen Satz von {r} und greif ihn morgen wieder auf."
-      },
-      "wissen": {
-        "id": "wi-0005",
-        "t": "Raupen sind wählerische Esser: Viele Arten fressen nur an ganz bestimmten Pflanzen."
-      },
-      "quiz": {
-        "id": "qz-0022",
-        "w": 1,
-        "s": "Admiral-Männchen warten auf Hügeln auf die Weibchen.",
-        "x": "Das nennt man „Hill-Topping“."
-      },
-      "erinnerung": {
-        "id": "er-0086",
-        "t": "Weißt du noch, was uns an einem Abend ohne Strom oder Internet eingefallen ist?"
-      },
-      "date": {
-        "id": "dt-0057",
-        "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
-      }
-    },
     {
       "datum": "2026-12-07",
       "anlaesse": [
@@ -485,6 +450,41 @@
       "erinnerung": {
         "id": "er-0012",
         "t": "Weißt du noch, wann wir zum ersten Mal richtig gemeinsam gelacht haben?"
+      },
+      "date": {
+        "id": "dt-0016",
+        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
+      }
+    },
+    {
+      "datum": "2026-12-20",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0069",
+        "t": "Was hat dich an mir am Anfang überrascht?"
+      },
+      "piek": {
+        "id": "pk-0147",
+        "c": "unaufgefordert",
+        "t": "Räum heute das Auto oder den Rucksack auf und leg etwas Schönes hinein."
+      },
+      "wissen": {
+        "id": "wi-0099",
+        "t": "Der Distelfalter ist ein Wanderfalter: Er lässt sich vom Wind tragen und kommt so mit wenig Kraftaufwand sehr weit."
+      },
+      "quiz": {
+        "id": "qz-0059",
+        "w": 0,
+        "s": "Nachtfalter klappen ihre Flügel in Ruhe nach oben zusammen.",
+        "x": "Das machen Tagfalter. Nachtfalter legen sie an oder spreizen sie."
+      },
+      "erinnerung": {
+        "id": "er-0097",
+        "t": "Weißt du noch, wie wir uns zum ersten Mal ein Eis geteilt haben?"
       },
       "date": {
         "id": "dt-0016",

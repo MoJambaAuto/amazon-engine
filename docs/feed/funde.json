@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-0003",
+    "slug": "f-0003-schreibtisch-boxsack",
+    "datum": "2026-12-07",
+    "titel": "Schreibtisch-Boxsack",
+    "text_h": "Schreibtisch-Boxsack für Tage voller Besprechungen",
+    "text_p": "Ein kleiner Boxsack mit Saugnapf für den Schreibtisch. Für Tage mit zu vielen Besprechungen. Ein Wichtelgeschenk für Kolleginnen und Kollegen mit vollem Kalender. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B0C1TMQ78L",
+    "link": "https://www.amazon.de/dp/B0C1TMQ78L/ref=nosim?tag=schmetterlingsfutter-21",
+    "anlaesse": [
+      "wichteln",
+      "geburtstag"
+    ],
+    "kategorie": "spielwaren"
+  },
+  {
     "id": "f-0027",
     "slug": "f-0027-eiswuerfelform-als-gehirn",
     "datum": "2026-12-05",

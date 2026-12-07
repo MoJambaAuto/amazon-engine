@@ -1,36 +1,36 @@
 {
-  "erzeugt": "2026-12-06T13:17:09.201Z",
-  "datum": "2026-12-06",
+  "erzeugt": "2026-12-07T10:02:23.327Z",
+  "datum": "2026-12-07",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0005",
-    "t": "Was war unser bester Tag in diesem Jahr?"
+    "id": "fr-0095",
+    "t": "Was war dein schönstes Weihnachten – und warum?"
   },
   "piek": {
-    "id": "pk-0007",
+    "id": "pk-0063",
     "c": "aufmerksamkeit",
-    "t": "Merk dir heute einen Satz von {r} und greif ihn morgen wieder auf."
+    "t": "Schreib {r} heute einen Wunschzettel – nur mit Dingen, die kein Geld kosten."
   },
   "wissen": {
-    "id": "wi-0005",
-    "t": "Raupen sind wählerische Esser: Viele Arten fressen nur an ganz bestimmten Pflanzen."
+    "id": "wi-0017",
+    "t": "In milden Gegenden Süddeutschlands kann man Taubenschwänzchen inzwischen in jedem Monat des Jahres sehen."
   },
   "quiz": {
-    "id": "qz-0022",
-    "w": 1,
-    "s": "Admiral-Männchen warten auf Hügeln auf die Weibchen.",
-    "x": "Das nennt man „Hill-Topping“."
+    "id": "qz-0023",
+    "w": 0,
+    "s": "Taubenschwänzchen überwintern bei uns als Raupe.",
+    "x": "Sie überwintern als fertige Falter, vertragen aber keinen Frost."
   },
   "erinnerung": {
-    "id": "er-0086",
-    "t": "Weißt du noch, was uns an einem Abend ohne Strom oder Internet eingefallen ist?"
+    "id": "er-0033",
+    "t": "Weißt du noch, was wir an einem Adventssonntag gemacht haben, der uns geblieben ist?"
   },
   "date": {
-    "id": "dt-0057",
-    "t": "Eine kleine Tauschaktion: Jeder bringt etwas Selbstgemachtes mit, das der andere noch nie gesehen hat."
+    "id": "dt-0062",
+    "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
   }
 }
