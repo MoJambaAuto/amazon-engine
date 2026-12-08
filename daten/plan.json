@@ -164,5 +164,12 @@
   },
   "2026-12-20": {
     "art": "rueckblick"
+  },
+  "2026-12-21": {
+    "art": "fund",
+    "fund": "f-0044",
+    "ton": "absurd",
+    "format": "mini-geschichte",
+    "fassung": 0
   }
 }

@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-07T15:04:04.372Z",
+  "erzeugt": "2026-12-08T06:36:22.009Z",
   "tage": [
-    {
-      "datum": "2026-12-07",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0095",
-        "t": "Was war dein schönstes Weihnachten – und warum?"
-      },
-      "piek": {
-        "id": "pk-0063",
-        "c": "aufmerksamkeit",
-        "t": "Schreib {r} heute einen Wunschzettel – nur mit Dingen, die kein Geld kosten."
-      },
-      "wissen": {
-        "id": "wi-0017",
-        "t": "In milden Gegenden Süddeutschlands kann man Taubenschwänzchen inzwischen in jedem Monat des Jahres sehen."
-      },
-      "quiz": {
-        "id": "qz-0023",
-        "w": 0,
-        "s": "Taubenschwänzchen überwintern bei uns als Raupe.",
-        "x": "Sie überwintern als fertige Falter, vertragen aber keinen Frost."
-      },
-      "erinnerung": {
-        "id": "er-0033",
-        "t": "Weißt du noch, was wir an einem Adventssonntag gemacht haben, der uns geblieben ist?"
-      },
-      "date": {
-        "id": "dt-0062",
-        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
-      }
-    },
     {
       "datum": "2026-12-08",
       "anlaesse": [
@@ -489,6 +454,41 @@
       "date": {
         "id": "dt-0016",
         "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
+      }
+    },
+    {
+      "datum": "2026-12-21",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0304",
+        "t": "Welches Geschenk würdest du gern einmal selbst basteln?"
+      },
+      "piek": {
+        "id": "pk-0218",
+        "c": "neu",
+        "t": "Backt heute ein paar Plätzchen und verteilt sie an Menschen, die ihr mögt."
+      },
+      "wissen": {
+        "id": "wi-0082",
+        "t": "Beide Aurorafalter-Geschlechter tragen mittig auf der Vorderflügel-Oberseite einen kleinen schwarzen Punkt."
+      },
+      "quiz": {
+        "id": "qz-0070",
+        "w": 1,
+        "s": "Beim Aurorafalter haben nur die Männchen orange Flügelspitzen.",
+        "x": "Die Weibchen sind nahezu rein weiß."
+      },
+      "erinnerung": {
+        "id": "er-0027",
+        "t": "Weißt du noch den Moment, in dem wir wussten: Wir bleiben zusammen?"
+      },
+      "date": {
+        "id": "dt-0043",
+        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
       }
     }
   ]

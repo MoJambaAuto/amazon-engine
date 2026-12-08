@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-07T15:04:04.372Z",
-  "datum": "2026-12-07",
+  "erzeugt": "2026-12-08T06:36:22.009Z",
+  "datum": "2026-12-08",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0095",
-    "t": "Was war dein schönstes Weihnachten – und warum?"
+    "id": "fr-0028",
+    "t": "Was macht für dich einen perfekten Sonntag aus?"
   },
   "piek": {
-    "id": "pk-0063",
-    "c": "aufmerksamkeit",
-    "t": "Schreib {r} heute einen Wunschzettel – nur mit Dingen, die kein Geld kosten."
+    "id": "pk-0022",
+    "c": "unaufgefordert",
+    "t": "Mach {r} morgen früh den Kaffee oder Tee – genau so, wie {r} ihn mag."
   },
   "wissen": {
-    "id": "wi-0017",
-    "t": "In milden Gegenden Süddeutschlands kann man Taubenschwänzchen inzwischen in jedem Monat des Jahres sehen."
+    "id": "wi-0020",
+    "t": "Der Admiral verdankt seinen Namen der Flügelfärbung, die an eine Uniform erinnert."
   },
   "quiz": {
-    "id": "qz-0023",
+    "id": "qz-0014",
     "w": 0,
-    "s": "Taubenschwänzchen überwintern bei uns als Raupe.",
-    "x": "Sie überwintern als fertige Falter, vertragen aber keinen Frost."
+    "s": "Ein Taubenschwänzchen schafft in fünf Minuten höchstens zehn Blüten.",
+    "x": "Es schafft mehr als hundert."
   },
   "erinnerung": {
-    "id": "er-0033",
-    "t": "Weißt du noch, was wir an einem Adventssonntag gemacht haben, der uns geblieben ist?"
+    "id": "er-0025",
+    "t": "Weißt du noch, wann ich zum ersten Mal bei dir war?"
   },
   "date": {
     "id": "dt-0062",
