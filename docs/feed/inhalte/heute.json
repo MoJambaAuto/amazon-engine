@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-08T15:24:49.197Z",
-  "datum": "2026-12-08",
+  "erzeugt": "2026-12-09T06:36:29.118Z",
+  "datum": "2026-12-09",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0028",
-    "t": "Was macht für dich einen perfekten Sonntag aus?"
+    "id": "fr-0096",
+    "t": "Welches Weihnachtslied kannst du nicht mehr hören?"
   },
   "piek": {
-    "id": "pk-0022",
-    "c": "unaufgefordert",
-    "t": "Mach {r} morgen früh den Kaffee oder Tee – genau so, wie {r} ihn mag."
+    "id": "pk-0064",
+    "c": "neu",
+    "t": "Backt heute zusammen eine Sorte Plätzchen. Wer verliert beim Abschmecken, spült."
   },
   "wissen": {
-    "id": "wi-0020",
-    "t": "Der Admiral verdankt seinen Namen der Flügelfärbung, die an eine Uniform erinnert."
+    "id": "wi-0039",
+    "t": "Der Ameisenbläuling schlüpft mitten im Ameisennest – und muss schnell raus, denn seine Tarnung ist dann weg."
   },
   "quiz": {
-    "id": "qz-0014",
-    "w": 0,
-    "s": "Ein Taubenschwänzchen schafft in fünf Minuten höchstens zehn Blüten.",
-    "x": "Es schafft mehr als hundert."
+    "id": "qz-0054",
+    "w": 1,
+    "s": "Die Raupe des Landkärtchens hat zwei Dornen am Kopf.",
+    "x": "Als einzige Raupe an Brennnesseln."
   },
   "erinnerung": {
-    "id": "er-0025",
-    "t": "Weißt du noch, wann ich zum ersten Mal bei dir war?"
+    "id": "er-0110",
+    "t": "Weißt du noch, was uns beim Wichteln einmal richtig überrascht hat?"
   },
   "date": {
     "id": "dt-0062",

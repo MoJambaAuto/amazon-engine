@@ -1,21 +1,22 @@
 {
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "art": "fund",
   "fund": {
-    "id": "f-0026",
-    "slug": "f-0026-tuerstopper-als-eingeklemmtes-maennchen",
-    "datum": "2026-12-08",
-    "titel": "Türstopper als eingeklemmtes Männchen",
-    "text_h": "Türstopper: ein Männchen hält die Tür auf",
-    "text_p": "Eine kleine Figur stemmt sich mit aller Kraft gegen die Tür. Sie sieht aus, als bräuchte sie Hilfe, und sorgt bei jedem Besuch für einen zweiten Blick. Der Knopf führt direkt zum Produkt bei Amazon.",
-    "asin": "B082WX9FZP",
-    "link": "https://www.amazon.de/dp/B082WX9FZP/ref=nosim?tag=schmetterlingsfutter-21",
+    "id": "f-0009",
+    "slug": "f-0009-wecker-der-weglaeuft",
+    "datum": "2026-12-09",
+    "titel": "Wecker, der wegläuft",
+    "text_h": "Wecker, der wegläuft: Ausschalten nur im Stehen",
+    "text_p": "Er klingelt, springt vom Nachttisch und rollt davon. Ausschalten geht nur im Stehen. Für alle, die morgens die Schlummertaste zu gut kennen. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B000PWLTNA",
+    "link": "https://www.amazon.de/dp/B000PWLTNA/ref=nosim?tag=schmetterlingsfutter-21",
     "anlaesse": [
-      "wichteln",
+      "weihnachten",
+      "geburtstag",
       "einzug"
     ],
-    "kategorie": "haushalt"
+    "kategorie": "elektronik"
   },
-  "kanal_text": "Anzeige · Papillons Fund des Tages\n\nIch, Papillon, wollte helfen. Da stemmt sich eine kleine Figur mit aller Kraft gegen die Tür, seit Stunden schon. Dann habe ich verstanden: Das ist ihr Beruf. Türstopper.\n\n👉 Bei Amazon ansehen: https://www.amazon.de/dp/B082WX9FZP/ref=nosim?tag=schmetterlingsfutter-21\n\n💌 Gefällt dir? Schick den Fund an deinen Schatz.\n\nAlle Funde: schmetterlingsfutter.de/funde\n\nAuch bei Telegram: t.me/papillonsfund\n\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
-  "social_text": "Anzeige · Eine kleine Figur stemmt sich mit aller Kraft gegen die Tür.\n\nDen Link gibt es im WhatsApp- und Telegram-Kanal „Papillons Fund des Tages“ (Link im Profil).\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.\n\n#funddestages #gibteswirklich #wichtelgeschenk"
+  "kanal_text": "Anzeige · Papillons Fund des Tages\n\nSechs Uhr, es klingelt. Der Wecker springt vom Nachttisch, rollt unter den Schrank, und der Tag beginnt auf Knien.\n\n👉 Bei Amazon ansehen: https://www.amazon.de/dp/B000PWLTNA/ref=nosim?tag=schmetterlingsfutter-21\n\n💌 Gefällt dir? Schick den Fund an deinen Schatz.\n\nAlle Funde: schmetterlingsfutter.de/funde\n\nAuch bei Telegram: t.me/papillonsfund\n\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
+  "social_text": "Anzeige · Klingelt, springt vom Nachttisch und rollt davon. Ausschalten geht nur im Stehen.\n\nDen Link gibt es im WhatsApp- und Telegram-Kanal „Papillons Fund des Tages“ (Link im Profil).\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.\n\n#funddestages #gibteswirklich #geschenkidee"
 }

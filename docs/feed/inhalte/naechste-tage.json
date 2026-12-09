@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-08T15:24:49.197Z",
+  "erzeugt": "2026-12-09T06:36:29.118Z",
   "tage": [
-    {
-      "datum": "2026-12-08",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0028",
-        "t": "Was macht für dich einen perfekten Sonntag aus?"
-      },
-      "piek": {
-        "id": "pk-0022",
-        "c": "unaufgefordert",
-        "t": "Mach {r} morgen früh den Kaffee oder Tee – genau so, wie {r} ihn mag."
-      },
-      "wissen": {
-        "id": "wi-0020",
-        "t": "Der Admiral verdankt seinen Namen der Flügelfärbung, die an eine Uniform erinnert."
-      },
-      "quiz": {
-        "id": "qz-0014",
-        "w": 0,
-        "s": "Ein Taubenschwänzchen schafft in fünf Minuten höchstens zehn Blüten.",
-        "x": "Es schafft mehr als hundert."
-      },
-      "erinnerung": {
-        "id": "er-0025",
-        "t": "Weißt du noch, wann ich zum ersten Mal bei dir war?"
-      },
-      "date": {
-        "id": "dt-0062",
-        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
-      }
-    },
     {
       "datum": "2026-12-09",
       "anlaesse": [
@@ -485,6 +450,41 @@
       "erinnerung": {
         "id": "er-0027",
         "t": "Weißt du noch den Moment, in dem wir wussten: Wir bleiben zusammen?"
+      },
+      "date": {
+        "id": "dt-0043",
+        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
+      }
+    },
+    {
+      "datum": "2026-12-22",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0064",
+        "t": "Was würdest du mit einer geschenkten Stunde anfangen?"
+      },
+      "piek": {
+        "id": "pk-0132",
+        "c": "unaufgefordert",
+        "t": "Plane heute für das Wochenende eine Kleinigkeit, die {r} gefällt – und sag erst am Tag selbst Bescheid."
+      },
+      "wissen": {
+        "id": "wi-0019",
+        "t": "Edelfalter wie der Admiral stehen nur auf vier Beinen. Die verkürzten Vorderbeine dienen als „Putzpfoten“ – zum Tasten, Riechen und Schmecken."
+      },
+      "quiz": {
+        "id": "qz-0118",
+        "w": 0,
+        "s": "Beim Blauen Eichen-Zipfelfalter sind Männchen und Weibchen oben gleich blau.",
+        "x": "Männchen sind oben fast komplett blau, Weibchen nur mit einem blauen Fleck an der Flügelbasis."
+      },
+      "erinnerung": {
+        "id": "er-0044",
+        "t": "Weißt du noch, wie ich dich überrascht habe – und wie du reagiert hast?"
       },
       "date": {
         "id": "dt-0043",
