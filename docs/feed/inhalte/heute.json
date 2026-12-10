@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-09T17:50:07.620Z",
-  "datum": "2026-12-09",
+  "erzeugt": "2026-12-10T09:39:51.858Z",
+  "datum": "2026-12-10",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0096",
-    "t": "Welches Weihnachtslied kannst du nicht mehr hören?"
+    "id": "fr-0066",
+    "t": "Worüber haben wir schon lange nicht mehr gesprochen?"
   },
   "piek": {
-    "id": "pk-0064",
-    "c": "neu",
-    "t": "Backt heute zusammen eine Sorte Plätzchen. Wer verliert beim Abschmecken, spült."
+    "id": "pk-0016",
+    "c": "aufmerksamkeit",
+    "t": "Frag {r} heute: „Was kann ich diese Woche für dich tun?“"
   },
   "wissen": {
-    "id": "wi-0039",
-    "t": "Der Ameisenbläuling schlüpft mitten im Ameisennest – und muss schnell raus, denn seine Tarnung ist dann weg."
+    "id": "wi-0003",
+    "t": "Tagfalter erkennt man an ihren keulenförmigen Fühlern. Nachtfalter haben faden- oder federförmige Fühler."
   },
   "quiz": {
-    "id": "qz-0054",
+    "id": "qz-0026",
     "w": 1,
-    "s": "Die Raupe des Landkärtchens hat zwei Dornen am Kopf.",
-    "x": "Als einzige Raupe an Brennnesseln."
+    "s": "Das Tagpfauenauge überwintert als fertiger Falter.",
+    "x": "Es sucht sich Höhlen, Keller, Garagen oder Dachböden."
   },
   "erinnerung": {
-    "id": "er-0110",
-    "t": "Weißt du noch, was uns beim Wichteln einmal richtig überrascht hat?"
+    "id": "er-0096",
+    "t": "Weißt du noch, wie du mich einmal beim Lügen ertappt hast – und wir lachen mussten?"
   },
   "date": {
     "id": "dt-0062",

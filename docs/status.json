@@ -1,10 +1,10 @@
 {
-  "letzter_lauf": "2026-12-09T17:50:07.620Z",
-  "datum": "2026-12-09",
+  "letzter_lauf": "2026-12-10T09:39:51.858Z",
+  "datum": "2026-12-10",
   "heute_art": "fund",
-  "heute_fund": "f-0009",
-  "vorrat_tage": 26,
-  "vorrat_geprueft_tage": 26,
+  "heute_fund": "f-0029",
+  "vorrat_tage": 25,
+  "vorrat_geprueft_tage": 25,
   "warten_auf_sichtpruefung": 0,
   "geplante_tage": 14,
   "warnungen": []

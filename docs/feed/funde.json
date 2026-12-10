@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-0029",
+    "slug": "f-0029-tasse-mit-keksfach",
+    "datum": "2026-12-10",
+    "titel": "Tasse mit Keksfach",
+    "text_h": "Tasse mit Keksfach: Kaffee oben, Vorrat unten",
+    "text_p": "Unten im Becher ist ein Fach für Kekse. Kaffee oben, Vorrat unten. Für alle, die zur Kaffeepause nicht extra aufstehen wollen. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B0BBFB45DT",
+    "link": "https://www.amazon.de/dp/B0BBFB45DT/ref=nosim?tag=schmetterlingsfutter-21",
+    "anlaesse": [
+      "wichteln",
+      "geburtstag"
+    ],
+    "kategorie": "kueche"
+  },
+  {
     "id": "f-0009",
     "slug": "f-0009-wecker-der-weglaeuft",
     "datum": "2026-12-09",

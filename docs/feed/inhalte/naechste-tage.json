@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-09T17:50:07.620Z",
+  "erzeugt": "2026-12-10T09:39:51.858Z",
   "tage": [
-    {
-      "datum": "2026-12-09",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0096",
-        "t": "Welches Weihnachtslied kannst du nicht mehr hören?"
-      },
-      "piek": {
-        "id": "pk-0064",
-        "c": "neu",
-        "t": "Backt heute zusammen eine Sorte Plätzchen. Wer verliert beim Abschmecken, spült."
-      },
-      "wissen": {
-        "id": "wi-0039",
-        "t": "Der Ameisenbläuling schlüpft mitten im Ameisennest – und muss schnell raus, denn seine Tarnung ist dann weg."
-      },
-      "quiz": {
-        "id": "qz-0054",
-        "w": 1,
-        "s": "Die Raupe des Landkärtchens hat zwei Dornen am Kopf.",
-        "x": "Als einzige Raupe an Brennnesseln."
-      },
-      "erinnerung": {
-        "id": "er-0110",
-        "t": "Weißt du noch, was uns beim Wichteln einmal richtig überrascht hat?"
-      },
-      "date": {
-        "id": "dt-0062",
-        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
-      }
-    },
     {
       "datum": "2026-12-10",
       "anlaesse": [
@@ -485,6 +450,41 @@
       "erinnerung": {
         "id": "er-0044",
         "t": "Weißt du noch, wie ich dich überrascht habe – und wie du reagiert hast?"
+      },
+      "date": {
+        "id": "dt-0043",
+        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
+      }
+    },
+    {
+      "datum": "2026-12-23",
+      "anlaesse": [
+        "advent",
+        "wichteln",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0309",
+        "t": "Was gehört für dich zu einem gemütlichen Adventssonntag?"
+      },
+      "piek": {
+        "id": "pk-0219",
+        "c": "neu",
+        "t": "Bastelt heute einen kleinen Stern oder Anhänger für die Wohnung."
+      },
+      "wissen": {
+        "id": "wi-0092",
+        "t": "Der C-Falter hat 40 bis 50 Millimeter Flügelspannweite."
+      },
+      "quiz": {
+        "id": "qz-0032",
+        "w": 1,
+        "s": "Tagpfauenaugen-Männchen liefern sich Luftkämpfe im Spiralflug.",
+        "x": "Sie verteidigen so ihr Revier."
+      },
+      "erinnerung": {
+        "id": "er-0068",
+        "t": "Weißt du noch, was uns am meisten überrascht hat, als wir zusammenkamen?"
       },
       "date": {
         "id": "dt-0043",
