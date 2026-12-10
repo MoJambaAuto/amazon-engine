@@ -185,5 +185,12 @@
     "ton": "trocken",
     "format": "papillon-spricht",
     "fassung": 0
+  },
+  "2026-12-24": {
+    "art": "fund",
+    "fund": "f-0040",
+    "ton": "pruefend",
+    "format": "steckbrief",
+    "fassung": 0
   }
 }

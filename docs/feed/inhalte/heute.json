@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-10T19:30:32.332Z",
-  "datum": "2026-12-10",
+  "erzeugt": "2026-12-10T23:59:00.209Z",
+  "datum": "2026-12-11",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0066",
-    "t": "Worüber haben wir schon lange nicht mehr gesprochen?"
+    "id": "fr-0032",
+    "t": "Was schätzt du an deiner Familie am meisten?"
   },
   "piek": {
-    "id": "pk-0016",
-    "c": "aufmerksamkeit",
-    "t": "Frag {r} heute: „Was kann ich diese Woche für dich tun?“"
+    "id": "pk-0069",
+    "c": "unaufgefordert",
+    "t": "Nimm {r} heute eine Weihnachtsbesorgung komplett ab."
   },
   "wissen": {
-    "id": "wi-0003",
-    "t": "Tagfalter erkennt man an ihren keulenförmigen Fühlern. Nachtfalter haben faden- oder federförmige Fühler."
+    "id": "wi-0032",
+    "t": "Der Schwalbenschwanz hat bis zu acht Zentimeter Spannweite und zählt zu den größten Schmetterlingen Mitteleuropas."
   },
   "quiz": {
-    "id": "qz-0026",
+    "id": "qz-0013",
     "w": 1,
-    "s": "Das Tagpfauenauge überwintert als fertiger Falter.",
-    "x": "Es sucht sich Höhlen, Keller, Garagen oder Dachböden."
+    "s": "Taubenschwänzchen wurden schon auf Alpengletschern beobachtet.",
+    "x": "In bis zu 2.500 Metern Höhe."
   },
   "erinnerung": {
-    "id": "er-0096",
-    "t": "Weißt du noch, wie du mich einmal beim Lügen ertappt hast – und wir lachen mussten?"
+    "id": "er-0100",
+    "t": "Weißt du noch, wann wir uns zuletzt richtig die Zeit füreinander genommen haben?"
   },
   "date": {
     "id": "dt-0062",

@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-10T19:30:32.332Z",
+  "erzeugt": "2026-12-10T23:59:00.209Z",
   "tage": [
-    {
-      "datum": "2026-12-10",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0066",
-        "t": "Worüber haben wir schon lange nicht mehr gesprochen?"
-      },
-      "piek": {
-        "id": "pk-0016",
-        "c": "aufmerksamkeit",
-        "t": "Frag {r} heute: „Was kann ich diese Woche für dich tun?“"
-      },
-      "wissen": {
-        "id": "wi-0003",
-        "t": "Tagfalter erkennt man an ihren keulenförmigen Fühlern. Nachtfalter haben faden- oder federförmige Fühler."
-      },
-      "quiz": {
-        "id": "qz-0026",
-        "w": 1,
-        "s": "Das Tagpfauenauge überwintert als fertiger Falter.",
-        "x": "Es sucht sich Höhlen, Keller, Garagen oder Dachböden."
-      },
-      "erinnerung": {
-        "id": "er-0096",
-        "t": "Weißt du noch, wie du mich einmal beim Lügen ertappt hast – und wir lachen mussten?"
-      },
-      "date": {
-        "id": "dt-0062",
-        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
-      }
-    },
     {
       "datum": "2026-12-11",
       "anlaesse": [
@@ -485,6 +450,40 @@
       "erinnerung": {
         "id": "er-0068",
         "t": "Weißt du noch, was uns am meisten überrascht hat, als wir zusammenkamen?"
+      },
+      "date": {
+        "id": "dt-0043",
+        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
+      }
+    },
+    {
+      "datum": "2026-12-24",
+      "anlaesse": [
+        "weihnachten",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0314",
+        "t": "Was wünschst du dir von unserem Weihnachten – außer Geschenken?"
+      },
+      "piek": {
+        "id": "pk-0070",
+        "c": "dankbar",
+        "t": "Sag {r} heute Danke für die Vorbereitung der Feiertage."
+      },
+      "wissen": {
+        "id": "wi-0070",
+        "t": "Beim Sonnen breitet der Zitronenfalter seine Flügel nicht aus. Er faltet sie zusammen und stellt sich seitlich zur Sonne."
+      },
+      "quiz": {
+        "id": "qz-0104",
+        "w": 1,
+        "s": "Beim Baum-Weißling haben die Männchen auffällig schwarze Flügeladern.",
+        "x": "Bei den Weibchen sind die Adern eher bräunlich."
+      },
+      "erinnerung": {
+        "id": "er-0031",
+        "t": "Weißt du noch unser erstes gemeinsames Weihnachten? Was war anders als sonst?"
       },
       "date": {
         "id": "dt-0043",
