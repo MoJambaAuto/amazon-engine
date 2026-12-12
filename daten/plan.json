@@ -199,5 +199,12 @@
     "ton": "trocken",
     "format": "urteil",
     "fassung": 0
+  },
+  "2026-12-26": {
+    "art": "fund",
+    "fund": "f-0005",
+    "ton": "absurd",
+    "format": "mini-geschichte",
+    "fassung": 0
   }
 }

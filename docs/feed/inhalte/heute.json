@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-12T19:29:40.992Z",
-  "datum": "2026-12-12",
+  "erzeugt": "2026-12-12T23:01:07.709Z",
+  "datum": "2026-12-13",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0051",
-    "t": "Was ist dir in einer Beziehung am wichtigsten?"
+    "id": "fr-0011",
+    "t": "Was ist dein liebster Platz bei uns zu Hause?"
   },
   "piek": {
-    "id": "pk-0056",
-    "c": "neu",
-    "t": "Kocht heute zusammen – jeder sucht eine Zutat aus, die andere bestimmt den Rest."
+    "id": "pk-0005",
+    "c": "aufmerksamkeit",
+    "t": "Sag {r} heute, was dir an der letzten gemeinsamen Woche gefallen hat."
   },
   "wissen": {
-    "id": "wi-0007",
-    "t": "Schmetterlinge bestäuben Wild- und Kulturpflanzen und sind Futter für Vögel und Fledermäuse."
+    "id": "wi-0042",
+    "t": "Das Tagpfauenauge ist nicht wählerisch: An mehr als 200 verschiedenen Nektarpflanzen wurde es schon beobachtet."
   },
   "quiz": {
-    "id": "qz-0002",
+    "id": "qz-0038",
     "w": 0,
-    "s": "Das Taubenschwänzchen ist ein kleiner Kolibri.",
-    "x": "Es ist ein Schmetterling aus der Familie der Schwärmer."
+    "s": "Das Landkärtchen ist seit 2005 häufiger geworden.",
+    "x": "Es ist seltener geworden."
   },
   "erinnerung": {
-    "id": "er-0043",
-    "t": "Weißt du noch, wie wir zusammen eine Aufgabe gemeistert haben, die schwer aussah?"
+    "id": "er-0023",
+    "t": "Weißt du noch, wie wir uns zum ersten Mal verabschiedet haben – und wie schwer das war?"
   },
   "date": {
     "id": "dt-0062",

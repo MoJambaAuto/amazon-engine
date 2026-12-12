@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-12T19:29:40.992Z",
+  "erzeugt": "2026-12-12T23:01:07.709Z",
   "tage": [
-    {
-      "datum": "2026-12-12",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0051",
-        "t": "Was ist dir in einer Beziehung am wichtigsten?"
-      },
-      "piek": {
-        "id": "pk-0056",
-        "c": "neu",
-        "t": "Kocht heute zusammen – jeder sucht eine Zutat aus, die andere bestimmt den Rest."
-      },
-      "wissen": {
-        "id": "wi-0007",
-        "t": "Schmetterlinge bestäuben Wild- und Kulturpflanzen und sind Futter für Vögel und Fledermäuse."
-      },
-      "quiz": {
-        "id": "qz-0002",
-        "w": 0,
-        "s": "Das Taubenschwänzchen ist ein kleiner Kolibri.",
-        "x": "Es ist ein Schmetterling aus der Familie der Schwärmer."
-      },
-      "erinnerung": {
-        "id": "er-0043",
-        "t": "Weißt du noch, wie wir zusammen eine Aufgabe gemeistert haben, die schwer aussah?"
-      },
-      "date": {
-        "id": "dt-0062",
-        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
-      }
-    },
     {
       "datum": "2026-12-13",
       "anlaesse": [
@@ -483,6 +448,40 @@
       "erinnerung": {
         "id": "er-0109",
         "t": "Weißt du noch, wie wir zum ersten Mal zusammen Plätzchen gebacken haben?"
+      },
+      "date": {
+        "id": "dt-0043",
+        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
+      }
+    },
+    {
+      "datum": "2026-12-26",
+      "anlaesse": [
+        "weihnachten",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0315",
+        "t": "Was war dein schönstes Weihnachtsgeschenk – und von wem?"
+      },
+      "piek": {
+        "id": "pk-0072",
+        "c": "frage",
+        "t": "Frag {r} heute: „Welcher Moment an Weihnachten war dein schönster?“"
+      },
+      "wissen": {
+        "id": "wi-0088",
+        "t": "Aurorafalter-Raupen sitzen oft mit dem Rücken nach unten an ihrer Futterpflanze. Diese Haltung nehmen sie instinktiv ein – so sind sie besonders gut getarnt."
+      },
+      "quiz": {
+        "id": "qz-0091",
+        "w": 0,
+        "s": "Der Faulbaumbläuling hat eine Spannweite von mehr als vier Zentimetern.",
+        "x": "Er misst nur 20 bis 30 Millimeter."
+      },
+      "erinnerung": {
+        "id": "er-0031",
+        "t": "Weißt du noch unser erstes gemeinsames Weihnachten? Was war anders als sonst?"
       },
       "date": {
         "id": "dt-0043",
