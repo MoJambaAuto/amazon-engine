@@ -192,5 +192,12 @@
     "ton": "pruefend",
     "format": "steckbrief",
     "fassung": 0
+  },
+  "2026-12-25": {
+    "art": "fund",
+    "fund": "f-0041",
+    "ton": "trocken",
+    "format": "urteil",
+    "fassung": 0
   }
 }

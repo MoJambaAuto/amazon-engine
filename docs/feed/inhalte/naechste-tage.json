@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-11T20:44:18.483Z",
+  "erzeugt": "2026-12-12T00:24:35.673Z",
   "tage": [
-    {
-      "datum": "2026-12-11",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0032",
-        "t": "Was schätzt du an deiner Familie am meisten?"
-      },
-      "piek": {
-        "id": "pk-0069",
-        "c": "unaufgefordert",
-        "t": "Nimm {r} heute eine Weihnachtsbesorgung komplett ab."
-      },
-      "wissen": {
-        "id": "wi-0032",
-        "t": "Der Schwalbenschwanz hat bis zu acht Zentimeter Spannweite und zählt zu den größten Schmetterlingen Mitteleuropas."
-      },
-      "quiz": {
-        "id": "qz-0013",
-        "w": 1,
-        "s": "Taubenschwänzchen wurden schon auf Alpengletschern beobachtet.",
-        "x": "In bis zu 2.500 Metern Höhe."
-      },
-      "erinnerung": {
-        "id": "er-0100",
-        "t": "Weißt du noch, wann wir uns zuletzt richtig die Zeit füreinander genommen haben?"
-      },
-      "date": {
-        "id": "dt-0062",
-        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
-      }
-    },
     {
       "datum": "2026-12-12",
       "anlaesse": [
@@ -484,6 +449,40 @@
       "erinnerung": {
         "id": "er-0031",
         "t": "Weißt du noch unser erstes gemeinsames Weihnachten? Was war anders als sonst?"
+      },
+      "date": {
+        "id": "dt-0043",
+        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
+      }
+    },
+    {
+      "datum": "2026-12-25",
+      "anlaesse": [
+        "weihnachten",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0316",
+        "t": "Wie sah dein Weihnachtsessen als Kind aus?"
+      },
+      "piek": {
+        "id": "pk-0071",
+        "c": "aufmerksamkeit",
+        "t": "Nehmt euch heute zehn Minuten nur für euch zwei – ohne Familie, ohne Handy."
+      },
+      "wissen": {
+        "id": "wi-0137",
+        "t": "Der Brombeer-Zipfelfalter hat grasgrüne Flügelunterseiten. Er ist die einzige Art in Mitteleuropa mit dieser Färbung."
+      },
+      "quiz": {
+        "id": "qz-0046",
+        "w": 0,
+        "s": "Den Mosel-Apollofalter gibt es überall in Deutschland.",
+        "x": "Er lebt nur im unteren Moseltal."
+      },
+      "erinnerung": {
+        "id": "er-0109",
+        "t": "Weißt du noch, wie wir zum ersten Mal zusammen Plätzchen gebacken haben?"
       },
       "date": {
         "id": "dt-0043",

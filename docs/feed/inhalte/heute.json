@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-11T20:44:18.483Z",
-  "datum": "2026-12-11",
+  "erzeugt": "2026-12-12T00:24:35.673Z",
+  "datum": "2026-12-12",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0032",
-    "t": "Was schätzt du an deiner Familie am meisten?"
+    "id": "fr-0051",
+    "t": "Was ist dir in einer Beziehung am wichtigsten?"
   },
   "piek": {
-    "id": "pk-0069",
-    "c": "unaufgefordert",
-    "t": "Nimm {r} heute eine Weihnachtsbesorgung komplett ab."
+    "id": "pk-0056",
+    "c": "neu",
+    "t": "Kocht heute zusammen – jeder sucht eine Zutat aus, die andere bestimmt den Rest."
   },
   "wissen": {
-    "id": "wi-0032",
-    "t": "Der Schwalbenschwanz hat bis zu acht Zentimeter Spannweite und zählt zu den größten Schmetterlingen Mitteleuropas."
+    "id": "wi-0007",
+    "t": "Schmetterlinge bestäuben Wild- und Kulturpflanzen und sind Futter für Vögel und Fledermäuse."
   },
   "quiz": {
-    "id": "qz-0013",
-    "w": 1,
-    "s": "Taubenschwänzchen wurden schon auf Alpengletschern beobachtet.",
-    "x": "In bis zu 2.500 Metern Höhe."
+    "id": "qz-0002",
+    "w": 0,
+    "s": "Das Taubenschwänzchen ist ein kleiner Kolibri.",
+    "x": "Es ist ein Schmetterling aus der Familie der Schwärmer."
   },
   "erinnerung": {
-    "id": "er-0100",
-    "t": "Weißt du noch, wann wir uns zuletzt richtig die Zeit füreinander genommen haben?"
+    "id": "er-0043",
+    "t": "Weißt du noch, wie wir zusammen eine Aufgabe gemeistert haben, die schwer aussah?"
   },
   "date": {
     "id": "dt-0062",
