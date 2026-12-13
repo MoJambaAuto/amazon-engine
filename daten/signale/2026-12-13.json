@@ -1,0 +1,84 @@
+{
+  "quelle": "https://trends.google.com/trending/rss?geo=DE",
+  "abgerufen": "2026-12-13T17:04:19.709Z",
+  "eintraege": [
+    {
+      "titel": "deen castronovo",
+      "datum": "Sun, 13 Dec 2026 08:50:00 -0800"
+    },
+    {
+      "titel": "nathaniel brown",
+      "datum": "Sun, 13 Dec 2026 08:50:00 -0800"
+    },
+    {
+      "titel": "παοκ εναντίον παναθηναϊκόσ",
+      "datum": "Sun, 13 Dec 2026 08:50:00 -0800"
+    },
+    {
+      "titel": "ilia malinin",
+      "datum": "Sun, 13 Dec 2026 08:50:00 -0800"
+    },
+    {
+      "titel": "bangladesh vs south africa",
+      "datum": "Sun, 13 Dec 2026 08:50:00 -0800"
+    },
+    {
+      "titel": "mohamed salah",
+      "datum": "Sun, 13 Dec 2026 08:50:00 -0800"
+    },
+    {
+      "titel": "wdr weihnachtswunder 2026 programm",
+      "datum": "Sun, 13 Dec 2026 08:50:00 -0800"
+    },
+    {
+      "titel": "gks katowice – wisła kraków",
+      "datum": "Sun, 13 Dec 2026 08:50:00 -0800"
+    },
+    {
+      "titel": "adam hložek",
+      "datum": "Sun, 13 Dec 2026 08:40:00 -0800"
+    },
+    {
+      "titel": "hnk hajduk split – hnk rijeka poredak",
+      "datum": "Sun, 13 Dec 2026 08:40:00 -0800"
+    }
+  ],
+  "anlaesse_naechste_45_tage": [
+    {
+      "schluessel": "wichteln",
+      "name": "Wichteln",
+      "von": "2026-11-15",
+      "bis": "2026-12-23"
+    },
+    {
+      "schluessel": "weihnachten",
+      "name": "Weihnachten",
+      "von": "2026-11-15",
+      "bis": "2026-12-24"
+    },
+    {
+      "schluessel": "silvester",
+      "name": "Silvester",
+      "von": "2026-12-10",
+      "bis": "2026-12-31"
+    },
+    {
+      "schluessel": "winter",
+      "name": "Winter",
+      "von": "2026-12-01",
+      "bis": "2027-02-28"
+    },
+    {
+      "schluessel": "valentinstag",
+      "name": "Valentinstag",
+      "von": "2027-01-15",
+      "bis": "2027-02-14"
+    },
+    {
+      "schluessel": "karneval",
+      "name": "Karneval",
+      "von": "2027-01-10",
+      "bis": "2027-02-09"
+    }
+  ]
+}
