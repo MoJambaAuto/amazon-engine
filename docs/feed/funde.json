@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-0016",
+    "slug": "f-0016-unnuetze-maschine",
+    "datum": "2026-12-15",
+    "titel": "Unnütze Maschine",
+    "text_h": "Unnütze Maschine: Sie schaltet sich selbst aus",
+    "text_p": "Ein Kasten mit Schalter. Legt man ihn um, kommt ein Finger heraus und schaltet wieder aus. Mehr kann sie nicht – und genau das macht sie zum Klassiker fürs Schrottwichteln. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B08H4ZHDSP",
+    "link": "https://www.amazon.de/dp/B08H4ZHDSP/ref=nosim?tag=schmetterlingsfutter-21",
+    "anlaesse": [
+      "wichteln",
+      "geburtstag"
+    ],
+    "kategorie": "spielwaren"
+  },
+  {
     "id": "f-0015",
     "slug": "f-0015-mini-fingerhaende",
     "datum": "2026-12-14",

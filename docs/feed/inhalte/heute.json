@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-14T20:42:32.910Z",
-  "datum": "2026-12-14",
+  "erzeugt": "2026-12-14T23:19:44.992Z",
+  "datum": "2026-12-15",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0026",
-    "t": "Welche Tradition wollen wir zusammen anfangen?"
+    "id": "fr-0043",
+    "t": "Worüber könntest du stundenlang reden?"
   },
   "piek": {
-    "id": "pk-0008",
+    "id": "pk-0087",
     "c": "aufmerksamkeit",
-    "t": "Lächle {r} heute an, ohne Grund. Mindestens dreimal."
+    "t": "Mach {r} heute einen heißen Tee und bring ihn ans Sofa."
   },
   "wissen": {
-    "id": "wi-0016",
-    "t": "Das Taubenschwänzchen überwintert bei uns als einzige Schwärmer-Art als fertiger Falter – Frost verträgt es aber nicht."
+    "id": "wi-0061",
+    "t": "Die Raupen des Wolfsmilchschwärmers fressen an Zypressen-Wolfsmilch."
   },
   "quiz": {
-    "id": "qz-0007",
+    "id": "qz-0045",
     "w": 1,
-    "s": "Ob ein Landkärtchen in Frühlings- oder Sommerfarben schlüpft, hängt vor allem von der Tageslänge ab.",
-    "x": "Entscheidend ist die Tageslänge während der Puppenruhe, auch die Temperatur spielt mit."
+    "s": "Schachbrettfalter lassen ihre Eier einfach zu Boden fallen.",
+    "x": "Manchmal sogar im Flug."
   },
   "erinnerung": {
-    "id": "er-0018",
-    "t": "Weißt du noch, was ich dir zuerst geschenkt habe?"
+    "id": "er-0026",
+    "t": "Weißt du noch, wie wir unseren ersten Abend zu zweit zu Hause verbracht haben?"
   },
   "date": {
     "id": "dt-0016",

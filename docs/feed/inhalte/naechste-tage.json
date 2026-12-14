@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-14T20:42:32.910Z",
+  "erzeugt": "2026-12-14T23:19:44.992Z",
   "tage": [
-    {
-      "datum": "2026-12-14",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0026",
-        "t": "Welche Tradition wollen wir zusammen anfangen?"
-      },
-      "piek": {
-        "id": "pk-0008",
-        "c": "aufmerksamkeit",
-        "t": "Lächle {r} heute an, ohne Grund. Mindestens dreimal."
-      },
-      "wissen": {
-        "id": "wi-0016",
-        "t": "Das Taubenschwänzchen überwintert bei uns als einzige Schwärmer-Art als fertiger Falter – Frost verträgt es aber nicht."
-      },
-      "quiz": {
-        "id": "qz-0007",
-        "w": 1,
-        "s": "Ob ein Landkärtchen in Frühlings- oder Sommerfarben schlüpft, hängt vor allem von der Tageslänge ab.",
-        "x": "Entscheidend ist die Tageslänge während der Puppenruhe, auch die Temperatur spielt mit."
-      },
-      "erinnerung": {
-        "id": "er-0018",
-        "t": "Weißt du noch, was ich dir zuerst geschenkt habe?"
-      },
-      "date": {
-        "id": "dt-0016",
-        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
-      }
-    },
     {
       "datum": "2026-12-15",
       "anlaesse": [
@@ -485,6 +450,40 @@
       "date": {
         "id": "dt-0043",
         "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
+      }
+    },
+    {
+      "datum": "2026-12-28",
+      "anlaesse": [
+        "silvester",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0159",
+        "t": "Welcher Tag aus deiner Vergangenheit würdest du gern noch einmal erleben?"
+      },
+      "piek": {
+        "id": "pk-0140",
+        "c": "unaufgefordert",
+        "t": "Stell heute für {r} den Wecker auf eine schönere Weckmusik."
+      },
+      "wissen": {
+        "id": "wi-0036",
+        "t": "Der Schwalbenschwanz überwintert als Puppe, grau oder grün getarnt."
+      },
+      "quiz": {
+        "id": "qz-0039",
+        "w": 1,
+        "s": "Beim Tagfalter-Monitoring wurden schon fast 4,4 Millionen Falter gezählt.",
+        "x": "Auf 1.620 Zählstrecken."
+      },
+      "erinnerung": {
+        "id": "er-0104",
+        "t": "Weißt du noch die kleine Geste, die mir bei dir besonders geblieben ist?"
+      },
+      "date": {
+        "id": "dt-0007",
+        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
       }
     }
   ]

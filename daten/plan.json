@@ -209,5 +209,12 @@
   },
   "2026-12-27": {
     "art": "rueckblick"
+  },
+  "2026-12-28": {
+    "art": "fund",
+    "fund": "f-0023",
+    "ton": "begeistert",
+    "format": "urteil",
+    "fassung": 0
   }
 }
