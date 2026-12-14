@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-13T18:58:48.417Z",
+  "erzeugt": "2026-12-14T06:35:31.581Z",
   "tage": [
-    {
-      "datum": "2026-12-13",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0011",
-        "t": "Was ist dein liebster Platz bei uns zu Hause?"
-      },
-      "piek": {
-        "id": "pk-0005",
-        "c": "aufmerksamkeit",
-        "t": "Sag {r} heute, was dir an der letzten gemeinsamen Woche gefallen hat."
-      },
-      "wissen": {
-        "id": "wi-0042",
-        "t": "Das Tagpfauenauge ist nicht wählerisch: An mehr als 200 verschiedenen Nektarpflanzen wurde es schon beobachtet."
-      },
-      "quiz": {
-        "id": "qz-0038",
-        "w": 0,
-        "s": "Das Landkärtchen ist seit 2005 häufiger geworden.",
-        "x": "Es ist seltener geworden."
-      },
-      "erinnerung": {
-        "id": "er-0023",
-        "t": "Weißt du noch, wie wir uns zum ersten Mal verabschiedet haben – und wie schwer das war?"
-      },
-      "date": {
-        "id": "dt-0062",
-        "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
-      }
-    },
     {
       "datum": "2026-12-14",
       "anlaesse": [
@@ -482,6 +447,40 @@
       "erinnerung": {
         "id": "er-0031",
         "t": "Weißt du noch unser erstes gemeinsames Weihnachten? Was war anders als sonst?"
+      },
+      "date": {
+        "id": "dt-0043",
+        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
+      }
+    },
+    {
+      "datum": "2026-12-27",
+      "anlaesse": [
+        "silvester",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0318",
+        "t": "Was nimmst du aus diesem Jahr unbedingt mit?"
+      },
+      "piek": {
+        "id": "pk-0223",
+        "c": "neu",
+        "t": "Schreibt heute einander drei Wünsche fürs neue Jahr auf und tauscht die Zettel."
+      },
+      "wissen": {
+        "id": "wi-0062",
+        "t": "Der Grüne Zipfelfalter ist klein, schimmert grün und ist anspruchslos: Er kann sich von vielen verschiedenen Pflanzen ernähren."
+      },
+      "quiz": {
+        "id": "qz-0043",
+        "w": 1,
+        "s": "Der Braune Bär leidet unter künstlichem Licht in der Nacht.",
+        "x": "Er ist ein Nachtfalter."
+      },
+      "erinnerung": {
+        "id": "er-0030",
+        "t": "Weißt du noch, was wir uns beim ersten gemeinsamen Jahreswechsel gewünscht haben?"
       },
       "date": {
         "id": "dt-0043",

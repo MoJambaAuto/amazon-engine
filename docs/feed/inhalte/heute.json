@@ -1,36 +1,36 @@
 {
-  "erzeugt": "2026-12-13T18:58:48.417Z",
-  "datum": "2026-12-13",
+  "erzeugt": "2026-12-14T06:35:31.581Z",
+  "datum": "2026-12-14",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0011",
-    "t": "Was ist dein liebster Platz bei uns zu Hause?"
+    "id": "fr-0026",
+    "t": "Welche Tradition wollen wir zusammen anfangen?"
   },
   "piek": {
-    "id": "pk-0005",
+    "id": "pk-0008",
     "c": "aufmerksamkeit",
-    "t": "Sag {r} heute, was dir an der letzten gemeinsamen Woche gefallen hat."
+    "t": "Lächle {r} heute an, ohne Grund. Mindestens dreimal."
   },
   "wissen": {
-    "id": "wi-0042",
-    "t": "Das Tagpfauenauge ist nicht wählerisch: An mehr als 200 verschiedenen Nektarpflanzen wurde es schon beobachtet."
+    "id": "wi-0016",
+    "t": "Das Taubenschwänzchen überwintert bei uns als einzige Schwärmer-Art als fertiger Falter – Frost verträgt es aber nicht."
   },
   "quiz": {
-    "id": "qz-0038",
-    "w": 0,
-    "s": "Das Landkärtchen ist seit 2005 häufiger geworden.",
-    "x": "Es ist seltener geworden."
+    "id": "qz-0007",
+    "w": 1,
+    "s": "Ob ein Landkärtchen in Frühlings- oder Sommerfarben schlüpft, hängt vor allem von der Tageslänge ab.",
+    "x": "Entscheidend ist die Tageslänge während der Puppenruhe, auch die Temperatur spielt mit."
   },
   "erinnerung": {
-    "id": "er-0023",
-    "t": "Weißt du noch, wie wir uns zum ersten Mal verabschiedet haben – und wie schwer das war?"
+    "id": "er-0018",
+    "t": "Weißt du noch, was ich dir zuerst geschenkt habe?"
   },
   "date": {
-    "id": "dt-0062",
-    "t": "Gemeinsam Wichtelgeschenke für Freunde oder Familie basteln."
+    "id": "dt-0016",
+    "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
   }
 }
