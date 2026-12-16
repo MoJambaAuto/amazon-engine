@@ -1,21 +1,22 @@
 {
-  "datum": "2026-12-15",
+  "datum": "2026-12-16",
   "art": "fund",
   "fund": {
-    "id": "f-0016",
-    "slug": "f-0016-unnuetze-maschine",
-    "datum": "2026-12-15",
-    "titel": "Unnütze Maschine",
-    "text_h": "Unnütze Maschine: Sie schaltet sich selbst aus",
-    "text_p": "Ein Kasten mit Schalter. Legt man ihn um, kommt ein Finger heraus und schaltet wieder aus. Mehr kann sie nicht – und genau das macht sie zum Klassiker fürs Schrottwichteln. Der Knopf führt direkt zum Produkt bei Amazon.",
-    "asin": "B08H4ZHDSP",
-    "link": "https://www.amazon.de/dp/B08H4ZHDSP/ref=nosim?tag=schmetterlingsfutter-21",
+    "id": "f-0031",
+    "slug": "f-0031-handschuh-fuer-zwei-zum-haendchenhalten",
+    "datum": "2026-12-16",
+    "titel": "Handschuh für zwei zum Händchenhalten",
+    "text_h": "Handschuh für zwei: Händchenhalten im Winter",
+    "text_p": "In der Mitte ein großer Handschuh für zwei Hände. So geht Händchenhalten im Winter ohne kalte Finger. Für den Spaziergang über den Weihnachtsmarkt. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B0G936F8Y5",
+    "link": "https://www.amazon.de/dp/B0G936F8Y5/ref=nosim?tag=schmetterlingsfutter-21",
     "anlaesse": [
-      "wichteln",
-      "geburtstag"
+      "weihnachten",
+      "winter",
+      "valentinstag"
     ],
-    "kategorie": "spielwaren"
+    "kategorie": "bekleidung"
   },
-  "kanal_text": "Anzeige · Papillons Fund des Tages\n\nEin Kasten mit Schalter. Du legst ihn um, ein Finger kommt heraus und schaltet wieder aus. Mehr kann sie nicht. Wer gewinnt bei euch das Duell, Mensch oder Maschine?\n\n👉 Bei Amazon ansehen: https://www.amazon.de/dp/B08H4ZHDSP/ref=nosim?tag=schmetterlingsfutter-21\n\n💌 Gefällt dir? Schick den Fund an deinen Schatz.\n\nAlle Funde: schmetterlingsfutter.de/funde\n\nAuch bei Telegram: t.me/papillonsfund\n\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
-  "social_text": "Anzeige · Ein Kasten mit Schalter. Legt man ihn um, kommt ein Finger heraus und schaltet wieder aus. Mehr kann sie nicht.\n\nDen Link gibt es im WhatsApp- und Telegram-Kanal „Papillons Fund des Tages“ (Link im Profil).\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.\n\n#funddestages #gibteswirklich #wichteln"
+  "kanal_text": "Anzeige · Papillons Fund des Tages\n\nEin Handschuh, in dem zwei Hände Platz haben. Händchenhalten im Winter, ohne kalte Finger. Mit wem würdest du dir den teilen?\n\n👉 Bei Amazon ansehen: https://www.amazon.de/dp/B0G936F8Y5/ref=nosim?tag=schmetterlingsfutter-21\n\n💌 Gefällt dir? Schick den Fund an deinen Schatz.\n\nAlle Funde: schmetterlingsfutter.de/funde\n\nAuch bei Telegram: t.me/papillonsfund\n\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
+  "social_text": "Anzeige · Ein Handschuh, zwei Hände. Händchenhalten im Winter ohne kalte Finger.\n\nDen Link gibt es im WhatsApp- und Telegram-Kanal „Papillons Fund des Tages“ (Link im Profil).\nAls Amazon-Partner verdiene ich an qualifizierten Verkäufen.\n\n#funddestages #geschenkidee #gibteswirklich"
 }

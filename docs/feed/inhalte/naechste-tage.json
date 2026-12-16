@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-15T06:37:30.191Z",
+  "erzeugt": "2026-12-16T00:14:10.730Z",
   "tage": [
-    {
-      "datum": "2026-12-15",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0043",
-        "t": "Worüber könntest du stundenlang reden?"
-      },
-      "piek": {
-        "id": "pk-0087",
-        "c": "aufmerksamkeit",
-        "t": "Mach {r} heute einen heißen Tee und bring ihn ans Sofa."
-      },
-      "wissen": {
-        "id": "wi-0061",
-        "t": "Die Raupen des Wolfsmilchschwärmers fressen an Zypressen-Wolfsmilch."
-      },
-      "quiz": {
-        "id": "qz-0045",
-        "w": 1,
-        "s": "Schachbrettfalter lassen ihre Eier einfach zu Boden fallen.",
-        "x": "Manchmal sogar im Flug."
-      },
-      "erinnerung": {
-        "id": "er-0026",
-        "t": "Weißt du noch, wie wir unseren ersten Abend zu zweit zu Hause verbracht haben?"
-      },
-      "date": {
-        "id": "dt-0016",
-        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
-      }
-    },
     {
       "datum": "2026-12-16",
       "anlaesse": [
@@ -480,6 +445,40 @@
       "erinnerung": {
         "id": "er-0104",
         "t": "Weißt du noch die kleine Geste, die mir bei dir besonders geblieben ist?"
+      },
+      "date": {
+        "id": "dt-0007",
+        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
+      }
+    },
+    {
+      "datum": "2026-12-29",
+      "anlaesse": [
+        "silvester",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0104",
+        "t": "Was wollen wir im neuen Jahr zum ersten Mal zusammen machen?"
+      },
+      "piek": {
+        "id": "pk-0073",
+        "c": "neu",
+        "t": "Schreibt heute zusammen auf, was ihr im neuen Jahr gemeinsam erleben wollt."
+      },
+      "wissen": {
+        "id": "wi-0089",
+        "t": "Das Verbreitungsgebiet des Aurorafalters reicht von Europa bis nach Japan."
+      },
+      "quiz": {
+        "id": "qz-0101",
+        "w": 1,
+        "s": "Die Raupen des Großen Fuchses fressen vor allem Sal-Weide.",
+        "x": "Auch Zitterpappel und Apfelbaum stehen auf dem Speiseplan."
+      },
+      "erinnerung": {
+        "id": "er-0058",
+        "t": "Weißt du noch unsere erste gemeinsame Reise im Auto oder Zug? Was lief als Musik?"
       },
       "date": {
         "id": "dt-0007",

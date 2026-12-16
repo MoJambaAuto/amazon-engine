@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-15T06:37:30.191Z",
-  "datum": "2026-12-15",
+  "erzeugt": "2026-12-16T00:14:10.730Z",
+  "datum": "2026-12-16",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0043",
-    "t": "Worüber könntest du stundenlang reden?"
+    "id": "fr-0049",
+    "t": "Was würde dich gerade richtig freuen?"
   },
   "piek": {
-    "id": "pk-0087",
-    "c": "aufmerksamkeit",
-    "t": "Mach {r} heute einen heißen Tee und bring ihn ans Sofa."
+    "id": "pk-0127",
+    "c": "unaufgefordert",
+    "t": "Mach heute das Bett, bevor {r} danach schaut."
   },
   "wissen": {
-    "id": "wi-0061",
-    "t": "Die Raupen des Wolfsmilchschwärmers fressen an Zypressen-Wolfsmilch."
+    "id": "wi-0045",
+    "t": "Tagpfauenaugen können mit den Flügeln knisternd-zischende Geräusche machen, um Feinde zu erschrecken."
   },
   "quiz": {
-    "id": "qz-0045",
-    "w": 1,
-    "s": "Schachbrettfalter lassen ihre Eier einfach zu Boden fallen.",
-    "x": "Manchmal sogar im Flug."
+    "id": "qz-0050",
+    "w": 0,
+    "s": "Der Große Fuchs wird in Deutschland immer häufiger.",
+    "x": "Er ist langfristig sehr stark zurückgegangen."
   },
   "erinnerung": {
-    "id": "er-0026",
-    "t": "Weißt du noch, wie wir unseren ersten Abend zu zweit zu Hause verbracht haben?"
+    "id": "er-0055",
+    "t": "Weißt du noch, was uns durch eine schwierige Zeit gebracht hat?"
   },
   "date": {
     "id": "dt-0016",
