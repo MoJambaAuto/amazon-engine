@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-16T15:18:12.863Z",
-  "datum": "2026-12-16",
+  "erzeugt": "2026-12-17T06:36:08.628Z",
+  "datum": "2026-12-17",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0049",
-    "t": "Was würde dich gerade richtig freuen?"
+    "id": "fr-0311",
+    "t": "Was hast du an Weihnachten als Kind am meisten geliebt?"
   },
   "piek": {
-    "id": "pk-0127",
+    "id": "pk-0221",
     "c": "unaufgefordert",
-    "t": "Mach heute das Bett, bevor {r} danach schaut."
+    "t": "Pack heute ein Wichtelgeschenk für {r} ein – mit selbstgeschriebener Karte."
   },
   "wissen": {
-    "id": "wi-0045",
-    "t": "Tagpfauenaugen können mit den Flügeln knisternd-zischende Geräusche machen, um Feinde zu erschrecken."
+    "id": "wi-0146",
+    "t": "Der Blaue Eichen-Zipfelfalter überwintert als Ei. Die Raupen leben von Blüten und Blättern der Eichen."
   },
   "quiz": {
-    "id": "qz-0050",
-    "w": 0,
-    "s": "Der Große Fuchs wird in Deutschland immer häufiger.",
-    "x": "Er ist langfristig sehr stark zurückgegangen."
+    "id": "qz-0086",
+    "w": 1,
+    "s": "Auf der Unterseite der Hinterflügel trägt der Distelfalter fünf Augenflecken.",
+    "x": "Sie sitzen am Außenrand und sind unterschiedlich groß."
   },
   "erinnerung": {
-    "id": "er-0055",
-    "t": "Weißt du noch, was uns durch eine schwierige Zeit gebracht hat?"
+    "id": "er-0105",
+    "t": "Weißt du noch, wann ich dir gesagt habe, was ich an dir am meisten mag?"
   },
   "date": {
     "id": "dt-0016",

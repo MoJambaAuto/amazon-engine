@@ -223,5 +223,12 @@
     "ton": "trocken",
     "format": "urteil",
     "fassung": 0
+  },
+  "2026-12-30": {
+    "art": "fund",
+    "fund": "f-0034",
+    "ton": "begeistert",
+    "format": "steckbrief",
+    "fassung": 0
   }
 }

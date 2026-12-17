@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-16T15:18:12.863Z",
+  "erzeugt": "2026-12-17T06:36:08.628Z",
   "tage": [
-    {
-      "datum": "2026-12-16",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0049",
-        "t": "Was würde dich gerade richtig freuen?"
-      },
-      "piek": {
-        "id": "pk-0127",
-        "c": "unaufgefordert",
-        "t": "Mach heute das Bett, bevor {r} danach schaut."
-      },
-      "wissen": {
-        "id": "wi-0045",
-        "t": "Tagpfauenaugen können mit den Flügeln knisternd-zischende Geräusche machen, um Feinde zu erschrecken."
-      },
-      "quiz": {
-        "id": "qz-0050",
-        "w": 0,
-        "s": "Der Große Fuchs wird in Deutschland immer häufiger.",
-        "x": "Er ist langfristig sehr stark zurückgegangen."
-      },
-      "erinnerung": {
-        "id": "er-0055",
-        "t": "Weißt du noch, was uns durch eine schwierige Zeit gebracht hat?"
-      },
-      "date": {
-        "id": "dt-0016",
-        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
-      }
-    },
     {
       "datum": "2026-12-17",
       "anlaesse": [
@@ -479,6 +444,40 @@
       "erinnerung": {
         "id": "er-0058",
         "t": "Weißt du noch unsere erste gemeinsame Reise im Auto oder Zug? Was lief als Musik?"
+      },
+      "date": {
+        "id": "dt-0007",
+        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
+      }
+    },
+    {
+      "datum": "2026-12-30",
+      "anlaesse": [
+        "silvester",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0317",
+        "t": "Was war für dich der schönste Moment des vergangenen Jahres?"
+      },
+      "piek": {
+        "id": "pk-0004",
+        "c": "aufmerksamkeit",
+        "t": "Schick {r} heute ein Lied, das dich an {r} erinnert."
+      },
+      "wissen": {
+        "id": "wi-0098",
+        "t": "Sehr junge C-Falter-Raupen tragen lange Härchen. Erst die älteren haben Dornen."
+      },
+      "quiz": {
+        "id": "qz-0033",
+        "w": 0,
+        "s": "Tagpfauenaugen gibt es in Deutschland nur im Flachland.",
+        "x": "Man findet sie bis in die Gipfellagen der Mittelgebirge."
+      },
+      "erinnerung": {
+        "id": "er-0042",
+        "t": "Weißt du noch, welches Essen wir nie vergessen werden?"
       },
       "date": {
         "id": "dt-0007",
