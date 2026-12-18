@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-17T10:54:12.304Z",
-  "datum": "2026-12-17",
+  "erzeugt": "2026-12-18T06:35:57.532Z",
+  "datum": "2026-12-18",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0311",
-    "t": "Was hast du an Weihnachten als Kind am meisten geliebt?"
+    "id": "fr-0228",
+    "t": "Wann warst du zuletzt richtig stolz auf mich?"
   },
   "piek": {
-    "id": "pk-0221",
-    "c": "unaufgefordert",
-    "t": "Pack heute ein Wichtelgeschenk für {r} ein – mit selbstgeschriebener Karte."
+    "id": "pk-0193",
+    "c": "neu",
+    "t": "Schreibt heute gemeinsam eine kleine Geschichte, jeder abwechselnd einen Satz."
   },
   "wissen": {
-    "id": "wi-0146",
-    "t": "Der Blaue Eichen-Zipfelfalter überwintert als Ei. Die Raupen leben von Blüten und Blättern der Eichen."
+    "id": "wi-0029",
+    "t": "Beim Landkärtchen sehen Männchen und Weibchen gleich aus."
   },
   "quiz": {
-    "id": "qz-0086",
+    "id": "qz-0034",
     "w": 1,
-    "s": "Auf der Unterseite der Hinterflügel trägt der Distelfalter fünf Augenflecken.",
-    "x": "Sie sitzen am Außenrand und sind unterschiedlich groß."
+    "s": "Die Puppe des Tagpfauenauges hängt kopfüber.",
+    "x": "Das nennt man Stürzpuppe."
   },
   "erinnerung": {
-    "id": "er-0105",
-    "t": "Weißt du noch, wann ich dir gesagt habe, was ich an dir am meisten mag?"
+    "id": "er-0060",
+    "t": "Weißt du noch unseren ersten gemeinsamen Kinoabend? Welcher Film lief?"
   },
   "date": {
     "id": "dt-0016",

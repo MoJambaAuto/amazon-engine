@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-17T10:54:12.304Z",
+  "erzeugt": "2026-12-18T06:35:57.532Z",
   "tage": [
-    {
-      "datum": "2026-12-17",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0311",
-        "t": "Was hast du an Weihnachten als Kind am meisten geliebt?"
-      },
-      "piek": {
-        "id": "pk-0221",
-        "c": "unaufgefordert",
-        "t": "Pack heute ein Wichtelgeschenk für {r} ein – mit selbstgeschriebener Karte."
-      },
-      "wissen": {
-        "id": "wi-0146",
-        "t": "Der Blaue Eichen-Zipfelfalter überwintert als Ei. Die Raupen leben von Blüten und Blättern der Eichen."
-      },
-      "quiz": {
-        "id": "qz-0086",
-        "w": 1,
-        "s": "Auf der Unterseite der Hinterflügel trägt der Distelfalter fünf Augenflecken.",
-        "x": "Sie sitzen am Außenrand und sind unterschiedlich groß."
-      },
-      "erinnerung": {
-        "id": "er-0105",
-        "t": "Weißt du noch, wann ich dir gesagt habe, was ich an dir am meisten mag?"
-      },
-      "date": {
-        "id": "dt-0016",
-        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
-      }
-    },
     {
       "datum": "2026-12-18",
       "anlaesse": [
@@ -478,6 +443,40 @@
       "erinnerung": {
         "id": "er-0042",
         "t": "Weißt du noch, welches Essen wir nie vergessen werden?"
+      },
+      "date": {
+        "id": "dt-0007",
+        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
+      }
+    },
+    {
+      "datum": "2026-12-31",
+      "anlaesse": [
+        "silvester",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0106",
+        "t": "Wofür bist du in diesem Jahr am dankbarsten?"
+      },
+      "piek": {
+        "id": "pk-0075",
+        "c": "aufmerksamkeit",
+        "t": "Küss {r} heute um Mitternacht, als wäre es das erste Mal."
+      },
+      "wissen": {
+        "id": "wi-0142",
+        "t": "Die Raupen des Brombeer-Zipfelfalters fressen unter anderem Färber-Ginster, Heidelbeere und Fingerkräuter."
+      },
+      "quiz": {
+        "id": "qz-0124",
+        "w": 0,
+        "s": "Der Baum-Weißling fliegt in drei Generationen pro Jahr.",
+        "x": "Es gibt nur eine Generation, etwa von Mitte Mai bis Ende Juli."
+      },
+      "erinnerung": {
+        "id": "er-0030",
+        "t": "Weißt du noch, was wir uns beim ersten gemeinsamen Jahreswechsel gewünscht haben?"
       },
       "date": {
         "id": "dt-0007",

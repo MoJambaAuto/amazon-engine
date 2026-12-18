@@ -230,5 +230,12 @@
     "ton": "begeistert",
     "format": "steckbrief",
     "fassung": 0
+  },
+  "2026-12-31": {
+    "art": "fund",
+    "fund": "f-0045",
+    "ton": "begeistert",
+    "format": "frage",
+    "fassung": 0
   }
 }
