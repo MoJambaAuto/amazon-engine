@@ -50,8 +50,9 @@ test('Startliste: alle 30 Funde haben asin und produkt, niemand ist ungeprüft a
   const funde = lesenJson(join(WURZEL, 'daten', 'funde.json'));
   for (const f of funde) {
     assert.match(f.asin, /^[A-Z0-9]{10}$/, f.id);
-    assert.ok(f.produkt && f.produkt.gefunden_ueber === 'websuche', f.id);
-    if (f.produkt.geprueft_am) assert.equal(f.produkt.geprueft_von, 'Mo', f.id);
+    assert.ok(f.produkt && ['websuche', 'keepa'].includes(f.produkt.gefunden_ueber), f.id);
+    // Mo 19.12.2026 22:05: Ersatz für ausverkaufte Funde prüft Claude in seinem Auftrag (Beleg nennt Mos Wortlaut)
+    if (f.produkt.geprueft_am) assert.ok(f.produkt.geprueft_von === 'Mo' || (f.produkt.geprueft_von === 'Claude im Auftrag von Mo' && /Mo 19\.12\.2026/.test(f.produkt.pruef_beleg)), f.id);
     assert.ok(!f.texte.web.p.includes('Auswahl'), f.id);
   }
 });

@@ -377,7 +377,7 @@
     "gattung": "kueche-figur",
     "suchbegriff": "Suppenkelle Seeungeheuer",
     "haendler": "amazon",
-    "asin": "B0FB3TMRTZ",
+    "asin": "B01B84KCZE",
     "kategorie": "kueche",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -452,17 +452,15 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "OTOTO The Original Nessie Edelstahl-Schöpfkelle – Suppenkelle",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B01B84KCZE"
-      ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)",
+      "titel_gesehen": "OTOTO Nessie Family Küchenhelfer Set – Suppenkelle, Sieblöffel",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B0FB3TMRTZ ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“",
       "hinweis": "Ersatz ist ein Dreier-Set (Kelle, Sieblöffel, Tee-Ei)."
     }
   },
@@ -566,7 +564,7 @@
     "gattung": "decke",
     "suchbegriff": "Tortilla Decke",
     "haendler": "amazon",
-    "asin": "B0HJ2DMNWL",
+    "asin": "B0DCYZVZQ4",
     "kategorie": "haushalt",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -641,17 +639,15 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "Burrito Decke 160 cm, Runde Tortilla Decke aus Flanell",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B0DCYZVZQ4"
-      ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)"
+      "titel_gesehen": "XIMEY Burrito Tortilla Decke, Weicher Warme Burrito Decke",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B0HJ2DMNWL ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“"
     }
   },
   {
@@ -847,7 +843,7 @@
     "gattung": "winter-spiel",
     "suchbegriff": "Schneeballzange",
     "haendler": "amazon",
-    "asin": "B0CNPWHPTQ",
+    "asin": "B0DDPRMBNJ",
     "kategorie": "spielwaren",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -921,17 +917,15 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "GOODS+GADGETS Schneeballzange – Schneeball Former für 7 cm Bälle",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B0DDPRMBNJ"
-      ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)"
+      "titel_gesehen": "TAXTYHRE 2 Stück Schneeballformer Herz, Schneeballzange",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B0CNPWHPTQ ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“"
     }
   },
   {
@@ -940,7 +934,7 @@
     "gattung": "bad-spass",
     "suchbegriff": "Toilettenpapier Sudoku",
     "haendler": "amazon",
-    "asin": "B00175TFU8",
+    "asin": "B07TVF3BVJ",
     "kategorie": "haushalt",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -1014,18 +1008,17 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "Toilettenpapier SUDOKU – Let's play … (Thumbs Up)",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "SUDOKU, Toilettenpapierrolle mit Sudokus, 200 Toilettenpapier",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
       "ersatz": [
-        "B07TVF3BVJ",
         "B0GCN6F21Q"
       ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)"
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B00175TFU8 ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“"
     }
   },
   {
@@ -1217,7 +1210,7 @@
     "gattung": "bad-licht",
     "suchbegriff": "Toilettenlicht Bewegungsmelder",
     "haendler": "amazon",
-    "asin": "B09P59D7KY",
+    "asin": "B0FHB1YNPZ",
     "kategorie": "baumarkt",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -1292,18 +1285,17 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "HAC24 2er Set LED Toilettenlicht mit Bewegungsmelder WC Nachtlicht",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "PZSUNLY Toilette Licht mit Bewegungsmelder, 2 Stück",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
       "ersatz": [
-        "B0FHB1YNPZ",
         "B0DFCCSKJ4"
       ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)"
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B09P59D7KY ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“"
     }
   },
   {
@@ -1402,7 +1394,7 @@
     "gattung": "nutzlos",
     "suchbegriff": "Useless Box",
     "haendler": "amazon",
-    "asin": "B08H4ZHDSP",
+    "asin": "B08P4ZK54Y",
     "kategorie": "spielwaren",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -1476,17 +1468,15 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "Maijia Useless Box … fertig zusammengebaut",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B08P4ZK54Y"
-      ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)"
+      "titel_gesehen": "Maijia Useless Box aus Holz mit Aufschrift Leave Me Alone",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B08H4ZHDSP ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“"
     }
   },
   {
@@ -2424,7 +2414,7 @@
     "gattung": "kueche-form",
     "suchbegriff": "Eiswürfelform Gehirn",
     "haendler": "amazon",
-    "asin": "B0B87BFJ1M",
+    "asin": "B0BL7VRMRP",
     "kategorie": "kueche",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -2498,17 +2488,15 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "2 Stück Gehirn-Eiswürfelform …",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B0BL7VRMRP"
-      ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)"
+      "titel_gesehen": "Gehirne Motiv-Silikonform für Eiswürfel & Backen - 4 Figuren",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B0B87BFJ1M ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“"
     }
   },
   {
@@ -2907,7 +2895,7 @@
     "gattung": "auto-deko",
     "suchbegriff": "Rentier Auto Set Geweih Nase",
     "haendler": "amazon",
-    "asin": "B0CKN1LM9F",
+    "asin": "B0DGXFQT87",
     "kategorie": "auto",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -2998,18 +2986,17 @@
       "bezug": "F-AE-20261129"
     },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-12-02",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "Rentier Auto Set, Rentier Auto Deko Weihnachten mit Geweih und Nase",
-      "gefunden_am": "2026-11-29",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "CaiTang Auto Weihnachten Rentier, Weihnachtendeko Geweih Auto",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
       "ersatz": [
-        "B0DGXFQT87",
         "B0FMF1YPRH"
       ],
-      "geprueft_am": "2026-12-02",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261129",
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B0CKN1LM9F ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“",
       "hinweis": ""
     }
   },
@@ -3243,7 +3230,7 @@
     "gattung": "nasen-spender",
     "suchbegriff": "Seifenspender Nase lustig",
     "haendler": "amazon",
-    "asin": "B0GL21V2MZ",
+    "asin": "B0G4N1TVRW",
     "kategorie": "haushalt",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -3334,18 +3321,17 @@
       "bezug": "F-AE-20261129"
     },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-12-02",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "Lustiger Seifenspender mit realistischer Nase, Wandmontage …",
-      "gefunden_am": "2026-11-29",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "Realistischer Wand-Seifenspender in Nasenform",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
       "ersatz": [
-        "B0G4N1TVRW",
         "B0G433R9K4"
       ],
-      "geprueft_am": "2026-12-02",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261129",
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B0GL21V2MZ ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“",
       "hinweis": ""
     }
   },
@@ -3578,7 +3564,7 @@
     "gattung": "pizza-rad",
     "suchbegriff": "Pizzaschneider Fahrrad",
     "haendler": "amazon",
-    "asin": "B09PDL5XTN",
+    "asin": "B0D9MB7VQ1",
     "kategorie": "kueche",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -3669,18 +3655,17 @@
       "bezug": "F-AE-20261129"
     },
     "angelegt": "2026-11-29",
-    "geaendert": "2026-12-02",
+    "geaendert": "2026-12-19",
     "produkt": {
-      "titel_gesehen": "huihuijia Pizzaschneider Pizzaschneider Fahrrad Pizza Rad …",
-      "gefunden_am": "2026-11-29",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "Einteiliges rutschfestes Fahrrad-Pizzaschneider-Rad",
+      "gefunden_am": "2026-12-19",
+      "gefunden_ueber": "keepa",
       "ersatz": [
-        "B0D9MB7VQ1",
         "B0GKN2Q5DB"
       ],
-      "geprueft_am": "2026-12-02",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261129",
+      "geprueft_am": "2026-12-19",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Keepa zentral 19.12.2026 (mojamba-vault keepa-daten/schmetterlingsfutter.csv): lieferbar; alte ASIN B09PDL5XTN ausverkauft. Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“",
       "hinweis": ""
     }
   },
