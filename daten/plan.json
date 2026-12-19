@@ -237,5 +237,12 @@
     "ton": "begeistert",
     "format": "frage",
     "fassung": 0
+  },
+  "2027-01-01": {
+    "art": "fund",
+    "fund": "f-0002",
+    "ton": "pruefend",
+    "format": "steckbrief",
+    "fassung": 0
   }
 }

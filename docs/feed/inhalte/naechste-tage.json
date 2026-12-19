@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-18T10:28:28.175Z",
+  "erzeugt": "2026-12-19T06:35:34.660Z",
   "tage": [
-    {
-      "datum": "2026-12-18",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0228",
-        "t": "Wann warst du zuletzt richtig stolz auf mich?"
-      },
-      "piek": {
-        "id": "pk-0193",
-        "c": "neu",
-        "t": "Schreibt heute gemeinsam eine kleine Geschichte, jeder abwechselnd einen Satz."
-      },
-      "wissen": {
-        "id": "wi-0029",
-        "t": "Beim Landkärtchen sehen Männchen und Weibchen gleich aus."
-      },
-      "quiz": {
-        "id": "qz-0034",
-        "w": 1,
-        "s": "Die Puppe des Tagpfauenauges hängt kopfüber.",
-        "x": "Das nennt man Stürzpuppe."
-      },
-      "erinnerung": {
-        "id": "er-0060",
-        "t": "Weißt du noch unseren ersten gemeinsamen Kinoabend? Welcher Film lief?"
-      },
-      "date": {
-        "id": "dt-0016",
-        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
-      }
-    },
     {
       "datum": "2026-12-19",
       "anlaesse": [
@@ -473,6 +438,40 @@
         "w": 0,
         "s": "Der Baum-Weißling fliegt in drei Generationen pro Jahr.",
         "x": "Es gibt nur eine Generation, etwa von Mitte Mai bis Ende Juli."
+      },
+      "erinnerung": {
+        "id": "er-0030",
+        "t": "Weißt du noch, was wir uns beim ersten gemeinsamen Jahreswechsel gewünscht haben?"
+      },
+      "date": {
+        "id": "dt-0007",
+        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "anlaesse": [
+        "silvester",
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0319",
+        "t": "Was soll im neuen Jahr leichter werden?"
+      },
+      "piek": {
+        "id": "pk-0222",
+        "c": "dankbar",
+        "t": "Schreib {r} heute einen Dank für das vergangene Jahr auf eine Karte."
+      },
+      "wissen": {
+        "id": "wi-0078",
+        "t": "Ein Zitronenfalter hat 50 bis 60 Millimeter Flügelspannweite."
+      },
+      "quiz": {
+        "id": "qz-0079",
+        "w": 1,
+        "s": "C-Falter überwintern als erwachsene Falter.",
+        "x": "Es sind Tiere der zweiten Generation mit eher dunklen Flügelunterseiten."
       },
       "erinnerung": {
         "id": "er-0030",

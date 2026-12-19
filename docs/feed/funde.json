@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-0038",
+    "slug": "f-0038-pizzaschneider-als-fahrrad",
+    "datum": "2026-12-19",
+    "titel": "Pizzaschneider als Fahrrad",
+    "text_h": "Pizzaschneider als Fahrrad: jedes Stück eine Radtour",
+    "text_p": "Ein kleines Fahrrad, dessen Räder die Pizza schneiden. Jedes Stück wird zur Radtour. Für Pizzaabende mit Radfahrern. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B09PDL5XTN",
+    "link": "https://www.amazon.de/dp/B09PDL5XTN/ref=nosim?tag=schmetterlingsfutter-21",
+    "anlaesse": [
+      "wichteln",
+      "weihnachten"
+    ],
+    "kategorie": "kueche"
+  },
+  {
     "id": "f-0035",
     "slug": "f-0035-seifenspender-als-nase",
     "datum": "2026-12-18",
