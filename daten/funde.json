@@ -5009,5 +5009,1075 @@
       "pruef_beleg": "F-AE-20261206",
       "hinweis": "Markenname im Titel; Kundenstimmen gemischt, bei glatten Kartoffeln klappt es besser."
     }
+  },
+  {
+    "id": "f-0051",
+    "titel": "Sushi-Bazooka zum Selberrollen",
+    "gattung": "sushi-bazooka",
+    "suchbegriff": "Sushi Bazooka Set",
+    "haendler": "amazon",
+    "asin": "B0DPGSYW59",
+    "kategorie": "kueche",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "geburtstag",
+      "einzug"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "familie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Rohr, in das Reis und Füllung kommen. Man drückt hinten, und vorne kommt eine fertige Sushi-Rolle heraus.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": false,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Eine Sushi-Rolle aus einem Rohr drücken.",
+      "k2": "Verbindet Küchenhelfer und Spielzeug-Kanone.",
+      "k3": "Das Rohr sieht sofort nach Bazooka aus.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein lustiges Geschenk für Sushi-Fans.",
+      "k6": "Das Herausdrücken der Rolle zeigt man gern.",
+      "n1": "Kein Anlass in den nächsten 45 Tagen, passt zu Geburtstag und Einzug.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "OpenRush: zu wenige Suchen für einen Wert.",
+      "p3": "Für ihn, für sie und für Familien."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 0,
+      "kauf": 25,
+      "grund": 55
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Sushi-Bazooka zum Selberrollen",
+        "p": "Ein Rohr, in das Reis und Füllung kommen. Man drückt hinten, und vorne kommt eine fertige Sushi-Rolle heraus. Wer bisher mit der Bambusmatte gekämpft hat, darf jetzt einfach abdrücken. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "urteil",
+          "ton": "trocken",
+          "text": "Reis rein, Füllung rein, hinten drücken, vorne kommt die Sushi-Rolle. Braucht das jemand? Jeder, der beim Rollen mit der Matte schon einmal aufgegeben hat."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Ich habe heute Sushi gemacht, mit einem Rohr. Papillon drückt hinten, die Rolle kommt vorne raus, und keiner fragt nach der Matte."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "absurd",
+          "text": "Name: Sushi-Bazooka.\nBesonderheit: schießt fertige Sushi-Rollen, langsam und ohne Knall.\nGeeignet für: Sushi-Abende mit Zielübungen."
+        }
+      ],
+      "social": [
+        {
+          "text": "Reis und Füllung ins Rohr, hinten drücken, vorne kommt die Rolle. Sushi ohne Matte.",
+          "hashtags": "#funddestages #kurios #gibteswirklich"
+        },
+        {
+          "text": "Würdest du dein Sushi lieber rollen oder aus dem Rohr drücken?",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "Pukpu Sushi Maker Bazooka 8-teilig – Sushi Set zum Selber Machen für Anfänger …",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0CP4XHC72",
+        "B0D3P6JC2W"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Set mit Rollmatte und weiterem Zubehör; im Text nur die Bazooka genannt."
+    }
+  },
+  {
+    "id": "f-0052",
+    "titel": "Becher, der sich selbst umrührt",
+    "gattung": "ruehr-becher",
+    "suchbegriff": "selbstrührender Becher",
+    "haendler": "amazon",
+    "asin": "B0D7CQMX2W",
+    "kategorie": "kueche",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "geburtstag",
+      "wichteln"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Becher mit einem kleinen Magnet-Rührer im Boden. Ein Knopfdruck, und der Kaffee dreht sich von selbst.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": false,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Becher, der allein umrührt.",
+      "k2": "Verbindet Kaffeebecher und Rührgerät.",
+      "k3": "Der kleine Strudel im Becher fällt sofort auf.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein lustiges Geschenk fürs Büro.",
+      "k6": "Der Strudel im Becher wird gern gefilmt.",
+      "n1": "Kein Anlass in den nächsten 45 Tagen, passt zu Geburtstag und Büro.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für ihn, für sie und für Kollegen."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 0,
+      "kauf": 25,
+      "grund": 55
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Becher, der sich selbst umrührt",
+        "p": "Ein Becher mit einem kleinen Magnet-Rührer im Boden. Ein Knopfdruck, und der Kaffee dreht sich von selbst. Der Löffel bekommt endlich frei. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "frage",
+          "ton": "begeistert",
+          "text": "Ein Knopfdruck, und der Kaffee dreht sich im Becher von selbst. Unten sitzt ein kleiner Magnet-Rührer. Wer bei euch rührt morgens am liebsten gar nicht?"
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "absurd",
+          "text": "Montag, 7 Uhr: Der Löffel liegt beleidigt in der Schublade. Im Becher dreht sich der Kaffee allein, und niemand muss den Arm bewegen."
+        },
+        {
+          "format": "urteil",
+          "ton": "pruefend",
+          "text": "Prüfung: Becher gefüllt, Knopf gedrückt, Kaffee rotiert. Braucht das jemand? Ergebnis: Ja, alle, die morgens jede Bewegung sparen wollen."
+        }
+      ],
+      "social": [
+        {
+          "text": "Knopf drücken, und der Kaffee rührt sich selbst um. Der Löffel hat frei.",
+          "hashtags": "#funddestages #kurios #lustigegeschenke"
+        },
+        {
+          "text": "Rührst du noch selbst, oder darf das der Becher machen?",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "Selbstrührender Becher, wiederaufladbarer, automatischer magnetischer selbstrührender Kaffeebecher …",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0BTT4KCRR",
+        "B0DRCMP578"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0053",
+    "titel": "Raclette mit Teelichtern für zwei",
+    "gattung": "raclette-teelicht",
+    "suchbegriff": "Teelicht Raclette 2 Personen",
+    "haendler": "amazon",
+    "asin": "B08GS7L1SG",
+    "kategorie": "kueche",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "winter",
+      "valentinstag"
+    ],
+    "zielgruppe": [
+      "paare"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein kleines Raclette ohne Strom. Zwei Teelichter wärmen zwei Pfännchen, gerade genug Käse für zwei.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": false,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Raclette, das mit Teelichtern statt Strom läuft.",
+      "k2": "Verbindet Kerzenlicht und Käseessen.",
+      "k3": "Sieht eher gemütlich als seltsam aus.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Passt als Geschenk für Paare.",
+      "k6": "Ein Käseabend bei Kerzenlicht wird gern gezeigt.",
+      "n1": "Passt zu Winter und Valentinstag.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "OpenRush: rund 480 Suchen im Monat, darunter 1.000.",
+      "p3": "Für Paare."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 60
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Raclette mit Teelichtern für zwei",
+        "p": "Ein kleines Raclette ohne Strom. Zwei Teelichter wärmen zwei Pfännchen, gerade genug Käse für zwei. Wer es eilig hat, ist hier falsch. Wer Zeit hat, bekommt einen langen Abend. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "mini-geschichte",
+          "ton": "begeistert",
+          "text": "Draußen schneit es, drinnen brennen zwei Teelichter unter zwei Pfännchen. Ihr wartet auf den Käse und habt dabei endlich Zeit zum Reden."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "trocken",
+          "text": "Name: Raclette mit Teelichtern.\nBesonderheit: kein Strom, zwei Pfännchen.\nGeeignet für: Paare mit viel Geduld."
+        },
+        {
+          "format": "frage",
+          "ton": "absurd",
+          "text": "Käse schmelzen mit der Kraft von zwei Teelichtern. Das ist Raclette in Zeitlupe. Wie lange würdet ihr auf euer Pfännchen warten?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Zwei Teelichter, zwei Pfännchen, ein langer Abend. Raclette ganz ohne Steckdose.",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        },
+        {
+          "text": "Würdet ihr auf euren Käse bei Kerzenlicht warten?",
+          "hashtags": "#funddestages #kurios #geschenkidee"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "Rosenstein & Söhne Raclette mit Kerzen: Teelicht-Raclette für 2 Personen, mit Schabern und Teelichtern …",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B007CK3S64",
+        "B09KNH9J88"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Markenname im Titel; Käufer sagen, das Schmelzen dauert mit Teelichtern länger."
+    }
+  },
+  {
+    "id": "f-0054",
+    "titel": "Decke als Riesen-Pulli mit Kapuze",
+    "gattung": "hoodie-decke",
+    "suchbegriff": "Hoodie Decke",
+    "haendler": "amazon",
+    "asin": "B0BBVLB9FQ",
+    "kategorie": "bekleidung",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "winter",
+      "valentinstag"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine Decke, die man wie einen Kapuzenpulli anzieht. Mit Ärmeln und einer riesigen Tasche vorne.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": false,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Eine Decke mit Ärmeln und Kapuze.",
+      "k2": "Verbindet Decke und Pullover.",
+      "k3": "Der Riesen-Pulli fällt sofort auf.",
+      "k4": "Gibt es inzwischen auch im Kaufhaus.",
+      "k5": "Ein warmes Geschenk für kalte Abende.",
+      "k6": "Bilder vom Sofa im Decken-Pulli werden gern geteilt.",
+      "n1": "Passt zu Winter und Valentinstag.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "OpenRush: rund 1.300 Suchen im Monat, im Winter deutlich mehr.",
+      "p3": "Für sie und für ihn."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 20,
+      "kauf": 25,
+      "grund": 70
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Decke als Riesen-Pulli mit Kapuze",
+        "p": "Eine Decke, die man wie einen Kapuzenpulli anzieht. Mit Ärmeln und einer riesigen Tasche vorne. Die Decke rutscht nicht mehr weg, wenn du nach der Fernbedienung greifst. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "begeistert",
+          "text": "Name: Decke als Riesen-Pulli.\nBesonderheit: Ärmel, Kapuze und eine riesige Tasche vorne.\nGeeignet für: alle, die auf dem Sofa frieren."
+        },
+        {
+          "format": "urteil",
+          "ton": "absurd",
+          "text": "Endlich eine Decke mit Ärmeln, die sich nicht mehr wegrutschen lässt. Braucht das jemand? Ja, und wer einmal drinsteckt, steht bis März nicht mehr auf."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "pruefend",
+          "text": "Papillon hat getestet: Decke angezogen, Kapuze auf, Hände in die Tasche. Mein Prüfergebnis lautet, das Sofa ist jetzt mein Zuhause."
+        }
+      ],
+      "social": [
+        {
+          "text": "Eine Decke zum Anziehen, mit Ärmeln, Kapuze und Riesentasche. Sofa-Abende im Winter.",
+          "hashtags": "#funddestages #geschenkidee #lustigegeschenke"
+        },
+        {
+          "text": "Decke oder Pulli? Warum nicht beides auf einmal?",
+          "hashtags": "#funddestages #kurios #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "JOJJJOJ Hoodie-Decke, übergroße Kapuzenpullover-Decke mit Riesentasche, Sherpa-Fleece …",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0DL56H2JV",
+        "B0BKPY9FZ9"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Es gibt viele Muster; das gefundene Modell ist bedruckt."
+    }
+  },
+  {
+    "id": "f-0055",
+    "titel": "Zwei Lampen, die übers Internet leuchten",
+    "gattung": "fern-lampe",
+    "suchbegriff": "Freundschaftslampe",
+    "haendler": "amazon",
+    "asin": "B0C5WTJC4N",
+    "kategorie": "haushalt",
+    "preisklasse": "ueber_80",
+    "anlaesse": [
+      "valentinstag",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "paare",
+      "freunde"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Zwei Lampen im WLAN. Tippst du deine an, leuchtet die andere beim Schatz in der Ferne in derselben Farbe.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": false,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Eine Berührung lässt eine Lampe weit weg leuchten.",
+      "k2": "Verbindet Nachttischlampe und Liebesgruß.",
+      "k3": "Sieht aus wie eine normale Lampe, die Wirkung kommt erst beim Antippen.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Passt für Paare, die weit auseinander wohnen.",
+      "k6": "Paare mit Fernbeziehung zeigen das gern.",
+      "n1": "Passt zum Valentinstag.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "OpenRush: rund 40 Suchen im Monat.",
+      "p3": "Für Paare und Freunde."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 10,
+      "kauf": 15,
+      "grund": 50
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Zwei Lampen, die übers Internet leuchten",
+        "p": "Zwei Lampen im WLAN. Tippst du deine an, leuchtet die andere beim Schatz in der Ferne in derselben Farbe. Ein Gruß ohne Worte, auch wenn der andere gerade schläft. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Ich wohne weit weg von meinem Schatz. Papillon tippt die Lampe an, und bei ihr leuchtet es in derselben Farbe. Mehr muss ich gar nicht sagen."
+        },
+        {
+          "format": "frage",
+          "ton": "trocken",
+          "text": "Zwei Lampen, zwei Wohnungen, ein WLAN-Gruß. Einmal antippen, und drüben leuchtet es. Wie oft am Tag würdet ihr tippen?"
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "pruefend",
+          "text": "Abends um zehn leuchtet in Hamburg eine Lampe rot auf. In München hat jemand angetippt und lächelt jetzt in sein Kissen."
+        }
+      ],
+      "social": [
+        {
+          "text": "Du tippst deine Lampe an, und beim Schatz in der Ferne leuchtet es mit. Liebesgruß ohne Worte.",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        },
+        {
+          "text": "Welche Farbe würdest du deinem Schatz schicken?",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "LuvLink Freundschaftslampe v2.0 – erweiterte WLAN-Reichweite – einfache Bluetooth-Einrichtung (2er-Set)",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0B4K1T1SY",
+        "B0B4JWSVY5"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Preisklasse geschätzt; braucht WLAN an beiden Orten."
+    }
+  },
+  {
+    "id": "f-0056",
+    "titel": "Brille mit Nase und Schnurrbart",
+    "gattung": "nasen-brille",
+    "suchbegriff": "Brille mit Nase und Schnurrbart",
+    "haendler": "amazon",
+    "asin": "B07W4N6WN9",
+    "kategorie": "spielwaren",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "karneval",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "freunde"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine Brille mit großer Plastiknase, dicken Augenbrauen und Schnurrbart. Zwei Stück im Set.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Nase, Brauen und Bart an einer Brille.",
+      "k2": "Verbindet Brille und Verkleidung.",
+      "k3": "Das Gesicht dahinter wirkt sofort albern.",
+      "k4": "Gibt es selten im Supermarkt.",
+      "k5": "Ein lustiges Mitbringsel für Karneval.",
+      "k6": "Fotos mit der Brille werden gern geteilt.",
+      "n1": "Passt zu Karneval.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für ihn, für sie und für Freunde."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 19,
+      "grund": 59
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Brille mit Nase und Schnurrbart",
+        "p": "Eine Brille mit großer Plastiknase, dicken Augenbrauen und Schnurrbart. Zwei Stück im Set. Damit seid ihr an Karneval zu zweit unerkannt, solange niemand genauer hinschaut. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "urteil",
+          "ton": "begeistert",
+          "text": "Große Nase, dicke Brauen, Schnurrbart, alles an einer Brille, und gleich zwei im Set. Braucht das jemand? Ja, jede Karnevalsrunde ab zwei Personen."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "pruefend",
+          "text": "Name: Brille mit Nase und Schnurrbart.\nBesonderheit: Tarnung in drei Teilen, alle aus Plastik.\nGeeignet für: Verstecken ohne Erfolg."
+        },
+        {
+          "format": "frage",
+          "ton": "absurd",
+          "text": "Aufsetzen, und schon ist man ein anderer Mensch, mit Schnurrbart. Wen aus eurer Familie würdet ihr damit nicht mehr erkennen?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Nase, Brauen und Schnurrbart an einer Brille. Die schnellste Verkleidung für Karneval.",
+          "hashtags": "#funddestages #kurios #lustigegeschenke"
+        },
+        {
+          "text": "Wen würdest du mit dieser Brille als Erstes erschrecken?",
+          "hashtags": "#funddestages #papillon #gibteswirklich"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "Uteruik Verkleidung Schnurrbart Brille mit Nase Faschingskostüme für Weihnachten Party Witz Hochzeit 2pcs",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B00DWLKFNQ",
+        "B07WLNV4WK"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0057",
+    "titel": "Hotdog-Kostüm für den Hund",
+    "gattung": "hunde-kostuem",
+    "suchbegriff": "Hot Dog Kostüm Hund",
+    "haendler": "amazon",
+    "asin": "B0FG8636WZ",
+    "kategorie": "haustier",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "karneval",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "tierfreunde"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Kostüm, das den Hund in ein Brötchen steckt. Gedacht für Dackel und andere lange Hunde.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Der Hund wird zum Hotdog.",
+      "k2": "Verbindet Hundemantel und Imbiss.",
+      "k3": "Ein Dackel im Brötchen ist sofort lustig.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein Spaßgeschenk für Hundebesitzer.",
+      "k6": "Hunde im Kostüm werden sehr oft geteilt.",
+      "n1": "Passt zu Karneval.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Tierfreunde."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 19,
+      "grund": 59
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Hotdog-Kostüm für den Hund",
+        "p": "Ein Kostüm, das den Hund in ein Brötchen steckt. Gedacht für Dackel und andere lange Hunde. Ob der Hund das genauso lustig findet wie du, bleibt offen. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "mini-geschichte",
+          "ton": "trocken",
+          "text": "Rosenmontag im Park: Ein Dackel trägt ein Brötchen. Alle lachen, nur der Dackel bleibt ernst und frisst ein Leckerli."
+        },
+        {
+          "format": "urteil",
+          "ton": "absurd",
+          "text": "Ein Dackel, der als Hotdog geht, ist kein Kostüm mehr, sondern ein Wortspiel auf vier Beinen. Braucht das jemand? Der Dackel eher nicht, alle anderen schon."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Papillon hat heute einen Hotdog gesehen, der mit dem Schwanz wedelt. Es war ein Dackel im Brötchen-Kostüm, und ich fand ihn wunderbar."
+        }
+      ],
+      "social": [
+        {
+          "text": "Der Dackel liegt im Brötchen. Ein Hotdog, der mit dem Schwanz wedelt.",
+          "hashtags": "#funddestages #kurios #gibteswirklich"
+        },
+        {
+          "text": "Würde dein Hund dieses Kostüm tragen oder dich nie wieder ansehen?",
+          "hashtags": "#funddestages #lustigegeschenke #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "Hot Dog Kostüm für Hunde – Lustiges Haustierkostüm für Dackel etc. – Tierverkleidung – Hotdog Wiener",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B00CJQ4KNQ",
+        "B073XKGZWT"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Größe vorher am Hund messen."
+    }
+  },
+  {
+    "id": "f-0058",
+    "titel": "Basketballkorb für den Papierkorb",
+    "gattung": "papierkorb-korb",
+    "suchbegriff": "Basketballkorb Papierkorb",
+    "haendler": "amazon",
+    "asin": "B0DJD5YLGK",
+    "kategorie": "haushalt",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "geburtstag",
+      "wichteln"
+    ],
+    "zielgruppe": [
+      "kollegen",
+      "er"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein kleiner Basketballkorb über dem Papierkorb. Bei jedem Treffer gibt es einen Jubelton.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": false,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Müll wird zum Wurfspiel.",
+      "k2": "Verbindet Papierkorb und Basketball.",
+      "k3": "Der Korb über dem Eimer fällt sofort auf.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein lustiges Geschenk fürs Büro.",
+      "k6": "Treffer in den Papierkorb werden gern gefilmt.",
+      "n1": "Kein Anlass in den nächsten 45 Tagen, passt zu Geburtstag und Büro.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Kollegen und für ihn."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 0,
+      "kauf": 25,
+      "grund": 55
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Basketballkorb für den Papierkorb",
+        "p": "Ein kleiner Basketballkorb über dem Papierkorb. Bei jedem Treffer gibt es einen Jubelton. Aus jedem zerknüllten Zettel wird ein Wurf für die Ehre. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "frage",
+          "ton": "trocken",
+          "text": "Zettel zerknüllen, werfen, Jubelton. Über dem Papierkorb hängt jetzt ein kleiner Basketballkorb. Wer bei euch im Büro trifft am besten?"
+        },
+        {
+          "format": "steckbrief",
+          "ton": "absurd",
+          "text": "Name: Basketballkorb für den Papierkorb.\nBesonderheit: jubelt bei jedem Treffer.\nGeeignet für: Büros, in denen Müll zum Sport wird."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "pruefend",
+          "text": "Freitag, 16 Uhr: Im Großraumbüro fliegt ein Papierball, es jubelt laut. Seitdem leert sich der Schreibtisch erstaunlich schnell."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein Basketballkorb über dem Papierkorb, der bei jedem Treffer jubelt. Aufräumen als Sport.",
+          "hashtags": "#funddestages #kurios #wichtelgeschenk"
+        },
+        {
+          "text": "Wer bei dir im Büro würde damit nur noch werfen?",
+          "hashtags": "#funddestages #lustigegeschenke #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "Mad Monkey Basketballkorb Mülleimer – lustiger Papierkorb fürs Jugendzimmer oder Büro – mit Sound …",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B07FPDPZX3",
+        "B0FNCCNQ29"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Unsicher, ob der Eimer dabei ist; bei ähnlichen Modellen ist er nicht dabei. Ton nur mit Batterien."
+    }
+  },
+  {
+    "id": "f-0059",
+    "titel": "Po-Rutscher für Erwachsene",
+    "gattung": "po-rutscher",
+    "suchbegriff": "Poporutscher Erwachsene",
+    "haendler": "amazon",
+    "asin": "B0DPKPXPX1",
+    "kategorie": "sport",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "winter",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "familie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein großer Rutschteller mit Sitzkissen und zwei Griffen, gedacht für Erwachsene. Damit geht es den Schneehügel hinunter.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": false,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Po-Rutscher für Große.",
+      "k2": "Verbindet Kinderschlitten und Erwachsene.",
+      "k3": "Ein Erwachsener auf dem Rutschteller sieht sofort lustig aus.",
+      "k4": "Gibt es im Winter auch im Baumarkt.",
+      "k5": "Ein Spaßgeschenk für Schneetage.",
+      "k6": "Rutschpartien von Erwachsenen werden gern geteilt.",
+      "n1": "Passt zum Winter.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "OpenRush: rund 1.900 Suchen im Monat, im Januar deutlich mehr.",
+      "p3": "Für ihn, für sie und für Familien."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 20,
+      "kauf": 22,
+      "grund": 67
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Po-Rutscher für Erwachsene",
+        "p": "Ein großer Rutschteller mit Sitzkissen und zwei Griffen, gedacht für Erwachsene. Damit geht es den Schneehügel hinunter. Die Kinder schauen zu und wundern sich. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "papillon-spricht",
+          "ton": "trocken",
+          "text": "Papillon ist heute den Hügel hinuntergerutscht, auf einem Teller für Erwachsene. Die Kinder oben waren still, ich nicht."
+        },
+        {
+          "format": "frage",
+          "ton": "pruefend",
+          "text": "Testaufbau: ein Schneehügel, ein erwachsener Mensch, ein Rutschteller mit Sitzkissen. Wer aus eurer Familie würde als Erstes fahren?"
+        },
+        {
+          "format": "urteil",
+          "ton": "begeistert",
+          "text": "Ein Rutschteller mit Kissen und zwei Griffen, extra für Große. Braucht das jemand? Ja, alle, die beim ersten Schnee wieder zehn sein wollen."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein Po-Rutscher für Erwachsene, mit Sitzkissen und zwei Griffen. Der erste Schnee kann kommen.",
+          "hashtags": "#funddestages #kurios #geschenkidee"
+        },
+        {
+          "text": "Würdest du dich damit den Hügel hinuntertrauen?",
+          "hashtags": "#funddestages #gibteswirklich #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "Generisch Schneerutscher, Schlitten für Erwachsene, Schneeteller mit Sitzkissen, große Rutschplatte mit 2 Griffen …",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B086K3ZZTT",
+        "B0BNW8MJZC"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Käufer bemängeln bei solchen Rutschern oft die Haltbarkeit."
+    }
+  },
+  {
+    "id": "f-0060",
+    "titel": "Spiegelei-Form in Herzform",
+    "gattung": "herz-form",
+    "suchbegriff": "Spiegelei Form Herz",
+    "haendler": "amazon",
+    "asin": "B0DZK4YV7M",
+    "kategorie": "kueche",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "zielgruppe": [
+      "paare"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein roter Silikonring in Herzform für die Pfanne. Ei hinein, und es wird ein Spiegelei als Herz.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-20"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": false,
+      "k4": false,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Spiegelei in Herzform.",
+      "k2": "Verbindet Frühstück und Liebesgruß.",
+      "k3": "Wirkt eher süß als seltsam.",
+      "k4": "Gibt es auch in manchen Kaufhäusern.",
+      "k5": "Ein kleines Geschenk zum Valentinstag.",
+      "k6": "Herz-Frühstück wird gern fotografiert.",
+      "n1": "Passt zum Valentinstag.",
+      "n2": "Keine Video-Suche: Die Abfrage kostet Guthaben und braucht Mos Ja, das in diesem Lauf nicht vorlag.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Paare."
+    },
+    "score": {
+      "kurios": 20,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 55
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-52",
+    "texte": {
+      "web": {
+        "h": "Spiegelei-Form in Herzform",
+        "p": "Ein roter Silikonring in Herzform für die Pfanne. Ei hinein, und es wird ein Spiegelei als Herz. Ein Frühstück, das mehr sagt als ein verschlafenes Guten Morgen. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "begeistert",
+          "text": "Name: Spiegelei-Form in Herzform.\nBesonderheit: aus jedem Ei wird ein Herz.\nGeeignet für: Frühstück am Valentinstag."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "trocken",
+          "text": "Am 14. Februar liegt auf dem Teller ein Spiegelei in Herzform. Er sagt nichts, sie sagt nichts, aber beide lächeln."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "absurd",
+          "text": "Papillon hat einem Ei gezeigt, wie man ein Herz wird. Es hat in der Pfanne sofort mitgemacht, ganz ohne Widerrede."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein Silikonring in Herzform, und das Spiegelei sagt Ich mag dich.",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        },
+        {
+          "text": "Wer bei euch macht am Valentinstag das Frühstück?",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "produkt": {
+      "titel_gesehen": "Herzform Pfannkuchenformen, Eierringform Herz, Backring für Pfannkuchen, Silikon Nicht-Stick …",
+      "gefunden_am": "2026-12-20",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B08CBQXY62",
+        "B07GWZR6XB"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
   }
 ]
