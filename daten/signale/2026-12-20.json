@@ -1,0 +1,84 @@
+{
+  "quelle": "https://trends.google.com/trending/rss?geo=DE",
+  "abgerufen": "2026-12-20T09:01:41.692Z",
+  "eintraege": [
+    {
+      "titel": "riesa",
+      "datum": "Sun, 20 Dec 2026 00:40:00 -0800"
+    },
+    {
+      "titel": "iphone",
+      "datum": "Sun, 20 Dec 2026 00:40:00 -0800"
+    },
+    {
+      "titel": "cajetan lenz",
+      "datum": "Sun, 20 Dec 2026 00:30:00 -0800"
+    },
+    {
+      "titel": "riesenslalom damen heute",
+      "datum": "Sun, 20 Dec 2026 00:30:00 -0800"
+    },
+    {
+      "titel": "katie holmes",
+      "datum": "Sun, 20 Dec 2026 00:30:00 -0800"
+    },
+    {
+      "titel": "prozess",
+      "datum": "Sun, 20 Dec 2026 00:20:00 -0800"
+    },
+    {
+      "titel": "neuruppin",
+      "datum": "Sun, 20 Dec 2026 00:20:00 -0800"
+    },
+    {
+      "titel": "kate winslet",
+      "datum": "Sun, 20 Dec 2026 00:20:00 -0800"
+    },
+    {
+      "titel": "verkaufsoffener sonntag bochum",
+      "datum": "Sun, 20 Dec 2026 00:20:00 -0800"
+    },
+    {
+      "titel": "bujold",
+      "datum": "Sun, 20 Dec 2026 00:10:00 -0800"
+    }
+  ],
+  "anlaesse_naechste_45_tage": [
+    {
+      "schluessel": "wichteln",
+      "name": "Wichteln",
+      "von": "2026-11-15",
+      "bis": "2026-12-23"
+    },
+    {
+      "schluessel": "weihnachten",
+      "name": "Weihnachten",
+      "von": "2026-11-15",
+      "bis": "2026-12-24"
+    },
+    {
+      "schluessel": "silvester",
+      "name": "Silvester",
+      "von": "2026-12-10",
+      "bis": "2026-12-31"
+    },
+    {
+      "schluessel": "winter",
+      "name": "Winter",
+      "von": "2026-12-01",
+      "bis": "2027-02-28"
+    },
+    {
+      "schluessel": "valentinstag",
+      "name": "Valentinstag",
+      "von": "2027-01-15",
+      "bis": "2027-02-14"
+    },
+    {
+      "schluessel": "karneval",
+      "name": "Karneval",
+      "von": "2027-01-10",
+      "bis": "2027-02-09"
+    }
+  ]
+}
