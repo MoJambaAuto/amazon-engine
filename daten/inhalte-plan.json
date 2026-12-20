@@ -286,5 +286,13 @@
     "quiz": "qz-0079",
     "erinnerung": "er-0030",
     "date": "dt-0007"
+  },
+  "2027-01-02": {
+    "frage": "fr-0072",
+    "piek": "pk-0122",
+    "wissen": "wi-0066",
+    "quiz": "qz-0010",
+    "erinnerung": "er-0102",
+    "date": "dt-0007"
   }
 }

@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-19T09:58:01.345Z",
+  "erzeugt": "2026-12-20T06:36:13.934Z",
   "tage": [
-    {
-      "datum": "2026-12-19",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0305",
-        "t": "Wem würdest du gern heimlich eine Freude machen – und wie?"
-      },
-      "piek": {
-        "id": "pk-0220",
-        "c": "neu",
-        "t": "Schreibt heute einander einen Adventsgruß mit der Hand."
-      },
-      "wissen": {
-        "id": "wi-0119",
-        "t": "Die Raupen des Großen Fuchses fressen vor allem Blätter der Sal-Weide, außerdem Zitterpappel und Apfelbaum."
-      },
-      "quiz": {
-        "id": "qz-0069",
-        "w": 0,
-        "s": "Die meisten Zitronenfalter erwachen erst im Hochsommer aus der Winterruhe.",
-        "x": "Sie verlassen ihre Quartiere meist schon im März, die meisten fliegen im April."
-      },
-      "erinnerung": {
-        "id": "er-0012",
-        "t": "Weißt du noch, wann wir zum ersten Mal richtig gemeinsam gelacht haben?"
-      },
-      "date": {
-        "id": "dt-0016",
-        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
-      }
-    },
     {
       "datum": "2026-12-20",
       "anlaesse": [
@@ -476,6 +441,39 @@
       "erinnerung": {
         "id": "er-0030",
         "t": "Weißt du noch, was wir uns beim ersten gemeinsamen Jahreswechsel gewünscht haben?"
+      },
+      "date": {
+        "id": "dt-0007",
+        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
+      }
+    },
+    {
+      "datum": "2027-01-02",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0072",
+        "t": "Was brauchst du, wenn du traurig bist?"
+      },
+      "piek": {
+        "id": "pk-0122",
+        "c": "aufmerksamkeit",
+        "t": "Schau heute mit {r} zusammen aus dem Fenster und sagt euch, was ihr seht."
+      },
+      "wissen": {
+        "id": "wi-0066",
+        "t": "Der Große Fuchs ist in Deutschland langfristig sehr stark zurückgegangen."
+      },
+      "quiz": {
+        "id": "qz-0010",
+        "w": 0,
+        "s": "Der Schwalbenschwanz ist in Deutschland vom Aussterben bedroht.",
+        "x": "Er gilt nicht mehr als gefährdet, der Bestand hat sich erholt."
+      },
+      "erinnerung": {
+        "id": "er-0102",
+        "t": "Weißt du noch, wie wir zusammen etwas Neues gelernt haben?"
       },
       "date": {
         "id": "dt-0007",

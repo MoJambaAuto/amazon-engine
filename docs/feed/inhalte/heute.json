@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-19T09:58:01.345Z",
-  "datum": "2026-12-19",
+  "erzeugt": "2026-12-20T06:36:13.934Z",
+  "datum": "2026-12-20",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0305",
-    "t": "Wem würdest du gern heimlich eine Freude machen – und wie?"
+    "id": "fr-0069",
+    "t": "Was hat dich an mir am Anfang überrascht?"
   },
   "piek": {
-    "id": "pk-0220",
-    "c": "neu",
-    "t": "Schreibt heute einander einen Adventsgruß mit der Hand."
+    "id": "pk-0147",
+    "c": "unaufgefordert",
+    "t": "Räum heute das Auto oder den Rucksack auf und leg etwas Schönes hinein."
   },
   "wissen": {
-    "id": "wi-0119",
-    "t": "Die Raupen des Großen Fuchses fressen vor allem Blätter der Sal-Weide, außerdem Zitterpappel und Apfelbaum."
+    "id": "wi-0099",
+    "t": "Der Distelfalter ist ein Wanderfalter: Er lässt sich vom Wind tragen und kommt so mit wenig Kraftaufwand sehr weit."
   },
   "quiz": {
-    "id": "qz-0069",
+    "id": "qz-0059",
     "w": 0,
-    "s": "Die meisten Zitronenfalter erwachen erst im Hochsommer aus der Winterruhe.",
-    "x": "Sie verlassen ihre Quartiere meist schon im März, die meisten fliegen im April."
+    "s": "Nachtfalter klappen ihre Flügel in Ruhe nach oben zusammen.",
+    "x": "Das machen Tagfalter. Nachtfalter legen sie an oder spreizen sie."
   },
   "erinnerung": {
-    "id": "er-0012",
-    "t": "Weißt du noch, wann wir zum ersten Mal richtig gemeinsam gelacht haben?"
+    "id": "er-0097",
+    "t": "Weißt du noch, wie wir uns zum ersten Mal ein Eis geteilt haben?"
   },
   "date": {
     "id": "dt-0016",

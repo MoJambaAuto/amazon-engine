@@ -244,5 +244,12 @@
     "ton": "pruefend",
     "format": "steckbrief",
     "fassung": 0
+  },
+  "2027-01-02": {
+    "art": "fund",
+    "fund": "f-0046",
+    "ton": "begeistert",
+    "format": "steckbrief",
+    "fassung": 0
   }
 }
