@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-20T10:01:57.815Z",
+  "erzeugt": "2026-12-21T08:52:30.337Z",
   "tage": [
-    {
-      "datum": "2026-12-20",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0069",
-        "t": "Was hat dich an mir am Anfang überrascht?"
-      },
-      "piek": {
-        "id": "pk-0147",
-        "c": "unaufgefordert",
-        "t": "Räum heute das Auto oder den Rucksack auf und leg etwas Schönes hinein."
-      },
-      "wissen": {
-        "id": "wi-0099",
-        "t": "Der Distelfalter ist ein Wanderfalter: Er lässt sich vom Wind tragen und kommt so mit wenig Kraftaufwand sehr weit."
-      },
-      "quiz": {
-        "id": "qz-0059",
-        "w": 0,
-        "s": "Nachtfalter klappen ihre Flügel in Ruhe nach oben zusammen.",
-        "x": "Das machen Tagfalter. Nachtfalter legen sie an oder spreizen sie."
-      },
-      "erinnerung": {
-        "id": "er-0097",
-        "t": "Weißt du noch, wie wir uns zum ersten Mal ein Eis geteilt haben?"
-      },
-      "date": {
-        "id": "dt-0016",
-        "t": "Ein Ort aus eurer Anfangszeit: Besucht ihn und erzählt, wie es damals war."
-      }
-    },
     {
       "datum": "2026-12-21",
       "anlaesse": [
@@ -474,6 +439,39 @@
       "erinnerung": {
         "id": "er-0102",
         "t": "Weißt du noch, wie wir zusammen etwas Neues gelernt haben?"
+      },
+      "date": {
+        "id": "dt-0007",
+        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
+      }
+    },
+    {
+      "datum": "2027-01-03",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0226",
+        "t": "Welche Musik hörst du, wenn du allein sein willst?"
+      },
+      "piek": {
+        "id": "pk-0035",
+        "c": "unaufgefordert",
+        "t": "Plan heute das Wochenende, damit {r} nicht muss."
+      },
+      "wissen": {
+        "id": "wi-0093",
+        "t": "Der C-Falter überwintert als erwachsener Falter."
+      },
+      "quiz": {
+        "id": "qz-0060",
+        "w": 1,
+        "s": "Nur beim Zitronenfalter-Männchen ist der Name Programm: Es ist zitronengelb.",
+        "x": "Die Weibchen sind weißlich-grün."
+      },
+      "erinnerung": {
+        "id": "er-0019",
+        "t": "Weißt du noch, welche Nachricht von mir dich zum Lächeln gebracht hat?"
       },
       "date": {
         "id": "dt-0007",
