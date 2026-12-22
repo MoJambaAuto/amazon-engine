@@ -5066,7 +5066,7 @@
       "kauf": 25,
       "grund": 55
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -5101,9 +5101,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "Pukpu Sushi Maker Bazooka 8-teilig – Sushi Set zum Selber Machen für Anfänger …",
       "gefunden_am": "2026-12-20",
@@ -5112,9 +5116,9 @@
         "B0CP4XHC72",
         "B0D3P6JC2W"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": "Set mit Rollmatte und weiterem Zubehör; im Text nur die Bazooka genannt."
     }
   },
@@ -5174,7 +5178,7 @@
       "kauf": 25,
       "grund": 55
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -5209,9 +5213,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "Selbstrührender Becher, wiederaufladbarer, automatischer magnetischer selbstrührender Kaffeebecher …",
       "gefunden_am": "2026-12-20",
@@ -5220,9 +5228,9 @@
         "B0BTT4KCRR",
         "B0DRCMP578"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": ""
     }
   },
@@ -5280,7 +5288,7 @@
       "kauf": 25,
       "grund": 60
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -5315,9 +5323,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "Rosenstein & Söhne Raclette mit Kerzen: Teelicht-Raclette für 2 Personen, mit Schabern und Teelichtern …",
       "gefunden_am": "2026-12-20",
@@ -5326,9 +5338,9 @@
         "B007CK3S64",
         "B09KNH9J88"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": "Markenname im Titel; Käufer sagen, das Schmelzen dauert mit Teelichtern länger."
     }
   },
@@ -5387,7 +5399,7 @@
       "kauf": 25,
       "grund": 70
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -5422,9 +5434,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "JOJJJOJ Hoodie-Decke, übergroße Kapuzenpullover-Decke mit Riesentasche, Sherpa-Fleece …",
       "gefunden_am": "2026-12-20",
@@ -5433,9 +5449,9 @@
         "B0DL56H2JV",
         "B0BKPY9FZ9"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": "Es gibt viele Muster; das gefundene Modell ist bedruckt."
     }
   },
@@ -5494,7 +5510,7 @@
       "kauf": 15,
       "grund": 50
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -5529,9 +5545,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "LuvLink Freundschaftslampe v2.0 – erweiterte WLAN-Reichweite – einfache Bluetooth-Einrichtung (2er-Set)",
       "gefunden_am": "2026-12-20",
@@ -5540,9 +5560,9 @@
         "B0B4K1T1SY",
         "B0B4JWSVY5"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": "Preisklasse geschätzt; braucht WLAN an beiden Orten."
     }
   },
@@ -5602,7 +5622,7 @@
       "kauf": 19,
       "grund": 59
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -5637,9 +5657,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "Uteruik Verkleidung Schnurrbart Brille mit Nase Faschingskostüme für Weihnachten Party Witz Hochzeit 2pcs",
       "gefunden_am": "2026-12-20",
@@ -5648,9 +5672,9 @@
         "B00DWLKFNQ",
         "B07WLNV4WK"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": ""
     }
   },
@@ -5708,7 +5732,7 @@
       "kauf": 19,
       "grund": 59
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -5743,9 +5767,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "Hot Dog Kostüm für Hunde – Lustiges Haustierkostüm für Dackel etc. – Tierverkleidung – Hotdog Wiener",
       "gefunden_am": "2026-12-20",
@@ -5754,9 +5782,9 @@
         "B00CJQ4KNQ",
         "B073XKGZWT"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": "Größe vorher am Hund messen."
     }
   },
@@ -5815,7 +5843,7 @@
       "kauf": 25,
       "grund": 55
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -5850,9 +5878,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "Mad Monkey Basketballkorb Mülleimer – lustiger Papierkorb fürs Jugendzimmer oder Büro – mit Sound …",
       "gefunden_am": "2026-12-20",
@@ -5861,9 +5893,9 @@
         "B07FPDPZX3",
         "B0FNCCNQ29"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": "Unsicher, ob der Eimer dabei ist; bei ähnlichen Modellen ist er nicht dabei. Ton nur mit Batterien."
     }
   },
@@ -5923,7 +5955,7 @@
       "kauf": 22,
       "grund": 67
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -5958,9 +5990,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "Generisch Schneerutscher, Schlitten für Erwachsene, Schneeteller mit Sitzkissen, große Rutschplatte mit 2 Griffen …",
       "gefunden_am": "2026-12-20",
@@ -5969,9 +6005,9 @@
         "B086K3ZZTT",
         "B0BNW8MJZC"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": "Käufer bemängeln bei solchen Rutschern oft die Haltbarkeit."
     }
   },
@@ -6028,7 +6064,7 @@
       "kauf": 25,
       "grund": 55
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-52",
     "texte": {
       "web": {
@@ -6063,9 +6099,13 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-22",
+      "bezug": "F-AE-20261220"
+    },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-20",
+    "geaendert": "2026-12-22",
     "produkt": {
       "titel_gesehen": "Herzform Pfannkuchenformen, Eierringform Herz, Backring für Pfannkuchen, Silikon Nicht-Stick …",
       "gefunden_am": "2026-12-20",
@@ -6074,9 +6114,9 @@
         "B08CBQXY62",
         "B07GWZR6XB"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-22",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261220",
       "hinweis": ""
     }
   }
