@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-21T11:42:20.818Z",
-  "datum": "2026-12-21",
+  "erzeugt": "2026-12-22T11:24:15.798Z",
+  "datum": "2026-12-22",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0304",
-    "t": "Welches Geschenk würdest du gern einmal selbst basteln?"
+    "id": "fr-0064",
+    "t": "Was würdest du mit einer geschenkten Stunde anfangen?"
   },
   "piek": {
-    "id": "pk-0218",
-    "c": "neu",
-    "t": "Backt heute ein paar Plätzchen und verteilt sie an Menschen, die ihr mögt."
+    "id": "pk-0132",
+    "c": "unaufgefordert",
+    "t": "Plane heute für das Wochenende eine Kleinigkeit, die {r} gefällt – und sag erst am Tag selbst Bescheid."
   },
   "wissen": {
-    "id": "wi-0082",
-    "t": "Beide Aurorafalter-Geschlechter tragen mittig auf der Vorderflügel-Oberseite einen kleinen schwarzen Punkt."
+    "id": "wi-0019",
+    "t": "Edelfalter wie der Admiral stehen nur auf vier Beinen. Die verkürzten Vorderbeine dienen als „Putzpfoten“ – zum Tasten, Riechen und Schmecken."
   },
   "quiz": {
-    "id": "qz-0070",
-    "w": 1,
-    "s": "Beim Aurorafalter haben nur die Männchen orange Flügelspitzen.",
-    "x": "Die Weibchen sind nahezu rein weiß."
+    "id": "qz-0118",
+    "w": 0,
+    "s": "Beim Blauen Eichen-Zipfelfalter sind Männchen und Weibchen oben gleich blau.",
+    "x": "Männchen sind oben fast komplett blau, Weibchen nur mit einem blauen Fleck an der Flügelbasis."
   },
   "erinnerung": {
-    "id": "er-0027",
-    "t": "Weißt du noch den Moment, in dem wir wussten: Wir bleiben zusammen?"
+    "id": "er-0044",
+    "t": "Weißt du noch, wie ich dich überrascht habe – und wie du reagiert hast?"
   },
   "date": {
     "id": "dt-0043",

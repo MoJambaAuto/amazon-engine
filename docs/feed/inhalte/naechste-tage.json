@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-21T11:42:20.818Z",
+  "erzeugt": "2026-12-22T11:24:15.798Z",
   "tage": [
-    {
-      "datum": "2026-12-21",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0304",
-        "t": "Welches Geschenk würdest du gern einmal selbst basteln?"
-      },
-      "piek": {
-        "id": "pk-0218",
-        "c": "neu",
-        "t": "Backt heute ein paar Plätzchen und verteilt sie an Menschen, die ihr mögt."
-      },
-      "wissen": {
-        "id": "wi-0082",
-        "t": "Beide Aurorafalter-Geschlechter tragen mittig auf der Vorderflügel-Oberseite einen kleinen schwarzen Punkt."
-      },
-      "quiz": {
-        "id": "qz-0070",
-        "w": 1,
-        "s": "Beim Aurorafalter haben nur die Männchen orange Flügelspitzen.",
-        "x": "Die Weibchen sind nahezu rein weiß."
-      },
-      "erinnerung": {
-        "id": "er-0027",
-        "t": "Weißt du noch den Moment, in dem wir wussten: Wir bleiben zusammen?"
-      },
-      "date": {
-        "id": "dt-0043",
-        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
-      }
-    },
     {
       "datum": "2026-12-22",
       "anlaesse": [
@@ -476,6 +441,39 @@
       "date": {
         "id": "dt-0007",
         "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
+      }
+    },
+    {
+      "datum": "2027-01-04",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0087",
+        "t": "Was war früher dein größter Wunsch?"
+      },
+      "piek": {
+        "id": "pk-0199",
+        "c": "neu",
+        "t": "Esst heute das Abendessen im Kerzenlicht – auch am Dienstag."
+      },
+      "wissen": {
+        "id": "wi-0112",
+        "t": "Beim Faulbaumbläuling gibt es grüne und rosa Raupen. Die grünen tragen rosafarbene Längsstreifen."
+      },
+      "quiz": {
+        "id": "qz-0105",
+        "w": 1,
+        "s": "Die Raupen des Baum-Weißlings fressen gern Weißdorn und Schlehe.",
+        "x": "Es sind Rosengewächse, die Hauptnahrung der Raupen."
+      },
+      "erinnerung": {
+        "id": "er-0048",
+        "t": "Weißt du noch, was wir getan haben, als wir einmal einen ganzen Tag nichts vorhatten?"
+      },
+      "date": {
+        "id": "dt-0079",
+        "t": "Schlittenfahren, Schneemann bauen oder eine Runde durch den Winterwald."
       }
     }
   ]

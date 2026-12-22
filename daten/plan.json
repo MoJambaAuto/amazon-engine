@@ -254,5 +254,12 @@
   },
   "2027-01-03": {
     "art": "rueckblick"
+  },
+  "2027-01-04": {
+    "art": "fund",
+    "fund": "f-0028",
+    "ton": "absurd",
+    "format": "mini-geschichte",
+    "fassung": 0
   }
 }
