@@ -411,7 +411,7 @@
   },
   {
     "id": "er-0050",
-    "t": "Weißt du noch, welches Foto von uns zum ersten Mal an der Wand oder auf dem Handy lag?",
+    "t": "Weißt du noch, welches Foto von uns zum ersten Mal an der Wand hing oder auf dem Handy war?",
     "anlaesse": [],
     "status": "freigegeben",
     "angelegt": "2026-12-03",
@@ -563,7 +563,7 @@
   },
   {
     "id": "er-0069",
-    "t": "Weißt du noch, wen wir zuerst von uns erzählt haben?",
+    "t": "Weißt du noch, wem wir zuerst von uns erzählt haben?",
     "anlaesse": [],
     "status": "freigegeben",
     "angelegt": "2026-12-03",
@@ -739,7 +739,7 @@
   },
   {
     "id": "er-0091",
-    "t": "Weißt du noch, welches Wort du von mir lange nicht hören konntest und dann doch gern?",
+    "t": "Weißt du noch, welches Wort von mir du lange nicht hören mochtest und dann doch gern?",
     "anlaesse": [],
     "status": "freigegeben",
     "angelegt": "2026-12-03",
@@ -902,6 +902,2082 @@
     ],
     "status": "freigegeben",
     "angelegt": "2026-12-03",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0111",
+    "t": "Weißt du noch, welche Nachricht du dreimal umgeschrieben hast, bevor du sie mir geschickt hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0112",
+    "t": "Weißt du noch, wie mein Name am Anfang in deinem Handy stand?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0113",
+    "t": "Weißt du noch, wer von uns nach dem ersten Treffen zuerst geschrieben hat – und nach wie vielen Stunden?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0114",
+    "t": "Weißt du noch, was du deinen Freunden nach unserem ersten Treffen über mich erzählt hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0115",
+    "t": "Weißt du noch, welches Wetter bei unserem ersten Treffen war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0116",
+    "t": "Weißt du noch, was du an unserem ersten Abend eigentlich bestellen wolltest, dich aber nicht getraut hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0117",
+    "t": "Weißt du noch, welche peinliche Kleinigkeit dir bei unserem ersten Date passiert ist – und ob ich sie bemerkt habe?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0118",
+    "t": "Weißt du noch, woran du gemerkt hast, dass ich genauso aufgeregt war wie du?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0119",
+    "t": "Weißt du noch, was du an meiner Stimme zuerst bemerkt hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0120",
+    "t": "Weißt du noch, welchen Geruch du seit unserer Anfangszeit mit mir verbindest?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0121",
+    "t": "Weißt du noch, worüber wir beim allerersten Telefonat geredet haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0122",
+    "t": "Weißt du noch, wie lange unser längstes Telefonat gedauert hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0123",
+    "t": "Weißt du noch, welches Emoji wir am Anfang viel zu oft benutzt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0124",
+    "t": "Weißt du noch, was du bei mir zuerst falsch eingeschätzt hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0125",
+    "t": "Weißt du noch, welche Eigenart du mir anfangs verheimlicht hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0126",
+    "t": "Weißt du noch, wann du das erste Mal ungeschminkt, ungekämmt oder im Schlabberpulli vor mir standest?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0127",
+    "t": "Weißt du noch, wann wir zum ersten Mal zusammen geschwiegen haben und es sich gut angefühlt hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0128",
+    "t": "Weißt du noch, wann aus „ich“ und „du“ zum ersten Mal ein „wir“ wurde?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0129",
+    "t": "Weißt du noch, wer uns zum ersten Mal als Paar bezeichnet hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0130",
+    "t": "Weißt du noch, wem du als Erstes ein Foto von mir gezeigt hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0131",
+    "t": "Weißt du noch, was deine beste Freundin oder dein bester Freund am Anfang über mich gesagt hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0132",
+    "t": "Weißt du noch, welches Thema wir am Anfang vorsichtig umschifft haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0133",
+    "t": "Weißt du noch, was dich am Anfang mit mir ein bisschen unsicher gemacht hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0134",
+    "t": "Weißt du noch, wann du gemerkt hast, dass du mir alles erzählen kannst?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0135",
+    "t": "Weißt du noch, welche Geschichte ich dir schon mindestens dreimal erzählt habe?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0136",
+    "t": "Weißt du noch, wann ich dich zum ersten Mal so richtig überrascht angeschaut habe?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0137",
+    "t": "Weißt du noch, was ich gesagt habe, als du mir zum ersten Mal ein Kompliment gemacht hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0138",
+    "t": "Weißt du noch, wie unser erstes gemeinsames Foto entstanden ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0139",
+    "t": "Weißt du noch, auf welchem Foto von uns einer die Augen zu hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0140",
+    "t": "Weißt du noch, welches Bild von mir du heimlich gespeichert hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0141",
+    "t": "Weißt du noch, wer von uns beim ersten Kuss den Kopf in die falsche Richtung gedreht hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0142",
+    "t": "Weißt du noch, wann uns das Navi oder eine Karte einmal völlig in die Irre geführt hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0143",
+    "t": "Weißt du noch, welches Zugabteil, welcher Bus oder welches Auto für uns eine Geschichte hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0144",
+    "t": "Weißt du noch, wie wir einmal fast etwas Wichtiges verpasst hätten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0145",
+    "t": "Weißt du noch, wann wir zuletzt gerannt sind, um noch rechtzeitig anzukommen?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0146",
+    "t": "Weißt du noch, welches Missverständnis uns heute noch zum Lachen bringt?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0147",
+    "t": "Weißt du noch, welches Wort einer von uns einmal so schön falsch gesagt hat, dass wir es behalten haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0148",
+    "t": "Weißt du noch, bei welchem Film einer von uns eingeschlafen ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0149",
+    "t": "Weißt du noch, welche Serie wir nie zu Ende geschaut haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0150",
+    "t": "Weißt du noch, bei welcher Szene wir beide heimlich geweint haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0151",
+    "t": "Weißt du noch, welches Lied einer von uns jahrelang mit falschem Text gesungen hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0152",
+    "t": "Weißt du noch, welches Lied einer von uns eine Zeit lang in Dauerschleife gehört hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0153",
+    "t": "Weißt du noch, wozu wir zum ersten Mal zusammen getanzt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0154",
+    "t": "Weißt du noch, welches Spiel wir abbrechen mussten, weil einer nicht verlieren konnte?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0155",
+    "t": "Weißt du noch, wer von uns beim Spielen einmal geschummelt hat – und wie es herauskam?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0156",
+    "t": "Weißt du noch, wie du mich zum ersten Mal bei einem Spiel besiegt hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0157",
+    "t": "Weißt du noch, welches Gericht uns beim Kochen einmal komplett misslungen ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0158",
+    "t": "Weißt du noch, was wir gegessen haben, als eigentlich nichts mehr im Kühlschrank war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0159",
+    "t": "Weißt du noch, welches Essen du mir zuliebe probiert hast, obwohl du es nicht mochtest?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0160",
+    "t": "Weißt du noch, wann du mir zum ersten Mal etwas gekocht hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0161",
+    "t": "Weißt du noch, welches Restaurant wir nie wieder betreten wollen?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0162",
+    "t": "Weißt du noch, in welchem Café wir viel länger geblieben sind als geplant?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0163",
+    "t": "Weißt du noch, wo wir das beste Frühstück unseres Lebens hatten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0164",
+    "t": "Weißt du noch, welches Gericht wir auf einer Reise entdeckt und zu Hause nachgekocht haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0165",
+    "t": "Weißt du noch, wann wir zuletzt mitten in der Nacht noch etwas gegessen haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0166",
+    "t": "Weißt du noch, wer von uns einmal den Topf auf dem Herd vergessen hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0167",
+    "t": "Weißt du noch, welche Süßigkeit wir uns geteilt haben und wer das größere Stück bekam?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0168",
+    "t": "Weißt du noch, welche Unterkunft im Urlaub ganz anders aussah als auf den Fotos?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0169",
+    "t": "Weißt du noch, was wir auf unserer ersten Reise einzupacken vergessen haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0170",
+    "t": "Weißt du noch, welchen Satz in einer fremden Sprache wir im Urlaub ständig gesagt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0171",
+    "t": "Weißt du noch, welcher fremde Mensch uns unterwegs besonders freundlich geholfen hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0172",
+    "t": "Weißt du noch, wo wir standen, als wir zum ersten Mal zusammen das Meer oder die Berge gesehen haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0173",
+    "t": "Weißt du noch, welche Aussicht uns einmal sprachlos gemacht hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0174",
+    "t": "Weißt du noch, welchen Umweg wir gefahren sind, der am Ende das Beste an der Reise war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0175",
+    "t": "Weißt du noch, was wir von einer Reise mitgebracht haben, das heute noch bei uns steht?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0176",
+    "t": "Weißt du noch, welcher Strandtag, Badetag oder Ausflug ganz anders lief als geplant?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0177",
+    "t": "Weißt du noch, wie wir einmal klatschnass irgendwo angekommen sind?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0178",
+    "t": "Weißt du noch, welches Tier uns auf einem Ausflug begegnet ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0179",
+    "t": "Weißt du noch, welche Wanderung länger war, als einer von uns versprochen hatte?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0180",
+    "t": "Weißt du noch, wo wir zusammen auf einer Bank saßen und gar nicht mehr aufstehen wollten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0181",
+    "t": "Weißt du noch, wann wir uns zuletzt an einem Bahnhof, Flughafen oder an der Haustür in die Arme gefallen sind?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0182",
+    "t": "Weißt du noch, wie sich unsere erste Nacht ohne einander angefühlt hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0183",
+    "t": "Weißt du noch, welche Gute-Nacht-Nachricht von mir dir am meisten bedeutet hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0184",
+    "t": "Weißt du noch, wann du mich so richtig vermisst hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0185",
+    "t": "Weißt du noch, wie wir einen Abend zusammen verbracht haben, obwohl wir an verschiedenen Orten waren?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0186",
+    "t": "Weißt du noch, was du als Erstes getan hast, als ich nach ein paar Tagen wieder da war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0187",
+    "t": "Weißt du noch, wann du zum ersten Mal etwas von mir angezogen hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0188",
+    "t": "Weißt du noch, welches Kleidungsstück von mir du am liebsten geklaut hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0189",
+    "t": "Weißt du noch, welches Outfit von mir dir sofort aufgefallen ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0190",
+    "t": "Weißt du noch, welche Frisur einer von uns besser nie gehabt hätte?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0191",
+    "t": "Weißt du noch, was als Erstes von dir bei mir liegen geblieben ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0192",
+    "t": "Weißt du noch, wann zum ersten Mal zwei Zahnbürsten nebeneinander standen?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0193",
+    "t": "Weißt du noch, welche Seite vom Bett am Anfang meine war – und ob das noch stimmt?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0194",
+    "t": "Weißt du noch, wer beim ersten gemeinsamen Übernachten die Decke geklaut hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0195",
+    "t": "Weißt du noch, welches Geräusch in der Nacht uns einmal beide geweckt hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0196",
+    "t": "Weißt du noch, wie wir einmal bis zum Morgen wach geblieben sind?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0197",
+    "t": "Weißt du noch, worüber wir geredet haben, als wir vor lauter Reden nicht schlafen konnten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0198",
+    "t": "Weißt du noch, welchen Traum du mir einmal morgens sofort erzählen musstest?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0199",
+    "t": "Weißt du noch, wann wir zuletzt einen ganzen Vormittag im Bett verbracht haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0200",
+    "t": "Weißt du noch, welches Teil wir gekauft haben, das dann einfach nirgends hinpasste?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0201",
+    "t": "Weißt du noch, was bei uns einmal kaputtging und wer es zuerst zugegeben hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0202",
+    "t": "Weißt du noch, welche Reparatur wir uns zugetraut haben und lieber hätten lassen sollen?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0203",
+    "t": "Weißt du noch, welche Pflanze wir gemeinsam nicht retten konnten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0204",
+    "t": "Weißt du noch, welcher Gegenstand bei uns einen eigenen Namen bekommen hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0205",
+    "t": "Weißt du noch, was wir stundenlang gesucht haben und was dann an der blödesten Stelle lag?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0206",
+    "t": "Weißt du noch, wer von uns sich einmal ausgesperrt hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0207",
+    "t": "Weißt du noch, wie du reagiert hast, als ich einmal richtig krank war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0208",
+    "t": "Weißt du noch, womit du mich aufgemuntert hast, als es mir nicht gut ging?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0209",
+    "t": "Weißt du noch, wann du für mich da warst, ohne dass ich etwas sagen musste?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0210",
+    "t": "Weißt du noch, welche Umarmung genau im richtigen Moment kam?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0211",
+    "t": "Weißt du noch, welchen Rat von mir du zuerst nicht hören wolltest und der dann doch stimmte?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0212",
+    "t": "Weißt du noch, wann ich dir Mut gemacht habe, obwohl ich selbst nervös war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0213",
+    "t": "Weißt du noch, wovor du einmal riesigen Bammel hattest und was wir danach gemacht haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0214",
+    "t": "Weißt du noch, welchen Erfolg von dir wir zusammen gefeiert haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0215",
+    "t": "Weißt du noch, wann ich so richtig stolz auf dich war und es dir gesagt habe?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0216",
+    "t": "Weißt du noch, welche Enttäuschung wir gemeinsam weggesteckt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0217",
+    "t": "Weißt du noch, wer nach unserem dümmsten Streit zuerst lachen musste?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0218",
+    "t": "Weißt du noch, worum es bei unserem albernsten Streit eigentlich ging?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0219",
+    "t": "Weißt du noch, wie wir uns einmal ganz ohne Worte wieder vertragen haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0220",
+    "t": "Weißt du noch, welche Entschuldigung von mir dich wirklich berührt hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0221",
+    "t": "Weißt du noch, wann du mir sofort angesehen hast, dass ich eine Überraschung für dich habe?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0222",
+    "t": "Weißt du noch, welche Überraschung ich fast verraten hätte?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0223",
+    "t": "Weißt du noch, welches Geschenk von dir ich zuerst nicht verstanden habe?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0224",
+    "t": "Weißt du noch, was das Kleinste war, das ich dir je geschenkt habe und das dir viel bedeutet?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0225",
+    "t": "Weißt du noch, welchen Zettel oder welche Karte von mir du aufgehoben hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0226",
+    "t": "Weißt du noch, wie ich mich gefreut habe, als du mir einmal einfach so etwas mitgebracht hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0227",
+    "t": "Weißt du noch, welcher Geburtstag von dir ganz anders wurde als gedacht?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0228",
+    "t": "Weißt du noch, wie du reagiert hast, als alle für dich gesungen haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0229",
+    "t": "Weißt du noch, welche Feier wir viel zu früh oder viel zu spät verlassen haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0230",
+    "t": "Weißt du noch, auf welcher Hochzeit oder Feier wir am meisten getanzt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0231",
+    "t": "Weißt du noch, was dir durch den Kopf ging, bevor du die wichtigsten Menschen in meinem Leben zum ersten Mal getroffen hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0232",
+    "t": "Weißt du noch, welche Frage meiner Familie dich kurz ins Schwitzen gebracht hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0233",
+    "t": "Weißt du noch, welche Geschichte aus deiner Kindheit du mir als Erstes erzählt hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0234",
+    "t": "Weißt du noch, wann du mir zum ersten Mal den Ort gezeigt hast, an dem du aufgewachsen bist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0235",
+    "t": "Weißt du noch, welches Kinderfoto von dir mich zum Lachen gebracht hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0236",
+    "t": "Weißt du noch, was wir zusammen mit Freunden erlebt haben und bis heute erzählen?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0237",
+    "t": "Weißt du noch, welcher Freund oder welche Freundin uns am meisten geholfen hat, ein Paar zu werden?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0238",
+    "t": "Weißt du noch, welchen gemeinsamen Plan wir laut verkündet und nie umgesetzt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0239",
+    "t": "Weißt du noch, was wir uns einmal fest vorgenommen haben und wirklich durchgezogen haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0240",
+    "t": "Weißt du noch, welches Hobby du mir zuliebe ausprobiert hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0241",
+    "t": "Weißt du noch, was ich dir beigebracht habe?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0242",
+    "t": "Weißt du noch, was du mir beigebracht hast und worauf du heute noch stolz bist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0243",
+    "t": "Weißt du noch, wovon du mich überzeugt hast, obwohl ich erst dagegen war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0244",
+    "t": "Weißt du noch, wann wir zuletzt beide gleichzeitig dasselbe gesagt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0245",
+    "t": "Weißt du noch, wie der Satz entstanden ist, den außer uns niemand versteht?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0246",
+    "t": "Weißt du noch, welchen Kosenamen wir ausprobiert und schnell wieder abgeschafft haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0247",
+    "t": "Weißt du noch, wie unser geheimes Zeichen für „Lass uns gehen“ entstanden ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0248",
+    "t": "Weißt du noch, in welcher ernsten Situation wir uns auf keinen Fall anschauen durften, weil wir sonst gelacht hätten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0249",
+    "t": "Weißt du noch, worüber wir zuletzt Tränen gelacht haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0250",
+    "t": "Weißt du noch, welcher Witz von mir so schlecht war, dass er wieder gut war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0251",
+    "t": "Weißt du noch, wen wir einmal ganz falsch angesprochen oder verwechselt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0252",
+    "t": "Weißt du noch, was uns einmal vor anderen Leuten richtig peinlich war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0253",
+    "t": "Weißt du noch, welche verrückte Idee wir nachts großartig fanden und am nächsten Morgen nicht mehr?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0254",
+    "t": "Weißt du noch, welche Wette zwischen uns du gewonnen hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0255",
+    "t": "Weißt du noch, welche Wette zwischen uns noch offen ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0256",
+    "t": "Weißt du noch, was du mir geschrieben hast, als du eigentlich etwas ganz anderes tun solltest?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0257",
+    "t": "Weißt du noch, welche Autokorrektur aus einer harmlosen Nachricht etwas Komisches gemacht hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0258",
+    "t": "Weißt du noch, welche Nachricht von mir du jemandem gezeigt hast, weil sie so schön oder so komisch war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0259",
+    "t": "Weißt du noch, welches Foto du mir geschickt hast, nur damit ich lache?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0260",
+    "t": "Weißt du noch, wann du mich einmal heimlich beobachtet hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0261",
+    "t": "Weißt du noch, was ich gerade getan habe, als du dachtest: Genau deshalb mag ich dich so?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0262",
+    "t": "Weißt du noch, wo du mich einmal in einer Menschenmenge sofort entdeckt hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0263",
+    "t": "Weißt du noch, wann du mich zum ersten Mal vor anderen verteidigt hast?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0264",
+    "t": "Weißt du noch, wann wir zum ersten Mal zusammen etwas geschafft haben, auf das wir beide stolz waren?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0265",
+    "t": "Weißt du noch, wann uns der Zufall einmal richtig geholfen hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0266",
+    "t": "Weißt du noch, wie leicht wir uns damals hätten verpassen können?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0267",
+    "t": "Weißt du noch, wo du oft unterwegs warst, bevor wir uns kannten – und ob wir uns dort schon einmal begegnet sein könnten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0268",
+    "t": "Weißt du noch, was du über die Liebe gedacht hast, kurz bevor wir uns kennengelernt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0269",
+    "t": "Weißt du noch, was du dir an dem Morgen vorgenommen hattest, an dem wir uns begegnet sind?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0270",
+    "t": "Weißt du noch, was unser allererster gemeinsamer Plan für ein Wochenende war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0271",
+    "t": "Weißt du noch, welcher Tag mit uns viel zu schnell vorbei war?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0272",
+    "t": "Weißt du noch, welcher Abend ohne Plan am Ende unvergesslich wurde?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0273",
+    "t": "Weißt du noch, welche Gewohnheit wir am Anfang hatten und wieder einführen sollten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0274",
+    "t": "Weißt du noch, welches Ritual sich bei uns ganz von allein ergeben hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0275",
+    "t": "Weißt du noch, wann wir zuletzt einfach stehen geblieben sind, um etwas Schönes anzuschauen?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0276",
+    "t": "Weißt du noch, welchen Schmetterling oder welches andere Tier wir einmal zusammen ganz aus der Nähe gesehen haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0277",
+    "t": "Weißt du noch, wann du bei mir einmal so richtig Schmetterlinge im Bauch hattest – und was ich in dem Moment getan habe?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0278",
+    "t": "Weißt du noch, welcher ganz gewöhnliche Moment der letzten Wochen dir geblieben ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0279",
+    "t": "Weißt du noch, was wir heute vor genau einer Woche gemacht haben – wer kommt zuerst drauf?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0280",
+    "t": "Weißt du noch, was das Erste war, worüber wir heute miteinander gesprochen haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0281",
+    "t": "Weißt du noch, welche drei Dinge aus unserem ersten gemeinsamen Jahr dir sofort einfallen?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0282",
+    "t": "Weißt du noch, welche Kleinigkeit von mir dir aufgefallen ist, bevor wir ein Wort gewechselt hatten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0283",
+    "t": "Weißt du noch, welchen Weg wir in unserer Anfangszeit ständig zusammen gegangen sind?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0284",
+    "t": "Weißt du noch, welche Ausrede einer von uns benutzt hat, um den anderen länger bei sich zu haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0285",
+    "t": "Weißt du noch, wie wir uns einmal unter einen viel zu kleinen Schirm gedrängt haben?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0286",
+    "t": "Weißt du noch, wann wir zuletzt ganz ohne Handy unterwegs waren?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0287",
+    "t": "Weißt du noch, was uns ein Kind einmal gefragt hat, worauf wir keine Antwort wussten?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0288",
+    "t": "Weißt du noch, welche Prüfung, welches Gespräch oder welcher Termin uns beide nervös gemacht hat?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0289",
+    "t": "Weißt du noch, womit du mich einmal so beeindruckt hast, dass ich es weitererzählt habe?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0290",
+    "t": "Weißt du noch, bei welchem Thema wir zuerst völlig verschiedener Meinung waren und uns heute einig sind?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0291",
+    "t": "Weißt du noch, welcher Ort aus unserer Anfangszeit inzwischen verschwunden ist?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0292",
+    "t": "Weißt du noch, welches Missgeschick du mir einmal verziehen hast, ohne ein großes Thema daraus zu machen?",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0293",
+    "t": "Weißt du noch, wo wir an unserem ersten gemeinsamen Silvester um Mitternacht standen?",
+    "anlaesse": [
+      "silvester"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0294",
+    "t": "Weißt du noch, welcher Vorsatz bei uns am schnellsten gescheitert ist?",
+    "anlaesse": [
+      "silvester"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0295",
+    "t": "Weißt du noch, welcher Jahreswechsel mit uns der ruhigste war – und welcher der lauteste?",
+    "anlaesse": [
+      "silvester"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0296",
+    "t": "Weißt du noch, was das Erste war, das wir in einem neuen Jahr zusammen gemacht haben?",
+    "anlaesse": [
+      "silvester"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0297",
+    "t": "Weißt du noch, welche Neujahrsgrüße oder Anrufe uns um Mitternacht durcheinandergebracht haben?",
+    "anlaesse": [
+      "silvester"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0298",
+    "t": "Weißt du noch, wer von uns einmal vor Mitternacht eingeschlafen ist?",
+    "anlaesse": [
+      "silvester"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0299",
+    "t": "Weißt du noch, bei welchem Geschenk von mir du nach dem Auspacken erst einmal nichts sagen konntest?",
+    "anlaesse": [
+      "weihnachten"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0300",
+    "t": "Weißt du noch, was bei uns an Weihnachten einmal gründlich schiefgegangen ist?",
+    "anlaesse": [
+      "weihnachten"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0301",
+    "t": "Weißt du noch, welches Weihnachtsessen bei uns besonders gut oder besonders verbrannt war?",
+    "anlaesse": [
+      "weihnachten"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0302",
+    "t": "Weißt du noch, wie schief unser schiefster Weihnachtsbaum war?",
+    "anlaesse": [
+      "weihnachten"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0303",
+    "t": "Weißt du noch, wann wir an Weihnachten zuletzt ganz für uns allein waren?",
+    "anlaesse": [
+      "weihnachten"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0304",
+    "t": "Weißt du noch, welches Geschenk von dir ich bis heute benutze?",
+    "anlaesse": [
+      "weihnachten"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0305",
+    "t": "Weißt du noch, auf welchem Weihnachtsmarkt wir zusammen am meisten gefroren haben?",
+    "anlaesse": [
+      "advent"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0306",
+    "t": "Weißt du noch, wer von uns heimlich schon vom Adventskalender genascht hat?",
+    "anlaesse": [
+      "advent"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0307",
+    "t": "Weißt du noch, welche Plätzchensorte bei uns einmal überhaupt nichts geworden ist?",
+    "anlaesse": [
+      "advent"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0308",
+    "t": "Weißt du noch, welche Weihnachtsdeko von uns die hässlichste ist – und warum wir sie behalten?",
+    "anlaesse": [
+      "advent"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0309",
+    "t": "Weißt du noch, welches Geschenkversteck einer von uns sofort gefunden hat?",
+    "anlaesse": [
+      "advent"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0310",
+    "t": "Weißt du noch, welches Wichtelgeschenk du am liebsten sofort weitergegeben hättest?",
+    "anlaesse": [
+      "wichteln"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0311",
+    "t": "Weißt du noch, für wen dir beim Wichteln einmal einfach kein Geschenk einfallen wollte?",
+    "anlaesse": [
+      "wichteln"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0312",
+    "t": "Weißt du noch, wie wir unseren ersten Valentinstag verbracht haben?",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0313",
+    "t": "Weißt du noch, was das Romantischste war, das ich je für dich getan habe, ohne es romantisch zu meinen?",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0314",
+    "t": "Weißt du noch, wann du mir zum ersten Mal gezeigt hast, dass du mich magst, ohne es zu sagen?",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0315",
+    "t": "Weißt du noch, welcher unserer Küsse dir am deutlichsten in Erinnerung ist?",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0316",
+    "t": "Weißt du noch, wie sich dein Herz angefühlt hat, kurz bevor wir uns zum zweiten Mal getroffen haben?",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0317",
+    "t": "Weißt du noch, was du gesagt hast, als ich dir zum ersten Mal meine Gefühle gezeigt habe?",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0318",
+    "t": "Weißt du noch, welches Osterei wir so gut versteckt haben, dass es erst viel später auftauchte?",
+    "anlaesse": [
+      "ostern"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0319",
+    "t": "Weißt du noch, wer von uns beim Eiersuchen einmal mehr gefunden hat?",
+    "anlaesse": [
+      "ostern"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0320",
+    "t": "Weißt du noch, wie bunt unsere Finger beim letzten Eierfärben waren?",
+    "anlaesse": [
+      "ostern"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0321",
+    "t": "Weißt du noch, wo wir einmal einen besonders schönen Osterspaziergang gemacht haben?",
+    "anlaesse": [
+      "ostern"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0322",
+    "t": "Weißt du noch, was deine Mutter oder ein anderer wichtiger Mensch gesagt hat, als du zum ersten Mal von mir erzählt hast?",
+    "anlaesse": [
+      "muttertag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0323",
+    "t": "Weißt du noch, welche Geschichte über dich als Kind mir deine Familie als Erstes verraten hat?",
+    "anlaesse": [
+      "muttertag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0324",
+    "t": "Weißt du noch, welchen Spruch deines Vaters oder eines anderen wichtigen Menschen du mir beigebracht hast?",
+    "anlaesse": [
+      "vatertag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0325",
+    "t": "Weißt du noch, welcher Ausflug mit dem Rad oder zu Fuß bei uns der lustigste war?",
+    "anlaesse": [
+      "vatertag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0326",
+    "t": "Weißt du noch, wann wir im Frühling zum ersten Mal wieder ohne Jacke draußen saßen?",
+    "anlaesse": [
+      "fruehling"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0327",
+    "t": "Weißt du noch, welcher Baum oder welche Wiese im Frühling für uns zu einem besonderen Ort wurde?",
+    "anlaesse": [
+      "fruehling"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0328",
+    "t": "Weißt du noch, wo wir im letzten Frühling den ersten Schmetterling gesehen haben?",
+    "anlaesse": [
+      "fruehling"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0329",
+    "t": "Weißt du noch, was wir einmal gemeinsam ausgesät haben und ob etwas daraus geworden ist?",
+    "anlaesse": [
+      "fruehling"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0330",
+    "t": "Weißt du noch, wann wir zuletzt in einem Frühlingsregen gelandet sind?",
+    "anlaesse": [
+      "fruehling"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0331",
+    "t": "Weißt du noch, wo wir im letzten Frühling das erste Eis gegessen haben?",
+    "anlaesse": [
+      "fruehling"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0332",
+    "t": "Weißt du noch, welche Sommernacht bei uns viel zu kurz war?",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0333",
+    "t": "Weißt du noch, wer von uns sich trotz Sonnencreme einmal einen richtigen Sonnenbrand geholt hat?",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0334",
+    "t": "Weißt du noch, wo wir im Sommer zuletzt barfuß gelaufen sind?",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0335",
+    "t": "Weißt du noch, welches Sommergewitter uns einmal überrascht hat?",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0336",
+    "t": "Weißt du noch, welcher Grillabend bei uns anders endete als geplant?",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0337",
+    "t": "Weißt du noch, wie wir einmal vor Hitze nicht schlafen konnten?",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0338",
+    "t": "Weißt du noch, welches Freibad, welcher See oder welcher Fluss zu unserem Sommer gehört?",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0339",
+    "t": "Weißt du noch, welches Eis du dir ausgesucht und dann mit meinem getauscht hast?",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0340",
+    "t": "Weißt du noch, wann wir im Sommer zuletzt draußen saßen, bis es ganz dunkel war?",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0341",
+    "t": "Weißt du noch, wo wir im Herbst die schönsten bunten Bäume gesehen haben?",
+    "anlaesse": [
+      "herbst"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0342",
+    "t": "Weißt du noch, wann wir zuletzt Kastanien aufgehoben und tagelang in der Jackentasche herumgetragen haben?",
+    "anlaesse": [
+      "herbst"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0343",
+    "t": "Weißt du noch, welcher Herbststurm uns einmal richtig durchgepustet hat?",
+    "anlaesse": [
+      "herbst"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0344",
+    "t": "Weißt du noch, welchen verregneten Herbsttag wir einfach zusammen verschlafen haben?",
+    "anlaesse": [
+      "herbst"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0345",
+    "t": "Weißt du noch, wann im letzten Herbst der erste Abend mit Kerze und Decke war?",
+    "anlaesse": [
+      "herbst"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0346",
+    "t": "Weißt du noch, bei welchem Gruselfilm sich einer von uns hinter dem Kissen versteckt hat?",
+    "anlaesse": [
+      "halloween"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0347",
+    "t": "Weißt du noch, welche Verkleidung von mir dich am meisten zum Lachen gebracht hat?",
+    "anlaesse": [
+      "halloween"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0348",
+    "t": "Weißt du noch, welcher Winterabend mit uns der gemütlichste war?",
+    "anlaesse": [
+      "winter"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0349",
+    "t": "Weißt du noch, wer von uns im Winter immer die kalten Füße hatte – und wer sie wärmen musste?",
+    "anlaesse": [
+      "winter"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0350",
+    "t": "Weißt du noch, wann wir zuletzt zusammen durch frischen Schnee gelaufen sind?",
+    "anlaesse": [
+      "winter"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0351",
+    "t": "Weißt du noch, wer bei unserer letzten Schneeballschlacht gewonnen hat?",
+    "anlaesse": [
+      "winter"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0352",
+    "t": "Weißt du noch, welche Mütze oder welcher Schal von mir dir besser stand als mir?",
+    "anlaesse": [
+      "winter"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0353",
+    "t": "Weißt du noch, wo wir uns einmal mit einem heißen Getränk wieder aufgewärmt haben?",
+    "anlaesse": [
+      "winter"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "er-0354",
+    "t": "Weißt du noch, welche Rutschpartie im Winter gerade noch gut ausgegangen ist?",
+    "anlaesse": [
+      "winter"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
     "von": "Claude"
   }
 ]

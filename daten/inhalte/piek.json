@@ -200,7 +200,7 @@
   {
     "id": "pk-0023",
     "c": "unaufgefordert",
-    "t": "Räum heute die Spülmaschine ein, auch wenn du dran gewesen wärst, zu sitzen.",
+    "t": "Räum heute die Spülmaschine ein, auch wenn du nicht dran bist.",
     "anlaesse": [],
     "status": "freigegeben",
     "angelegt": "2026-11-25",
@@ -1104,7 +1104,7 @@
   {
     "id": "pk-0118",
     "c": "aufmerksamkeit",
-    "t": "Sag {r} heute, dass du gern mit {r} gealtert werden willst.",
+    "t": "Sag {r} heute, dass du gern mit {r} alt werden willst.",
     "anlaesse": [],
     "status": "freigegeben",
     "angelegt": "2026-12-02",
@@ -1626,7 +1626,7 @@
   {
     "id": "pk-0176",
     "c": "frage",
-    "t": "Frag {r} heute, welche Kleinigkeit dir {r} zuliebe leichter fällt, als du denkst.",
+    "t": "Frag {r} heute, welche kleine Aufgabe du {r} gern abnehmen darfst.",
     "anlaesse": [],
     "status": "freigegeben",
     "angelegt": "2026-12-02",
@@ -2509,6 +2509,989 @@
     "t": "Erzählt euch heute im Dunkeln eine Gruselgeschichte, nur mit einer Taschenlampe.",
     "anlaesse": [
       "halloween"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0269",
+    "c": "aufmerksamkeit",
+    "t": "Schreib {r} heute eine Nachricht mit genau sieben Wörtern. Jedes davon zählt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0270",
+    "c": "aufmerksamkeit",
+    "t": "Merk dir heute, worüber {r} lacht, und erinnere {r} am Abend daran.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0271",
+    "c": "aufmerksamkeit",
+    "t": "Sprich {r} heute dreimal mit dem Vornamen an, so liebevoll wie am Anfang.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0272",
+    "c": "aufmerksamkeit",
+    "t": "Such heute das älteste Foto von {r} auf deinem Handy und schick es mit einem Satz dazu.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0273",
+    "c": "aufmerksamkeit",
+    "t": "Nimm {r} heute beim Nachhausekommen kurz in den Arm, bevor ihr über den Tag redet.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0274",
+    "c": "aufmerksamkeit",
+    "t": "Stell {r} heute eine Frage zu einem Thema, das nur {r} spannend findet.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0275",
+    "c": "aufmerksamkeit",
+    "t": "Sag {r} heute, welche Farbe du mit {r} verbindest – und warum.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0276",
+    "c": "aufmerksamkeit",
+    "t": "Schreib {r} heute, was du gerade siehst und warum du es {r} zeigen würdest.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0277",
+    "c": "aufmerksamkeit",
+    "t": "Gib {r} heute einen Kuss auf die Schläfe, die Hand oder die Nasenspitze.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0278",
+    "c": "aufmerksamkeit",
+    "t": "Lass {r} heute ausreden, auch wenn du die Geschichte schon kennst.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0279",
+    "c": "aufmerksamkeit",
+    "t": "Erzähl {r} heute von einer kleinen Geste, die {r} selbst wahrscheinlich gar nicht bemerkt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0280",
+    "c": "aufmerksamkeit",
+    "t": "Drück {r} heute dreimal die Hand. Das heißt ab jetzt: Ich hab dich lieb.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0281",
+    "c": "aufmerksamkeit",
+    "t": "Sag {r} heute, was andere Menschen über {r} Gutes sagen.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0282",
+    "c": "aufmerksamkeit",
+    "t": "Schick {r} heute das Foto eines Ortes, an dem du gern mit {r} wärst.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0283",
+    "c": "aufmerksamkeit",
+    "t": "Erinnere {r} heute an etwas, das ihr schon zusammen geschafft habt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0284",
+    "c": "aufmerksamkeit",
+    "t": "Gib {r} heute einen Titel, zum Beispiel „Königin des Frühstücks“ oder „Meister der Geduld“.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0285",
+    "c": "aufmerksamkeit",
+    "t": "Schau {r} heute eine ganze Minute in die Augen. Wer zuerst lacht, gibt einen Kuss.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0286",
+    "c": "aufmerksamkeit",
+    "t": "Sag {r} heute vor dem Einschlafen, welcher Moment mit {r} heute der schönste war.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0287",
+    "c": "unaufgefordert",
+    "t": "Stell heute die Schuhe von {r} ordentlich hin und leg eine kleine Nachricht hinein.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0288",
+    "c": "unaufgefordert",
+    "t": "Leg {r} heute frische Socken oder das Lieblingsshirt bereit.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0289",
+    "c": "unaufgefordert",
+    "t": "Mach heute den Anruf, um den sich {r} gern drücken würde.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0290",
+    "c": "unaufgefordert",
+    "t": "Räum heute die Tasse von {r} weg, ohne ein Wort darüber zu verlieren.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0291",
+    "c": "unaufgefordert",
+    "t": "Schneid {r} heute etwas Obst auf und stell den Teller einfach hin.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0292",
+    "c": "unaufgefordert",
+    "t": "Mach {r} heute den Platz am Fenster, am Tisch oder auf dem Sofa besonders gemütlich.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0293",
+    "c": "unaufgefordert",
+    "t": "Füll heute auf, was bei euch immer als Erstes leer ist.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0294",
+    "c": "unaufgefordert",
+    "t": "Frag heute nicht, ob du helfen sollst. Fang einfach an.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0295",
+    "c": "unaufgefordert",
+    "t": "Halt {r} heute eine halbe Stunde komplett den Rücken frei.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0296",
+    "c": "unaufgefordert",
+    "t": "Bring {r} heute etwas mit, das {r} nur einmal nebenbei erwähnt hat.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0297",
+    "c": "unaufgefordert",
+    "t": "Sortier heute die eine Schublade, über die sich {r} immer ärgert.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0298",
+    "c": "unaufgefordert",
+    "t": "Mach {r} heute eine Wärmflasche oder ein kühles Tuch – je nachdem, was gerade guttut.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0299",
+    "c": "unaufgefordert",
+    "t": "Such heute ein Rezept heraus, das {r} schmecken wird, und koch es in dieser Woche.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0300",
+    "c": "dankbar",
+    "t": "Danke {r} heute für etwas, das in den letzten 24 Stunden passiert ist.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0301",
+    "c": "dankbar",
+    "t": "Schreib {r} heute drei Sätze, die alle mit „Danke für“ anfangen.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0302",
+    "c": "dankbar",
+    "t": "Sag {r} heute, welche Sorge kleiner geworden ist, seit {r} da ist.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0303",
+    "c": "dankbar",
+    "t": "Danke {r} heute für ein Nein von {r}, das im Nachhinein richtig war.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0304",
+    "c": "dankbar",
+    "t": "Sag {r} heute, bei welcher Gelegenheit du froh warst, {r} an deiner Seite zu haben.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0305",
+    "c": "dankbar",
+    "t": "Bedank dich heute bei {r} für etwas, worüber du dich zuerst geärgert hast.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0306",
+    "c": "dankbar",
+    "t": "Sag {r} heute Danke mit einer Umarmung und zähl dabei langsam bis zwanzig.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0307",
+    "c": "dankbar",
+    "t": "Danke {r} heute für einen Menschen, den du durch {r} kennengelernt hast.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0308",
+    "c": "dankbar",
+    "t": "Verleih {r} heute eine Urkunde für etwas ganz Alltägliches. Ein Zettel reicht.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0309",
+    "c": "dankbar",
+    "t": "Sag {r} heute, welche gemeinsame Entscheidung du immer wieder so treffen würdest.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0310",
+    "c": "frage",
+    "t": "Frag {r} heute: „Welche meiner Angewohnheiten magst du heimlich?“",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0311",
+    "c": "frage",
+    "t": "Frag {r} heute: „Was würdest du mit einem geschenkten freien Tag machen?“",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0312",
+    "c": "frage",
+    "t": "Frag {r} heute, welches Lied gerade am besten zu {r} passt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0313",
+    "c": "frage",
+    "t": "Frag {r} heute: „Womit könnte ich dir morgen eine Minute sparen?“",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0314",
+    "c": "frage",
+    "t": "Frag {r} heute, was {r} mit zwölf Jahren werden wollte.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0315",
+    "c": "frage",
+    "t": "Frag {r} heute, was {r} richtig gut kann und viel zu selten zeigt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0316",
+    "c": "frage",
+    "t": "Frag {r} heute: „Willst du gerade einen Rat, eine Umarmung oder nur ein offenes Ohr?“",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0317",
+    "c": "frage",
+    "t": "Frag {r} heute, welches Buch, welche Serie oder welches Spiel {r} dir gern erklären würde.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0318",
+    "c": "frage",
+    "t": "Frag {r} heute: „Was war heute schwerer, als es aussah?“",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0319",
+    "c": "frage",
+    "t": "Frag {r} heute, wie der perfekte Sonntag für {r} anfängt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0320",
+    "c": "frage",
+    "t": "Frag {r} heute: „Wem würdest du heute gern einen Orden verleihen?“",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0321",
+    "c": "frage",
+    "t": "Frag {r} heute, wem {r} schon lange mal wieder schreiben möchte.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0322",
+    "c": "neu",
+    "t": "Redet heute beim Essen fünf Minuten nur in Reimen.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0323",
+    "c": "neu",
+    "t": "Macht heute ein Selfie, auf dem ihr beide dieselbe Grimasse schneidet.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0324",
+    "c": "neu",
+    "t": "Lasst eine Münze entscheiden, was ihr heute Abend macht.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0325",
+    "c": "neu",
+    "t": "Baut heute um die Wette Papierflieger. Der weiteste Flug gewinnt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0326",
+    "c": "neu",
+    "t": "Sucht euch heute eine Wolke, einen Stern oder ein Fenster gegenüber aus und erfindet eine Geschichte dazu.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0327",
+    "c": "neu",
+    "t": "Stellt heute eine Szene aus eurem Lieblingsfilm nach. Drei Minuten Probe sind erlaubt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0328",
+    "c": "neu",
+    "t": "Esst heute etwas mit der falschen Hand und schaut, wer weniger kleckert.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0329",
+    "c": "neu",
+    "t": "Schreibt heute eine Liste der fünf besten Orte zum Küssen in eurer Umgebung – und testet einen.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0330",
+    "c": "neu",
+    "t": "Erfindet heute ein eigenes Getränk und gebt ihm einen Namen.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0331",
+    "c": "neu",
+    "t": "Spielt heute „Zwei Wahrheiten, eine Lüge“. Auch nach Jahren gibt es noch Überraschungen.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0332",
+    "c": "neu",
+    "t": "Erratet heute abwechselnd mit verbundenen Augen drei Dinge am Geschmack.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0333",
+    "c": "neu",
+    "t": "Flüstert heute zehn Minuten lang alles, was ihr euch sagt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0334",
+    "c": "neu",
+    "t": "Sucht heute draußen etwas in Herzform: ein Blatt, einen Stein oder eine Wolke.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0335",
+    "c": "neu",
+    "t": "Verwandelt heute euer Wohnzimmer für ein Lied in einen Konzertsaal. Luftgitarre ist Pflicht.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0336",
+    "c": "neu",
+    "t": "Legt heute zusammen fest, wofür ihr ab jetzt einen eigenen kleinen Feiertag habt.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0337",
+    "c": "neu",
+    "t": "Macht heute eine Hausführung, als wäre eure Wohnung ein berühmtes Museum.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0338",
+    "c": "neu",
+    "t": "Werft heute abwechselnd zusammengeknülltes Papier in den Korb. Wer zuerst fünfmal trifft, muss nicht spülen.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0339",
+    "c": "neu",
+    "t": "Sprecht heute eine gemeinsame Sprachnachricht an euch selbst auf und hört sie in einem Monat an.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0340",
+    "c": "neu",
+    "t": "Erzählt euch heute den Tag rückwärts, vom Abend bis zum Aufwachen.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0341",
+    "c": "neu",
+    "t": "Zieht heute etwas an, das ihr sonst nur zu besonderen Anlässen tragt, und esst ganz normal zu Abend.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0342",
+    "c": "neu",
+    "t": "Macht heute einen Spaziergang und entscheidet an jeder Ecke abwechselnd, wo es langgeht.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0343",
+    "c": "neu",
+    "t": "Faltet heute zusammen einen Schmetterling aus Papier und gebt ihm einen Platz.",
+    "anlaesse": [],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0344",
+    "c": "aufmerksamkeit",
+    "t": "Schreib {r} heute fünf Gründe auf, warum du {r} liebst – ohne ein Wort über das Aussehen.",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0345",
+    "c": "unaufgefordert",
+    "t": "Versteck heute drei kleine Herzen aus Papier dort, wo {r} im Laufe des Tages vorbeikommt.",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0346",
+    "c": "dankbar",
+    "t": "Sag {r} heute, wie deine Liebe seit dem Anfang gewachsen ist.",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0347",
+    "c": "frage",
+    "t": "Frag {r} heute: „Welchen Kuss von uns würdest du gern noch einmal erleben?“",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0348",
+    "c": "neu",
+    "t": "Schreibt euch heute gegenseitig einen Liebesbrief in genau drei Sätzen und lest ihn laut vor.",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0349",
+    "c": "neu",
+    "t": "Spielt heute euer Kennenlernen nach, aber mit vertauschten Rollen.",
+    "anlaesse": [
+      "valentinstag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0350",
+    "c": "unaufgefordert",
+    "t": "Versteck heute ein Osterei oder etwas Süßes am Lieblingsplatz von {r}.",
+    "anlaesse": [
+      "ostern"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0351",
+    "c": "neu",
+    "t": "Macht heute einen Osterspaziergang und sucht fünf Zeichen dafür, dass alles neu wächst.",
+    "anlaesse": [
+      "ostern"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0352",
+    "c": "dankbar",
+    "t": "Sag {r} heute, was du an der Fürsorge von {r} bewunderst.",
+    "anlaesse": [
+      "muttertag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0353",
+    "c": "frage",
+    "t": "Frag {r} heute, von welchem Menschen {r} früher am meisten gelernt hat.",
+    "anlaesse": [
+      "vatertag"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0354",
+    "c": "neu",
+    "t": "Erzählt euch heute, wovor ihr euch zuletzt richtig erschreckt habt. Die beste Geschichte bekommt etwas Süßes.",
+    "anlaesse": [
+      "halloween"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0355",
+    "c": "unaufgefordert",
+    "t": "Übernimm heute eine Aufgabe in der Küche, damit {r} in Ruhe sitzen kann.",
+    "anlaesse": [
+      "weihnachten"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0356",
+    "c": "neu",
+    "t": "Geht heute zu zweit zehn Minuten an die frische Luft, egal wie voll das Haus ist.",
+    "anlaesse": [
+      "weihnachten"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0357",
+    "c": "dankbar",
+    "t": "Sag {r} heute, welches Geschenk von {r} man nicht einpacken kann.",
+    "anlaesse": [
+      "weihnachten"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0358",
+    "c": "frage",
+    "t": "Frag {r} heute: „Was soll im neuen Jahr genau so bleiben?“",
+    "anlaesse": [
+      "silvester"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0359",
+    "c": "aufmerksamkeit",
+    "t": "Schick {r} heute dein Lieblingsfoto von euch aus dem alten Jahr.",
+    "anlaesse": [
+      "silvester"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0360",
+    "c": "frage",
+    "t": "Frag {r} heute, welcher Moment in der Adventszeit früher der schönste war.",
+    "anlaesse": [
+      "advent"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0361",
+    "c": "neu",
+    "t": "Macht heute für eine halbe Stunde alle Lampen aus und nur Kerzen an.",
+    "anlaesse": [
+      "advent"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0362",
+    "c": "unaufgefordert",
+    "t": "Stell {r} heute einen kleinen Zweig oder eine Frühlingsblume in einer Vase hin.",
+    "anlaesse": [
+      "fruehling"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0363",
+    "c": "neu",
+    "t": "Trinkt heute euren Kaffee oder Tee draußen in der ersten Frühlingssonne.",
+    "anlaesse": [
+      "fruehling"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0364",
+    "c": "neu",
+    "t": "Lüftet heute alle Zimmer, macht Musik an und tanzt eine Runde durch die Wohnung.",
+    "anlaesse": [
+      "fruehling"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0365",
+    "c": "aufmerksamkeit",
+    "t": "Fächle {r} heute Luft zu, als wäre {r} im Fünf-Sterne-Hotel.",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0366",
+    "c": "neu",
+    "t": "Haltet heute zusammen die Füße in kaltes Wasser. Eine Schüssel genügt.",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0367",
+    "c": "neu",
+    "t": "Bleibt heute draußen, bis ihr den ersten Stern seht.",
+    "anlaesse": [
+      "sommer"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0368",
+    "c": "neu",
+    "t": "Werft heute zusammen einen Haufen Laub in die Luft und macht ein Foto davon.",
+    "anlaesse": [
+      "herbst"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0369",
+    "c": "unaufgefordert",
+    "t": "Koch {r} heute eine heiße Suppe für den Abend.",
+    "anlaesse": [
+      "herbst"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0370",
+    "c": "neu",
+    "t": "Schreibt heute mit dem Finger eine Botschaft auf eine beschlagene Scheibe oder in den Schnee.",
+    "anlaesse": [
+      "winter"
+    ],
+    "status": "freigegeben",
+    "angelegt": "2026-12-23",
+    "von": "Claude"
+  },
+  {
+    "id": "pk-0371",
+    "c": "aufmerksamkeit",
+    "t": "Teil heute deine Jackentasche mit der Hand von {r}.",
+    "anlaesse": [
+      "winter"
     ],
     "status": "freigegeben",
     "angelegt": "2026-12-23",

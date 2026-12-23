@@ -762,7 +762,7 @@
   },
   {
     "id": "wi-0064",
-    "t": "Das Ampfergrünwidderchen saugt Nektar an Kuckucks-Lichtnelke, Disteln und Flockenblumen.",
+    "t": "Das Ampfer-Grünwidderchen saugt Nektar an Kuckucks-Lichtnelke, Disteln und Flockenblumen.",
     "anlaesse": [],
     "quelle": "https://www.bund-nrw.de/themen/alle-tiere-pflanzen/insekten/schmetterling-des-jahres/",
     "angelegt": "2026-11-25",
@@ -1567,7 +1567,7 @@
   },
   {
     "id": "wi-0134",
-    "t": "Goldene Acht und Hufeisenklee-Gelbling fliegen in zwei bis drei Generationen pro Jahr und überwintern als Puppe.",
+    "t": "Goldene Acht und Hufeisenklee-Gelbling fliegen in zwei bis drei Generationen pro Jahr.",
     "anlaesse": [],
     "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-goldene-acht-und-der-hufeisenklee-gelbling",
     "status": "freigegeben",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "wi-0140",
-    "t": "Der Brombeer-Zipfelfalter überwintert als Raupe und fliegt in einer Generation, etwa von März bis Juni oder Juli.",
+    "t": "Der Brombeer-Zipfelfalter fliegt in einer Generation, etwa von März bis Juni oder Juli.",
     "anlaesse": [],
     "monate": [
       3,
@@ -3278,5 +3278,585 @@
     "von": "Claude",
     "angelegt": "2026-12-23",
     "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0274",
+    "t": "Raupen wachsen aus ihrer Haut heraus: Ihre Hülle wächst nicht mit. Deshalb häuten sie sich mehrmals, bevor sie sich verpuppen.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/schmetterlingskunde/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0275",
+    "t": "Aus den meisten Schmetterlingseiern schlüpft schon nach etwa acht Tagen eine Raupe.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/schmetterlingskunde/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0276",
+    "t": "Ein Schmetterlingsauge besteht aus mehreren Tausend winzigen Einzelaugen.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/schmetterlingskunde/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0277",
+    "t": "Schmetterlinge sehen etwas, das uns verborgen bleibt: ultraviolettes Licht.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/schmetterlingskunde/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0278",
+    "t": "Viele Schmetterlinge schmecken mit den Beinen. So merken sie beim Landen, ob eine Pflanze die richtige ist.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/schmetterlingskunde/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0279",
+    "t": "Nur sieben heimische Tagfalterarten überwintern als fertiger Falter. Alle anderen verbringen den Winter als Ei, Raupe oder Puppe oder ziehen in den Süden.",
+    "anlaesse": [],
+    "monate": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/schmetterlingskunde/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0280",
+    "t": "Schmetterlinge riechen mit ihren Fühlern. Selbst einzelne Duftmoleküle können sie damit wahrnehmen.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/schmetterlingskunde/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0281",
+    "t": "Weibchen des Großen Ochsenauges können bis zu 40 Tage alt werden. Für einen Sommerfalter ist das eine ganze Weile.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/grosses-ochsenauge/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0282",
+    "t": "Im Mittelmeerraum macht das Große Ochsenauge im Hochsommer etwa einen Monat Pause – an einem schattigen Ort.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/grosses-ochsenauge/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0283",
+    "t": "Das Waldbrettspiel trägt auf jedem Hinterflügel drei bis vier kleine Augenflecken.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/waldbrettspiel/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0284",
+    "t": "Das Waldbrettspiel sieht man in zwei Schüben: von Mitte April bis Anfang Juni und noch einmal von Juli bis Mitte September.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/waldbrettspiel/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0285",
+    "t": "Den Braunkolbigen Braun-Dickkopffalter erkennt man an den Fühlern: Ihre Kolben sind unten gelbbraun. Bei einer sehr ähnlichen Art sind sie schwarz.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/braunkolbiger-braun-dickkopffalter/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0286",
+    "t": "Das Esparsettenwidderchen heißt im Volksmund „Blutströpfchen“. Auf seinen schwarzen Flügeln leuchten rote Flecken.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/esparsettenwidderchen/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0287",
+    "t": "Abends versammeln sich viele Esparsettenwidderchen auf einzelnen hohen Pflanzen. Warum sie das tun, ist bisher ungeklärt.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/esparsettenwidderchen/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0288",
+    "t": "Die Rostbinde verdankt ihren Namen dem rostroten Band auf der Oberseite ihrer Flügel.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2005/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0289",
+    "t": "Zum Verpuppen gräbt sich die Raupe der Rostbinde in den Boden ein. Dafür braucht sie sandige, warme Stellen.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2005/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0290",
+    "t": "Widderchen heißen so wegen ihrer Fühler: Die gebogene Form erinnert an die Hörner eines Widders.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2023/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0291",
+    "t": "Das Ampfer-Grünwidderchen schimmert metallisch grün bis türkis. Männchen und Weibchen sind gleich gefärbt.",
+    "anlaesse": [],
+    "monate": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2023/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0292",
+    "t": "Die Raupen des Ampfer-Grünwidderchens überwintern gemeinsam in Gruppen am Boden.",
+    "anlaesse": [],
+    "monate": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2023/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0293",
+    "t": "Ein Dunkler Wiesenknopf-Ameisenbläuling lebt als Falter meist nur sieben bis zehn Tage.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2026/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0294",
+    "t": "Der Dunkle Wiesenknopf-Ameisenbläuling braucht genau zwei Partner: eine Pflanze, den Großen Wiesenknopf, und eine bestimmte Ameisenart.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2026/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0295",
+    "t": "Der Große Fuchs wacht früh auf und braucht dann schnell etwas zu essen. Seine erste Quelle sind blühende Weidenkätzchen.",
+    "anlaesse": [],
+    "monate": [
+      2,
+      3,
+      4
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2018/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0296",
+    "t": "Der Große Fuchs geht früh schlafen: Er zieht sich so zeitig ins Winterquartier zurück, dass man ihn im Herbst nur selten sieht.",
+    "anlaesse": [],
+    "monate": [
+      9,
+      10,
+      11
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2018/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0297",
+    "t": "Manche Puppen können Geräusche machen: Wird die Puppe des Grünen Zipfelfalters gestört, kann sie zirpen.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2020/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0298",
+    "t": "Der Grüne Zipfelfalter hat leuchtend grüne Flügelunterseiten, gehört aber trotzdem zur Familie der Bläulinge.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2020/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0299",
+    "t": "Die Goldene Acht kann mehrere Hundert Kilometer weit wandern.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2017/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0300",
+    "t": "Ein Weibchen der Goldenen Acht legt rund 90 Eier, jedes einzeln auf ein Blatt.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2017/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0301",
+    "t": "Der Aurorafalter ist nach Aurora benannt, der römischen Göttin der Morgenröte. Gemeint sind die orangen Flügelspitzen der Männchen.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2004/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0302",
+    "t": "Im Garten legt der Aurorafalter seine Eier auch an Silberblatt und Nachtviole ab.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2004/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0303",
+    "t": "Junge Schwalbenschwanz-Raupen haben eine ungewöhnliche Tarnung: Sie sehen aus wie Vogelkot.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2006/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0304",
+    "t": "Schwalbenschwänze treffen sich zur Partnersuche an Bergkuppen oder Türmen. Fachleute nennen das „Hill-Topping“.",
+    "anlaesse": [],
+    "monate": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2006/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0305",
+    "t": "Lange hielt man das Landkärtchen im Frühlingskleid und das im Sommerkleid für zwei verschiedene Arten.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2007/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0306",
+    "t": "Ein Türmchen des Landkärtchens besteht aus acht bis zehn grünen Eiern.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2007/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0307",
+    "t": "Der Argusbläuling heißt nach den vielen „Argusaugen“ auf der Unterseite seiner Flügel: schwarze, orange und blaue Flecken.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2008/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0308",
+    "t": "Raupen des Argusbläulings haben Leibwächter: Ameisen halten Feinde fern und bekommen dafür einen süßen Saft.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2008/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0309",
+    "t": "Mit geschlossenen Flügeln sieht das Tagpfauenauge aus wie ein trockenes Blatt.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2009/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0310",
+    "t": "Weil es wärmer wird, schafft das Tagpfauenauge bei uns inzwischen regelmäßig eine zweite Generation im Spätsommer.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2009/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0311",
+    "t": "Im wissenschaftlichen Namen des Schönbären steckt das Wort „dominula“. Es bedeutet „kleine Herrin“.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2010/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0312",
+    "t": "In Ruhe legt der Schönbär die schwarzen Vorderflügel wie ein Dach über sich. Das leuchtende Rot darunter ist dann verschwunden.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2010/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0313",
+    "t": "Weibchen des Kleinen Nachtpfauenauges können über acht Zentimeter Spannweite erreichen. Die Männchen sind kleiner, aber bunter.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2012/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0314",
+    "t": "Männchen des Kleinen Nachtpfauenauges nehmen den Duft eines Weibchens noch aus Kilometern Entfernung wahr.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2012/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0315",
+    "t": "Der Sumpfwiesen-Perlmuttfalter steht nur auf vier Beinen. Die vorderen sind zu kleinen „Putzpfötchen“ geworden.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2013/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0316",
+    "t": "Perlmuttfalter heißen nach den Flecken auf der Unterseite ihrer Flügel: Sie schimmern wie Perlmutt.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2013/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0317",
+    "t": "Der Wolfsmilchschwärmer steht in der Dämmerung wie ein Kolibri vor der Blüte und trinkt mit seinem langen Rüssel.",
+    "anlaesse": [],
+    "monate": [
+      5,
+      6,
+      7
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2014/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0318",
+    "t": "Den Raupen des Wolfsmilchschwärmers macht das Gift ihrer Futterpflanze nichts aus. Sie nutzen es sogar zur Verteidigung.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2014/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0319",
+    "t": "Der Stachelbeerspanner heißt auch „Harlekin“, weil er so bunt gemustert ist.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2016/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0320",
+    "t": "Die Raupen des Stachelbeerspanners verbringen den Winter eingesponnen zwischen Blättern.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2016/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0321",
+    "t": "Kaisermantel-Weibchen legen ihre Eier an Baumrinde – aber nur dort, wo in der Nähe Veilchen wachsen.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2022/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0322",
+    "t": "Die frisch geschlüpfte Raupe des Kaisermantels frisst vor dem Winter nur ihre eigene Eihülle. Erst im Frühling sucht sie sich Veilchen.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2022/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
+  },
+  {
+    "id": "wi-0323",
+    "t": "Die weißen Streifen auf den Vorderflügeln der Spanischen Flagge bilden ein V oder ein Y – je nach Falter.",
+    "anlaesse": [],
+    "quelle": "https://www.bund-nrw-naturschutzstiftung.de/schmetterling-des-jahres/schmetterling-des-jahres-2025/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026"
   }
 ]
