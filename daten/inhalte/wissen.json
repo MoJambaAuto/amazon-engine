@@ -1813,5 +1813,1470 @@
     "angelegt": "2026-12-03",
     "von": "Claude",
     "pruefung": "Claude (NABU-Quelle, Originalseite gelesen) + OpenAI GPT-5.4 mini, 03.12.2026: ok"
+  },
+  {
+    "id": "wi-0155",
+    "t": "Der Große Kohlweißling hat etwa 60 Millimeter Flügelspannweite.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-kohlweissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0156",
+    "t": "Beim Großen Kohlweißling tragen nur die Weibchen oben auf den Vorderflügeln schwarze Flecken. Den Männchen fehlen sie.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-kohlweissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0157",
+    "t": "Die gelb-schwarzen Raupen des Großen Kohlweißlings warnen mit ihrer Farbe: Sie nehmen Schwefelverbindungen aus ihren Futterpflanzen auf und wehren sich damit.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-kohlweissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0158",
+    "t": "Raupen des Großen Kohlweißlings sitzen nicht nur am Kohl. Häufig findet man sie auch an der Großen Kapuzinerkresse.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-kohlweissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0159",
+    "t": "Der Große Kohlweißling verbringt den Winter als Puppe.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-grosse-kohlweissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0160",
+    "t": "Der Kleine Kohlweißling mag violette Blüten besonders gern, zum Beispiel Acker-Kratzdistel, Rot-Klee und Dost.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/kleiner-kohlweissling/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0161",
+    "t": "Beim Kleinen Kohlweißling sind bis zu vier Generationen im Jahr möglich, von März bis November.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/kleiner-kohlweissling/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0162",
+    "t": "Beim Kleinen Kohlweißling zählt man Punkte: Das Männchen hat auf dem Vorderflügel einen grauen Fleck, das Weibchen zwei.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/kleiner-kohlweissling/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0163",
+    "t": "Der Grünader-Weißling heißt nach den grünlich bestäubten Adern auf der Unterseite seiner Hinterflügel.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-gruenader-weissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0164",
+    "t": "Der Grünader-Weißling fliegt von April bis Oktober, in sehr warmen Jahren sogar schon ab Ende März.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "quelle": "https://nrw.nabu.de/der-gruenader-weissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0165",
+    "t": "Der Grünader-Weißling wird auch Rapsweißling genannt. Ob Raps für seine Raupen wirklich wichtig ist, ist aber ungeklärt.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-gruenader-weissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0166",
+    "t": "Der Grünader-Weißling überwintert als Puppe.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/der-gruenader-weissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0167",
+    "t": "Der Karstweißling ist im Mittelmeerraum weit verbreitet. In Deutschland lebt er vor allem im Süden.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-karstweissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0168",
+    "t": "Karstweißling und Kleiner Kohlweißling sehen sich sehr ähnlich. Beim Karstweißling ist der Fleck auf dem Vorderflügel oft fast viereckig.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-karstweissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0169",
+    "t": "In Deutschland findet man die Raupen des Karstweißlings oft in Steingärten, an Schleifenblumen.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://nrw.nabu.de/der-karstweissling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0170",
+    "t": "Beim Großen Ochsenauge hat das Weibchen den deutlich größeren Augenfleck und dazu einen orangefarbenen Fleck auf dem Vorderflügel.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/tagfaltermonitoring/tagfalter-nrw/22567.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0171",
+    "t": "Das Große Ochsenauge fliegt etwa von Anfang Juni bis Anfang September, in einer einzigen Generation.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/tagfaltermonitoring/tagfalter-nrw/22567.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0172",
+    "t": "Das Große Ochsenauge überwintert als Raupe und wird schon im Spätwinter oder zeitigen Frühjahr wieder aktiv.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/tagfaltermonitoring/tagfalter-nrw/22567.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0173",
+    "t": "Die Raupen des Großen Ochsenauges fressen verschiedene Süßgräser, zum Beispiel Wiesen-Rispengras.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/tagfaltermonitoring/tagfalter-nrw/22567.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0174",
+    "t": "Der blaue Schimmer des Großen Schillerfalters ist keine Farbe. Er entsteht durch Lichtbrechung an winzigen Luftkammern in den Schuppen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-grosse-schillerfalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0175",
+    "t": "Beim Großen Schillerfalter schillern nur die Männchen blau. Die Weibchen wirken aus jedem Blickwinkel schwarzbraun.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/der-grosse-schillerfalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0176",
+    "t": "Der Große Schillerfalter besucht selten Blüten. Lieber saugt er am Boden an feuchten Stellen, sogar an Tierkot.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/der-grosse-schillerfalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0177",
+    "t": "Die Raupe des Großen Schillerfalters ist grün und trägt zwei Hörner am Kopf.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-grosse-schillerfalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0178",
+    "t": "Für die Raupen des Großen Schillerfalters sind Weiden wichtig, vor allem die Sal-Weide.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-grosse-schillerfalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0179",
+    "t": "Beim Hauhechel-Bläuling ist meist nur das Männchen kräftig blau. Das Weibchen ist braun mit einem kleinen blauen Anteil.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-hauhechel-blaeuling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0180",
+    "t": "Der Hauhechel-Bläuling kommt von der Küste bis in etwa 2.000 Meter Höhe vor.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-hauhechel-blaeuling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0181",
+    "t": "Der Hauhechel-Bläuling überwintert als Raupe.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-hauhechel-blaeuling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0182",
+    "t": "Die Raupen des Hauhechel-Bläulings werden nur etwa 13 Millimeter lang. Sie fressen zum Beispiel Weiß-Klee und Hornklee.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-hauhechel-blaeuling",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0183",
+    "t": "Weltweit gibt es über 5.000 Bläulingsarten. Sie leben auf allen Kontinenten außer der Antarktis.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-blaeulinge",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0184",
+    "t": "Nicht alle Bläulinge sind blau. Auch der orangerote Kleine Feuerfalter gehört zu dieser Familie.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/die-blaeulinge",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0185",
+    "t": "Der Kleine Feuerfalter misst mit ausgebreiteten Flügeln nur 22 bis 27 Millimeter.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kleine-feuerfalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0186",
+    "t": "Klein, aber mutig: Männchen des Kleinen Feuerfalters vertreiben aus ihrem Revier sogar Tagpfauenaugen.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "quelle": "https://nrw.nabu.de/der-kleine-feuerfalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0187",
+    "t": "Die Raupen des Kleinen Feuerfalters fressen Ampfer, besonders gern den Kleinen Sauerampfer.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kleine-feuerfalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0188",
+    "t": "Beim Kleinen Feuerfalter sehen Männchen und Weibchen gleich aus. Für einen Bläuling ist das ungewöhnlich.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kleine-feuerfalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0189",
+    "t": "Der Kaisermantel heißt auch Silberstrich – nach dem schmalen, silbrigen Band auf der Unterseite seiner Hinterflügel.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kaisermantel",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0190",
+    "t": "Die Raupen des Kaisermantels fressen Veilchen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kaisermantel",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0191",
+    "t": "Der Kaisermantel saugt besonders gern an Brombeerblüten und Disteln. Dort bleibt er oft lange sitzen.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/der-kaisermantel",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0192",
+    "t": "Manche Kaisermäntel sind nicht orange, sondern silbrig-grau. Diese Form heißt valesina.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kaisermantel",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0193",
+    "t": "Der Kaisermantel überwintert als Raupe.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/der-kaisermantel",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0194",
+    "t": "Der Kleine Eisvogel ist auch ein Schmetterling: schwarzbraun mit einer breiten weißen Binde.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kleine-eisvogel",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0195",
+    "t": "Der Kleine Eisvogel fliegt etwa von Mitte Juni bis Mitte August, am liebsten in feuchten Wäldern.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/der-kleine-eisvogel",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0196",
+    "t": "Die Raupen des Kleinen Eisvogels fressen Blätter der Roten Heckenkirsche.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kleine-eisvogel",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0197",
+    "t": "Der Kleine Fuchs trägt einen Saum aus blauen, dunkel eingefassten Flecken an den Flügelrändern.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kleine-fuchs",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0198",
+    "t": "Einzelne Kleine Füchse wurden schon in 3.500 Metern Höhe beobachtet.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kleine-fuchs",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0199",
+    "t": "Der Kleine Fuchs kommt fast überall zurecht: in Heiden, offenen Landschaften, Parks und Gärten.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-kleine-fuchs",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0200",
+    "t": "Kleine Füchse überwintern als fertige Falter. Im März und April werden sie wieder aktiv und pflanzen sich fort.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4
+    ],
+    "quelle": "https://nrw.nabu.de/der-kleine-fuchs",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0201",
+    "t": "Kleine Füchse trinken gern Nektar an Thymian, Lavendel und Schmetterlingsflieder.",
+    "anlaesse": [],
+    "monate": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/der-kleine-fuchs",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0202",
+    "t": "Der Schmetterling des Jahres 2027 ist der Gelbwürfelige Dickkopffalter. Er steht für bunte Säume zwischen Wald und offenem Land.",
+    "anlaesse": [],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/natur-des-jahres-auf-einen-blick",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0203",
+    "t": "Der Gelbwürfelige Dickkopffalter heißt nach den gelblichen Würfelflecken auf seinen dunkelbraunen Flügeln.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-gelbwuerfelige-dickkopffalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0204",
+    "t": "Der Gelbwürfelige Dickkopffalter ist nur 22 bis 28 Millimeter breit, fliegt aber sehr schnell.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-gelbwuerfelige-dickkopffalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0205",
+    "t": "Der Gelbwürfelige Dickkopffalter fliegt etwa von Mitte Mai bis Juni und besucht besonders gern Günsel.",
+    "anlaesse": [],
+    "monate": [
+      5,
+      6
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-gelbwuerfelige-dickkopffalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0206",
+    "t": "Zum Herbst wechselt die Raupe des Gelbwürfeligen Dickkopffalters von Grün zu Bräunlich. So ist sie im welken Gras gut getarnt.",
+    "anlaesse": [],
+    "monate": [
+      9,
+      10,
+      11
+    ],
+    "quelle": "https://nrw.nabu.de/natur-und-artenwissen/insekten/tagfalter/der-gelbwuerfelige-dickkopffalter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0207",
+    "t": "Das Waldbrettspiel lebt lieber im lichten Wald als auf der Wiese. Es mag warme, sonnige Sitzplätze.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/tagfaltermonitoring/tagfalter-nrw/23884.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0208",
+    "t": "Das Waldbrettspiel besucht selten Blüten. Es trinkt Baumsäfte und den Saft reifer Früchte.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/tagfaltermonitoring/tagfalter-nrw/23884.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0209",
+    "t": "Waldbrettspiel-Männchen bewachen ihr Revier von einem erhöhten Platz aus, etwa einem Busch, und verjagen Rivalen.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/tagfaltermonitoring/tagfalter-nrw/23884.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0210",
+    "t": "Das Waldbrettspiel ist beim Überwintern flexibel: Es kann als Raupe oder als Puppe durch den Winter kommen.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/tagfaltermonitoring/tagfalter-nrw/23884.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0211",
+    "t": "Das Kleine Wiesenvögelchen ist kein Vogel, sondern ein Tagfalter mit 23 bis 33 Millimetern Flügelspannweite.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/kleines-wiesenvoegelchen/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0212",
+    "t": "Das Kleine Wiesenvögelchen heißt auch Kleiner Heufalter. Seine Raupen fressen verschiedene Gräser.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/kleines-wiesenvoegelchen/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0213",
+    "t": "Der Trauermantel hat samtig-braune Flügel mit hellgelbem Rand und bis zu sieben Zentimeter Spannweite.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/trauermantel/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0214",
+    "t": "Der Trauermantel saugt selten an Blüten, lieber an Baumsäften und Fallobst. Auch verschwitzte Wanderer fliegt er an.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/trauermantel/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0215",
+    "t": "Der Trauermantel überwintert als Falter in Baumhöhlen oder Reisighaufen.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/trauermantel/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0216",
+    "t": "Im Frühling findet man den Trauermantel oft an blühenden Weiden.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/trauermantel/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0217",
+    "t": "Der Schachbrettfalter ist schwarz-weiß gemustert und gehört trotzdem zu den Augenfaltern.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/schachbrettfalter/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0218",
+    "t": "Der Schachbrettfalter fliegt in einer Generation, etwa von Ende Juni bis August.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/schachbrettfalter/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0219",
+    "t": "Ältere Schachbrettfalter-Raupen fressen nachts.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/schachbrettfalter/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0220",
+    "t": "Der Mosel-Apollofalter hat 65 bis 75 Millimeter Spannweite. Damit gehört er zu den größten Tagfaltern Deutschlands.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/tiere-pflanzen/schmetterlinge/schmetterling-des-jahres/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0221",
+    "t": "Die Raupen des Mosel-Apollofalters fressen fast nur eine einzige Pflanze: die Weiße Fetthenne.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/tiere-pflanzen/schmetterlinge/schmetterling-des-jahres/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0222",
+    "t": "Der Mosel-Apollofalter trägt auf den Hinterflügeln rote Augenflecken mit schwarzem Rand und weißem Kern.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/tiere-pflanzen/schmetterlinge/schmetterling-des-jahres/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0223",
+    "t": "Der Hochmoor-Gelbling lebt nur in Hochmooren. Verschwindet das Moor, verschwindet auch er.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0224",
+    "t": "Tagfalter gelten als Frühwarnsystem: Sie reagieren schnell, wenn sich in der Landschaft etwas verändert.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/tagfalter/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0225",
+    "t": "In Deutschland gibt es über 3.300 Nachtfalterarten. Das sind mehr als 95 Prozent der heimischen Schmetterlingsarten.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0226",
+    "t": "Viele Nachtfalter-Weibchen locken ihre Partner mit Duftstoffen an – auch über große Entfernungen.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0227",
+    "t": "Viele Nachtfalter mögen süße, gärende Früchte. Mit einem Mus aus Obst, Zucker und Bier oder Wein am Baumstamm kann man sie anlocken.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0228",
+    "t": "Das Kleine Nachtpfauenauge frisst als Falter gar nichts mehr. Es lebt nur wenige Tage, von den Reserven aus der Raupenzeit.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/kleines-nachtpfauenauge/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0229",
+    "t": "Beim Kleinen Nachtpfauenauge sind die Männchen am Tag unterwegs, die Weibchen fliegen nur nachts.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/kleines-nachtpfauenauge/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0230",
+    "t": "Der Kokon des Kleinen Nachtpfauenauges hat einen Ausgang aus starren Borsten: Der Falter kommt hinaus, Feinde kommen nicht hinein.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/kleines-nachtpfauenauge/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0231",
+    "t": "Die Raupen des Kleinen Nachtpfauenauges sind anfangs überwiegend schwarz. Mit jeder Häutung werden sie grüner.",
+    "anlaesse": [],
+    "quelle": "https://baden-wuerttemberg.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/schmetterlinge/artenportraits/20823.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0232",
+    "t": "Manche Puppen des Kleinen Nachtpfauenauges lassen sich Zeit und überwintern mehrmals, etwa bei ungünstigem Klima.",
+    "anlaesse": [],
+    "quelle": "https://baden-wuerttemberg.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/schmetterlinge/artenportraits/20823.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0233",
+    "t": "Frostspanner schlüpfen im Herbst aus der Puppe, oft erst nach dem ersten Frost.",
+    "anlaesse": [],
+    "monate": [
+      10,
+      11,
+      12
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/frostspanner/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0234",
+    "t": "Frostspanner essen als Falter nichts mehr. Sie leben von den Reserven, die sie als Raupe angelegt haben.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/frostspanner/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0235",
+    "t": "Junge Frostspanner-Raupen reisen mit dem Wind: Sie spinnen einen Faden und lassen sich daran verwehen.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4,
+      5
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/frostspanner/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0236",
+    "t": "Die Eier des Frostspanners überwintern in den Ritzen der Baumrinde.",
+    "anlaesse": [],
+    "monate": [
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/frostspanner/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0237",
+    "t": "Die Gammaeule trägt ein Zeichen auf den Vorderflügeln, das dem griechischen Buchstaben Gamma ähnelt.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/gammaeule/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0238",
+    "t": "Die Gammaeule ist ein Wanderfalter. Wie viele wir hier sehen, hängt stark davon ab, wie viele aus dem Süden kommen.",
+    "anlaesse": [],
+    "monate": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/gammaeule/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0239",
+    "t": "Die Gammaeule ist bei Tag und bei Nacht unterwegs, auch an Balkonblumen mitten in der Stadt.",
+    "anlaesse": [],
+    "monate": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/gammaeule/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0240",
+    "t": "Der Schönbär heißt so wegen seiner auffälligen Farben und der bärenartig behaarten Raupe.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/schoenbaer/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0241",
+    "t": "Der Schönbär gehört zu den wenigen Nachtfaltern, die auch am Tag fliegen. Im Juni und Juli trinkt er gern an Disteln.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/schoenbaer/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0242",
+    "t": "Das Sechsfleck-Widderchen trägt sechs rote Flecken auf den Vorderflügeln. Das Schwarz-Rot warnt Feinde: Ich bin giftig.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/sechsfleck-widderchen/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0243",
+    "t": "Das Sechsfleck-Widderchen ist das mit Abstand häufigste Widderchen seiner Gattung. Es fliegt im Juli und August.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/sechsfleck-widderchen/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0244",
+    "t": "Der Russische Bär hat zwei Namen: „Bär“ wegen seiner pelzigen Raupe, „Spanische Flagge“ wegen der Farben seiner Flügel.",
+    "anlaesse": [],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/haarige-raupe-bunter-falter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0245",
+    "t": "Der Russische Bär fliegt am Tag, meidet aber die Mittagsstunden. Besonders gern saugt er am Wasserdost.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/haarige-raupe-bunter-falter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0246",
+    "t": "Beim Sitzen sieht man vom Russischen Bären nur Schwarz-Weiß. Erst beim Auffliegen leuchten die roten Hinterflügel auf.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8
+    ],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/haarige-raupe-bunter-falter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0247",
+    "t": "Der Russische Bär breitet sich mit dem wärmeren Klima nach Norden und in höhere Lagen aus.",
+    "anlaesse": [],
+    "quelle": "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/haarige-raupe-bunter-falter",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0248",
+    "t": "Der Blutbär heißt auch Karminbär. Seine Raupen sind gelb-schwarz geringelt und fressen vor allem Jakobskreuzkraut.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33584.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0249",
+    "t": "Der Blutbär wird durch die Giftstoffe seiner Futterpflanzen selbst giftig. Seine rot-schwarze Färbung warnt davor.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33584.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0250",
+    "t": "Das Rote Ordensband sitzt gut getarnt am Baum. Bei Gefahr zeigt es plötzlich seine roten Hinterflügel.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33541.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0251",
+    "t": "Das Rote Ordensband misst 65 bis 75 Millimeter. Es saugt an blutenden Bäumen und gärendem Obst.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33541.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0252",
+    "t": "Das Rote Ordensband überwintert als Ei.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33541.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0253",
+    "t": "Der Ligusterschwärmer ist mit 90 bis 120 Millimetern Flügelspannweite ein echter Riese unter unseren Faltern.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33623.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0254",
+    "t": "Bei Gefahr richtet sich die Raupe des Ligusterschwärmers S-förmig auf – fast wie eine Sphinx. Daher kommt der Gattungsname Sphinx.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33623.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0255",
+    "t": "Der Ligusterschwärmer überwintert als Puppe in einer Erdhöhle, die sich die Raupe selbst gegraben hat.",
+    "anlaesse": [],
+    "monate": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33623.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0256",
+    "t": "Das Abendpfauenauge sieht aus wie Baumrinde. Bei Gefahr zeigt es blaue Augenflecken und wippt vor und zurück.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33624.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0257",
+    "t": "Die Raupe des Abendpfauenauges ist am Rücken heller als am Bauch. Dadurch wirkt sie flach wie ein Stück Blatt.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33624.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0258",
+    "t": "Das Abendpfauenauge nimmt als Falter keine Nahrung auf. Es lebt von den Reserven aus seiner Raupenzeit.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33624.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0259",
+    "t": "Das Birken-Jungfernkind fliegt an warmen Tagen schon ab Mitte Februar. Es ist ein Nachtfalter, der am Tag unterwegs ist.",
+    "anlaesse": [],
+    "monate": [
+      2,
+      3,
+      4
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/34536.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0260",
+    "t": "Die Raupen des Birken-Jungfernkinds erscheinen etwa ab Mitte April – genau dann, wenn die Birken austreiben.",
+    "anlaesse": [],
+    "monate": [
+      3,
+      4
+    ],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/34536.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0261",
+    "t": "Der Holunderspanner heißt auch Nachtschwalbenschwanz: Seine Hinterflügel haben kleine schwanzartige Fortsätze.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/zeit-der-schmetterlinge/wissen/schmetterlingsarten/nachtfalter/33538.html",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0262",
+    "t": "Der Gitterspanner verdankt seinen Namen dem dunklen Gittermuster auf seinen hellen Flügeln.",
+    "anlaesse": [],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/gitterspanner/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0263",
+    "t": "Der Gitterspanner ist ein Nachtfalter, der auch am Tag fliegt. Man trifft ihn im offenen Grasland.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://www.bund.net/themen/tiere-pflanzen/schmetterlinge/steckbriefe/nachtfalter/gitterspanner/",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0264",
+    "t": "Die Raupen des Birkenspanners können ihre Färbung an den Untergrund anpassen.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-birkenspanner",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0265",
+    "t": "Birkenspanner-Raupen ruhen am Tag gestreckt an der Pflanze und sehen dann aus wie ein kleiner Zweig.",
+    "anlaesse": [],
+    "monate": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "quelle": "https://nrw.nabu.de/der-birkenspanner",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0266",
+    "t": "Der Birkenspanner braucht nicht nur Birken: Seine Raupen fressen an mehr als 30 Pflanzenarten.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-birkenspanner",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0267",
+    "t": "Vom Birkenspanner gibt es auch eine fast schwarze Form. Sie fiel 1848 in England zum ersten Mal auf.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-birkenspanner",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0268",
+    "t": "Der Braune Bär sondert bei Gefahr ein unangenehm riechendes Sekret ab – aus einer Drüse hinter dem Kopf.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/brauner-baer",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0269",
+    "t": "Der Braune Bär ist ein Spätaufsteher: Zu Lichtquellen kommt er erst nach Mitternacht.",
+    "anlaesse": [],
+    "monate": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "quelle": "https://nrw.nabu.de/brauner-baer",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0270",
+    "t": "Beim Braunen Bären verstecken braun-weiße Vorderflügel leuchtend rote Hinterflügel mit blauschwarzen Flecken.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/brauner-baer",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0271",
+    "t": "Die Braune Tageule zählt zu den Nachtfaltern, fliegt aber ausschließlich am Tag. Ihre Raupen sind dafür nachts aktiv.",
+    "anlaesse": [],
+    "monate": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "quelle": "https://nrw.nabu.de/die-braune-tageule",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0272",
+    "t": "Der Ampferspanner trägt auch den Beinamen „Liebling“. Eine rotbraune Linie zieht sich quer über seine hellen Flügel.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-ampferspanner",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
+  },
+  {
+    "id": "wi-0273",
+    "t": "Auf den Flügeln des Ampferspanners entdecken viele Menschen ein Clownsgesicht.",
+    "anlaesse": [],
+    "quelle": "https://nrw.nabu.de/der-ampferspanner",
+    "status": "freigegeben",
+    "von": "Claude",
+    "angelegt": "2026-12-23",
+    "pruefung": "Claude (Quellseite per Webabruf ausgewertet) + OpenAI GPT-5.4 mini, 23.12.2026: kein offener Fehler"
   }
 ]
