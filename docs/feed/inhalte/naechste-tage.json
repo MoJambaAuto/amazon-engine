@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-22T11:54:26.542Z",
+  "erzeugt": "2026-12-23T06:35:38.555Z",
   "tage": [
-    {
-      "datum": "2026-12-22",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0064",
-        "t": "Was würdest du mit einer geschenkten Stunde anfangen?"
-      },
-      "piek": {
-        "id": "pk-0132",
-        "c": "unaufgefordert",
-        "t": "Plane heute für das Wochenende eine Kleinigkeit, die {r} gefällt – und sag erst am Tag selbst Bescheid."
-      },
-      "wissen": {
-        "id": "wi-0019",
-        "t": "Edelfalter wie der Admiral stehen nur auf vier Beinen. Die verkürzten Vorderbeine dienen als „Putzpfoten“ – zum Tasten, Riechen und Schmecken."
-      },
-      "quiz": {
-        "id": "qz-0118",
-        "w": 0,
-        "s": "Beim Blauen Eichen-Zipfelfalter sind Männchen und Weibchen oben gleich blau.",
-        "x": "Männchen sind oben fast komplett blau, Weibchen nur mit einem blauen Fleck an der Flügelbasis."
-      },
-      "erinnerung": {
-        "id": "er-0044",
-        "t": "Weißt du noch, wie ich dich überrascht habe – und wie du reagiert hast?"
-      },
-      "date": {
-        "id": "dt-0043",
-        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
-      }
-    },
     {
       "datum": "2026-12-23",
       "anlaesse": [
@@ -470,6 +435,39 @@
       "erinnerung": {
         "id": "er-0048",
         "t": "Weißt du noch, was wir getan haben, als wir einmal einen ganzen Tag nichts vorhatten?"
+      },
+      "date": {
+        "id": "dt-0079",
+        "t": "Schlittenfahren, Schneemann bauen oder eine Runde durch den Winterwald."
+      }
+    },
+    {
+      "datum": "2027-01-05",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0030",
+        "t": "Was möchtest du in fünf Jahren anders machen als heute?"
+      },
+      "piek": {
+        "id": "pk-0128",
+        "c": "unaufgefordert",
+        "t": "Koch heute das Lieblingsessen von {r}, ohne vorher zu fragen."
+      },
+      "wissen": {
+        "id": "wi-0129",
+        "t": "Der Baum-Weißling kommt vom Nordwesten Afrikas bis nach Japan vor."
+      },
+      "quiz": {
+        "id": "qz-0097",
+        "w": 1,
+        "s": "Für einen Zitronenfalter sind schon wenige Sonnenstrahlen ein Weckruf.",
+        "x": "Deshalb kann man ihn bei günstigem Wetter theoretisch an jedem Tag des Jahres sehen."
+      },
+      "erinnerung": {
+        "id": "er-0047",
+        "t": "Weißt du noch, wie wir zusammen einen Plan über den Haufen geworfen haben und es toll wurde?"
       },
       "date": {
         "id": "dt-0079",

@@ -1,33 +1,33 @@
 {
-  "erzeugt": "2026-12-22T11:54:26.542Z",
-  "datum": "2026-12-22",
+  "erzeugt": "2026-12-23T06:35:38.555Z",
+  "datum": "2026-12-23",
   "anlaesse": [
     "advent",
     "wichteln",
     "winter"
   ],
   "frage": {
-    "id": "fr-0064",
-    "t": "Was würdest du mit einer geschenkten Stunde anfangen?"
+    "id": "fr-0309",
+    "t": "Was gehört für dich zu einem gemütlichen Adventssonntag?"
   },
   "piek": {
-    "id": "pk-0132",
-    "c": "unaufgefordert",
-    "t": "Plane heute für das Wochenende eine Kleinigkeit, die {r} gefällt – und sag erst am Tag selbst Bescheid."
+    "id": "pk-0219",
+    "c": "neu",
+    "t": "Bastelt heute einen kleinen Stern oder Anhänger für die Wohnung."
   },
   "wissen": {
-    "id": "wi-0019",
-    "t": "Edelfalter wie der Admiral stehen nur auf vier Beinen. Die verkürzten Vorderbeine dienen als „Putzpfoten“ – zum Tasten, Riechen und Schmecken."
+    "id": "wi-0092",
+    "t": "Der C-Falter hat 40 bis 50 Millimeter Flügelspannweite."
   },
   "quiz": {
-    "id": "qz-0118",
-    "w": 0,
-    "s": "Beim Blauen Eichen-Zipfelfalter sind Männchen und Weibchen oben gleich blau.",
-    "x": "Männchen sind oben fast komplett blau, Weibchen nur mit einem blauen Fleck an der Flügelbasis."
+    "id": "qz-0032",
+    "w": 1,
+    "s": "Tagpfauenaugen-Männchen liefern sich Luftkämpfe im Spiralflug.",
+    "x": "Sie verteidigen so ihr Revier."
   },
   "erinnerung": {
-    "id": "er-0044",
-    "t": "Weißt du noch, wie ich dich überrascht habe – und wie du reagiert hast?"
+    "id": "er-0068",
+    "t": "Weißt du noch, was uns am meisten überrascht hat, als wir zusammenkamen?"
   },
   "date": {
     "id": "dt-0043",

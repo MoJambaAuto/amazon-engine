@@ -261,5 +261,12 @@
     "ton": "absurd",
     "format": "mini-geschichte",
     "fassung": 0
+  },
+  "2027-01-05": {
+    "art": "fund",
+    "fund": "f-0059",
+    "ton": "trocken",
+    "format": "papillon-spricht",
+    "fassung": 0
   }
 }
