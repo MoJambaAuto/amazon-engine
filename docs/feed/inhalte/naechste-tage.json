@@ -1,41 +1,6 @@
 {
-  "erzeugt": "2026-12-23T11:23:07.763Z",
+  "erzeugt": "2026-12-24T06:35:52.778Z",
   "tage": [
-    {
-      "datum": "2026-12-23",
-      "anlaesse": [
-        "advent",
-        "wichteln",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0309",
-        "t": "Was gehört für dich zu einem gemütlichen Adventssonntag?"
-      },
-      "piek": {
-        "id": "pk-0219",
-        "c": "neu",
-        "t": "Bastelt heute einen kleinen Stern oder Anhänger für die Wohnung."
-      },
-      "wissen": {
-        "id": "wi-0092",
-        "t": "Der C-Falter hat 40 bis 50 Millimeter Flügelspannweite."
-      },
-      "quiz": {
-        "id": "qz-0032",
-        "w": 1,
-        "s": "Tagpfauenaugen-Männchen liefern sich Luftkämpfe im Spiralflug.",
-        "x": "Sie verteidigen so ihr Revier."
-      },
-      "erinnerung": {
-        "id": "er-0068",
-        "t": "Weißt du noch, was uns am meisten überrascht hat, als wir zusammenkamen?"
-      },
-      "date": {
-        "id": "dt-0043",
-        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
-      }
-    },
     {
       "datum": "2026-12-24",
       "anlaesse": [
@@ -468,6 +433,39 @@
       "erinnerung": {
         "id": "er-0047",
         "t": "Weißt du noch, wie wir zusammen einen Plan über den Haufen geworfen haben und es toll wurde?"
+      },
+      "date": {
+        "id": "dt-0079",
+        "t": "Schlittenfahren, Schneemann bauen oder eine Runde durch den Winterwald."
+      }
+    },
+    {
+      "datum": "2027-01-06",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0071",
+        "t": "Welches Gericht soll ich mal für dich kochen?"
+      },
+      "piek": {
+        "id": "pk-0236",
+        "c": "aufmerksamkeit",
+        "t": "Sag {r} heute, in welchem Moment du dich bei {r} am sichersten fühlst."
+      },
+      "wissen": {
+        "id": "wi-0185",
+        "t": "Der Kleine Feuerfalter misst mit ausgebreiteten Flügeln nur 22 bis 27 Millimeter."
+      },
+      "quiz": {
+        "id": "qz-0058",
+        "w": 1,
+        "s": "Schmetterlinge bestäuben auch Kulturpflanzen.",
+        "x": "Wild- und Kulturpflanzen."
+      },
+      "erinnerung": {
+        "id": "er-0240",
+        "t": "Weißt du noch, welches Hobby du mir zuliebe ausprobiert hast?"
       },
       "date": {
         "id": "dt-0079",

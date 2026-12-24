@@ -1,33 +1,32 @@
 {
-  "erzeugt": "2026-12-23T11:23:07.763Z",
-  "datum": "2026-12-23",
+  "erzeugt": "2026-12-24T06:35:52.778Z",
+  "datum": "2026-12-24",
   "anlaesse": [
-    "advent",
-    "wichteln",
+    "weihnachten",
     "winter"
   ],
   "frage": {
-    "id": "fr-0309",
-    "t": "Was gehört für dich zu einem gemütlichen Adventssonntag?"
+    "id": "fr-0314",
+    "t": "Was wünschst du dir von unserem Weihnachten – außer Geschenken?"
   },
   "piek": {
-    "id": "pk-0219",
-    "c": "neu",
-    "t": "Bastelt heute einen kleinen Stern oder Anhänger für die Wohnung."
+    "id": "pk-0070",
+    "c": "dankbar",
+    "t": "Sag {r} heute Danke für die Vorbereitung der Feiertage."
   },
   "wissen": {
-    "id": "wi-0092",
-    "t": "Der C-Falter hat 40 bis 50 Millimeter Flügelspannweite."
+    "id": "wi-0070",
+    "t": "Beim Sonnen breitet der Zitronenfalter seine Flügel nicht aus. Er faltet sie zusammen und stellt sich seitlich zur Sonne."
   },
   "quiz": {
-    "id": "qz-0032",
+    "id": "qz-0104",
     "w": 1,
-    "s": "Tagpfauenaugen-Männchen liefern sich Luftkämpfe im Spiralflug.",
-    "x": "Sie verteidigen so ihr Revier."
+    "s": "Beim Baum-Weißling haben die Männchen auffällig schwarze Flügeladern.",
+    "x": "Bei den Weibchen sind die Adern eher bräunlich."
   },
   "erinnerung": {
-    "id": "er-0068",
-    "t": "Weißt du noch, was uns am meisten überrascht hat, als wir zusammenkamen?"
+    "id": "er-0031",
+    "t": "Weißt du noch unser erstes gemeinsames Weihnachten? Was war anders als sonst?"
   },
   "date": {
     "id": "dt-0043",
