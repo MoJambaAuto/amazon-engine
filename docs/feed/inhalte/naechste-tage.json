@@ -1,40 +1,6 @@
 {
-  "erzeugt": "2026-12-24T11:22:36.762Z",
+  "erzeugt": "2026-12-25T06:35:00.574Z",
   "tage": [
-    {
-      "datum": "2026-12-24",
-      "anlaesse": [
-        "weihnachten",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0314",
-        "t": "Was wünschst du dir von unserem Weihnachten – außer Geschenken?"
-      },
-      "piek": {
-        "id": "pk-0070",
-        "c": "dankbar",
-        "t": "Sag {r} heute Danke für die Vorbereitung der Feiertage."
-      },
-      "wissen": {
-        "id": "wi-0070",
-        "t": "Beim Sonnen breitet der Zitronenfalter seine Flügel nicht aus. Er faltet sie zusammen und stellt sich seitlich zur Sonne."
-      },
-      "quiz": {
-        "id": "qz-0104",
-        "w": 1,
-        "s": "Beim Baum-Weißling haben die Männchen auffällig schwarze Flügeladern.",
-        "x": "Bei den Weibchen sind die Adern eher bräunlich."
-      },
-      "erinnerung": {
-        "id": "er-0031",
-        "t": "Weißt du noch unser erstes gemeinsames Weihnachten? Was war anders als sonst?"
-      },
-      "date": {
-        "id": "dt-0043",
-        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
-      }
-    },
     {
       "datum": "2026-12-25",
       "anlaesse": [
@@ -466,6 +432,39 @@
       "erinnerung": {
         "id": "er-0240",
         "t": "Weißt du noch, welches Hobby du mir zuliebe ausprobiert hast?"
+      },
+      "date": {
+        "id": "dt-0079",
+        "t": "Schlittenfahren, Schneemann bauen oder eine Runde durch den Winterwald."
+      }
+    },
+    {
+      "datum": "2027-01-07",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0084",
+        "t": "Was ist eine Erinnerung an uns, die du nie vergessen willst?"
+      },
+      "piek": {
+        "id": "pk-0095",
+        "c": "aufmerksamkeit",
+        "t": "Streichle {r} heute beim Vorbeigehen kurz über den Rücken."
+      },
+      "wissen": {
+        "id": "wi-0305",
+        "t": "Lange hielt man das Landkärtchen im Frühlingskleid und das im Sommerkleid für zwei verschiedene Arten."
+      },
+      "quiz": {
+        "id": "qz-0273",
+        "w": 1,
+        "s": "Junge Schwalbenschwanz-Raupen tarnen sich als Vogelkot.",
+        "x": "So lassen Fressfeinde sie eher in Ruhe."
+      },
+      "erinnerung": {
+        "id": "er-0197",
+        "t": "Weißt du noch, worüber wir geredet haben, als wir vor lauter Reden nicht schlafen konnten?"
       },
       "date": {
         "id": "dt-0079",

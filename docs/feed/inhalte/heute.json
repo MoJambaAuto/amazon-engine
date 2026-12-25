@@ -1,32 +1,32 @@
 {
-  "erzeugt": "2026-12-24T11:22:36.762Z",
-  "datum": "2026-12-24",
+  "erzeugt": "2026-12-25T06:35:00.574Z",
+  "datum": "2026-12-25",
   "anlaesse": [
     "weihnachten",
     "winter"
   ],
   "frage": {
-    "id": "fr-0314",
-    "t": "Was wünschst du dir von unserem Weihnachten – außer Geschenken?"
+    "id": "fr-0316",
+    "t": "Wie sah dein Weihnachtsessen als Kind aus?"
   },
   "piek": {
-    "id": "pk-0070",
-    "c": "dankbar",
-    "t": "Sag {r} heute Danke für die Vorbereitung der Feiertage."
+    "id": "pk-0071",
+    "c": "aufmerksamkeit",
+    "t": "Nehmt euch heute zehn Minuten nur für euch zwei – ohne Familie, ohne Handy."
   },
   "wissen": {
-    "id": "wi-0070",
-    "t": "Beim Sonnen breitet der Zitronenfalter seine Flügel nicht aus. Er faltet sie zusammen und stellt sich seitlich zur Sonne."
+    "id": "wi-0137",
+    "t": "Der Brombeer-Zipfelfalter hat grasgrüne Flügelunterseiten. Er ist die einzige Art in Mitteleuropa mit dieser Färbung."
   },
   "quiz": {
-    "id": "qz-0104",
-    "w": 1,
-    "s": "Beim Baum-Weißling haben die Männchen auffällig schwarze Flügeladern.",
-    "x": "Bei den Weibchen sind die Adern eher bräunlich."
+    "id": "qz-0046",
+    "w": 0,
+    "s": "Den Mosel-Apollofalter gibt es überall in Deutschland.",
+    "x": "Er lebt nur im unteren Moseltal."
   },
   "erinnerung": {
-    "id": "er-0031",
-    "t": "Weißt du noch unser erstes gemeinsames Weihnachten? Was war anders als sonst?"
+    "id": "er-0109",
+    "t": "Weißt du noch, wie wir zum ersten Mal zusammen Plätzchen gebacken haben?"
   },
   "date": {
     "id": "dt-0043",
