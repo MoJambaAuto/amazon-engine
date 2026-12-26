@@ -1,40 +1,6 @@
 {
-  "erzeugt": "2026-12-25T11:27:20.649Z",
+  "erzeugt": "2026-12-26T06:35:48.465Z",
   "tage": [
-    {
-      "datum": "2026-12-25",
-      "anlaesse": [
-        "weihnachten",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0316",
-        "t": "Wie sah dein Weihnachtsessen als Kind aus?"
-      },
-      "piek": {
-        "id": "pk-0071",
-        "c": "aufmerksamkeit",
-        "t": "Nehmt euch heute zehn Minuten nur für euch zwei – ohne Familie, ohne Handy."
-      },
-      "wissen": {
-        "id": "wi-0137",
-        "t": "Der Brombeer-Zipfelfalter hat grasgrüne Flügelunterseiten. Er ist die einzige Art in Mitteleuropa mit dieser Färbung."
-      },
-      "quiz": {
-        "id": "qz-0046",
-        "w": 0,
-        "s": "Den Mosel-Apollofalter gibt es überall in Deutschland.",
-        "x": "Er lebt nur im unteren Moseltal."
-      },
-      "erinnerung": {
-        "id": "er-0109",
-        "t": "Weißt du noch, wie wir zum ersten Mal zusammen Plätzchen gebacken haben?"
-      },
-      "date": {
-        "id": "dt-0043",
-        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
-      }
-    },
     {
       "datum": "2026-12-26",
       "anlaesse": [
@@ -465,6 +431,39 @@
       "erinnerung": {
         "id": "er-0197",
         "t": "Weißt du noch, worüber wir geredet haben, als wir vor lauter Reden nicht schlafen konnten?"
+      },
+      "date": {
+        "id": "dt-0079",
+        "t": "Schlittenfahren, Schneemann bauen oder eine Runde durch den Winterwald."
+      }
+    },
+    {
+      "datum": "2027-01-08",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0013",
+        "t": "Was war dein erster Gedanke, als du mich kennengelernt hast?"
+      },
+      "piek": {
+        "id": "pk-0294",
+        "c": "unaufgefordert",
+        "t": "Frag heute nicht, ob du helfen sollst. Fang einfach an."
+      },
+      "wissen": {
+        "id": "wi-0120",
+        "t": "Der Große Fuchs mag es warm: In Mitteleuropa ist er selten, im Mittelmeerraum und in den Südalpen aber noch häufig."
+      },
+      "quiz": {
+        "id": "qz-0242",
+        "w": 0,
+        "s": "Birkenspanner-Raupen fressen ausschließlich Birkenblätter.",
+        "x": "Sie fressen an mehr als 30 Pflanzenarten."
+      },
+      "erinnerung": {
+        "id": "er-0231",
+        "t": "Weißt du noch, was dir durch den Kopf ging, bevor du die wichtigsten Menschen in meinem Leben zum ersten Mal getroffen hast?"
       },
       "date": {
         "id": "dt-0079",

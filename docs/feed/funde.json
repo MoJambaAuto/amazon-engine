@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-0005",
+    "slug": "f-0005-suppenkelle-als-seeungeheuer",
+    "datum": "2026-12-26",
+    "titel": "Suppenkelle als Seeungeheuer",
+    "text_h": "Suppenkelle als Seeungeheuer: Es taucht im Topf auf",
+    "text_p": "Die Kelle steht im Topf und schaut heraus wie das Ungeheuer aus dem See. Ein kleiner Gruselmoment für jeden Suppenabend. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B01B84KCZE",
+    "link": "https://www.amazon.de/dp/B01B84KCZE/ref=nosim?tag=schmetterlingsfutter-21",
+    "anlaesse": [
+      "wichteln",
+      "einzug"
+    ],
+    "kategorie": "kueche"
+  },
+  {
     "id": "f-0041",
     "slug": "f-0041-mikrowellenreiniger-als-wuetende-mama",
     "datum": "2026-12-25",

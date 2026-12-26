@@ -1,32 +1,32 @@
 {
-  "erzeugt": "2026-12-25T11:27:20.649Z",
-  "datum": "2026-12-25",
+  "erzeugt": "2026-12-26T06:35:48.465Z",
+  "datum": "2026-12-26",
   "anlaesse": [
     "weihnachten",
     "winter"
   ],
   "frage": {
-    "id": "fr-0316",
-    "t": "Wie sah dein Weihnachtsessen als Kind aus?"
+    "id": "fr-0315",
+    "t": "Was war dein schönstes Weihnachtsgeschenk – und von wem?"
   },
   "piek": {
-    "id": "pk-0071",
-    "c": "aufmerksamkeit",
-    "t": "Nehmt euch heute zehn Minuten nur für euch zwei – ohne Familie, ohne Handy."
+    "id": "pk-0072",
+    "c": "frage",
+    "t": "Frag {r} heute: „Welcher Moment an Weihnachten war dein schönster?“"
   },
   "wissen": {
-    "id": "wi-0137",
-    "t": "Der Brombeer-Zipfelfalter hat grasgrüne Flügelunterseiten. Er ist die einzige Art in Mitteleuropa mit dieser Färbung."
+    "id": "wi-0088",
+    "t": "Aurorafalter-Raupen sitzen oft mit dem Rücken nach unten an ihrer Futterpflanze. Diese Haltung nehmen sie instinktiv ein – so sind sie besonders gut getarnt."
   },
   "quiz": {
-    "id": "qz-0046",
+    "id": "qz-0091",
     "w": 0,
-    "s": "Den Mosel-Apollofalter gibt es überall in Deutschland.",
-    "x": "Er lebt nur im unteren Moseltal."
+    "s": "Der Faulbaumbläuling hat eine Spannweite von mehr als vier Zentimetern.",
+    "x": "Er misst nur 20 bis 30 Millimeter."
   },
   "erinnerung": {
-    "id": "er-0109",
-    "t": "Weißt du noch, wie wir zum ersten Mal zusammen Plätzchen gebacken haben?"
+    "id": "er-0031",
+    "t": "Weißt du noch unser erstes gemeinsames Weihnachten? Was war anders als sonst?"
   },
   "date": {
     "id": "dt-0043",

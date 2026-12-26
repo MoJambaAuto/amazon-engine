@@ -282,5 +282,12 @@
     "ton": "begeistert",
     "format": "mini-geschichte",
     "fassung": 0
+  },
+  "2027-01-08": {
+    "art": "fund",
+    "fund": "f-0042",
+    "ton": "pruefend",
+    "format": "steckbrief",
+    "fassung": 0
   }
 }
