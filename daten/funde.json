@@ -6119,5 +6119,1066 @@
       "pruef_beleg": "F-AE-20261220",
       "hinweis": ""
     }
+  },
+  {
+    "id": "f-0061",
+    "titel": "Tasse, die die Zunge herausstreckt",
+    "gattung": "zungen-tasse",
+    "suchbegriff": "Tasse mit Zunge",
+    "haendler": "amazon",
+    "asin": "B0H37F3Y48",
+    "kategorie": "kueche",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "valentinstag",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "paare",
+      "kollegen"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine Keramiktasse mit Gesicht und Lippen. Die Zunge ist beweglich und wackelt beim Trinken.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": true,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Die Tasse streckt beim Trinken die Zunge heraus.",
+      "k2": "Verbindet Kaffeetasse und Grimasse.",
+      "k3": "Das Gesicht mit der Zunge fällt sofort auf.",
+      "k4": "Gibt es nicht im Supermarkt.",
+      "k5": "Ein Spaßgeschenk für Kaffeetrinker.",
+      "k6": "Ein Video mit so einer Tasse lief sehr gut.",
+      "n1": "Passt zum Valentinstag.",
+      "n2": "Ein deutsches Video zu einer Tasse mit Zunge hatte rund 2,2 Millionen Aufrufe (Instagram, 28.11.2026).",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Paare und Kollegen."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 15,
+      "kauf": 25,
+      "grund": 70
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Tasse, die die Zunge herausstreckt",
+        "p": "Eine Keramiktasse mit Gesicht und Lippen. Die Zunge ist beweglich und wackelt beim Trinken. Damit ist die erste Grimasse des Tages schon erledigt, bevor du wach bist. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "urteil",
+          "ton": "trocken",
+          "text": "Eine Tasse mit Gesicht, Lippen und wackelnder Zunge. Braucht das jemand? Ja. Vor dem ersten Kaffee sagt sie alles, was zu sagen ist."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "absurd",
+          "text": "Montag, acht Uhr, Teambesprechung. Die Tasse streckt dem ganzen Tisch die Zunge heraus. Sie wird seitdem als einzige nach ihrer ehrlichen Meinung gefragt."
+        },
+        {
+          "format": "frage",
+          "ton": "begeistert",
+          "text": "Diese Tasse wackelt beim Trinken mit der Zunge. Wem würdest du sie heimlich in den Schrank stellen?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Eine Tasse mit Gesicht, und die Zunge wackelt beim Trinken mit. Guten Morgen auch dir.",
+          "hashtags": "#funddestages #kurios #lustigegeschenke"
+        },
+        {
+          "text": "Wer in deinem Leben hat genau diesen Blick vor dem ersten Kaffee?",
+          "hashtags": "#funddestages #gibteswirklich #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "Funny Mug with Movable Shaking Tongue, Handmade Ceramic Coffee Mug with Food Grade Ceramic Insert, 10 Ounce …",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Bisher kaum Käufermeinungen. Keine Ersatzseite mit beweglicher Zunge gefunden."
+    }
+  },
+  {
+    "id": "f-0062",
+    "titel": "Eure Hände als Gipsfigur",
+    "gattung": "hand-abdruck",
+    "suchbegriff": "Handabdruck Set Paare",
+    "haendler": "amazon",
+    "asin": "B09412Q3FX",
+    "kategorie": "haushalt",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "valentinstag",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "paare",
+      "familie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Bastelset für zwei: Ihr haltet Händchen in einer Abformmasse und gießt die Form mit Gips aus. Übrig bleibt eine Figur eurer Hände.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": true,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Händchenhalten wird zur Figur im Regal.",
+      "k2": "Verbindet Gipsabdruck und Liebesbeweis.",
+      "k3": "Zwei Gipshände im Regal fallen auf.",
+      "k4": "Liegt nicht im normalen Laden um die Ecke.",
+      "k5": "Ein Geschenk, das man zusammen macht.",
+      "k6": "Das Herausschälen der Hände wird gern gefilmt.",
+      "n1": "Passt zum Valentinstag.",
+      "n2": "Ein deutsches Paar-Video zu genau so einem Set hatte rund 3,3 Millionen Aufrufe (Instagram, 15.12.2026).",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Paare und Familien."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 15,
+      "kauf": 25,
+      "grund": 70
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Eure Hände als Gipsfigur",
+        "p": "Ein Bastelset für zwei: Ihr haltet Händchen in einer Abformmasse und gießt die Form mit Gips aus. Übrig bleibt eine Figur eurer Hände. Loslassen gilt erst, wenn die Masse fest ist. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "frage",
+          "ton": "begeistert",
+          "text": "Ihr haltet Händchen in einer Abformmasse, dann kommt Gips hinein. Am Ende stehen eure Hände als Figur im Regal. Mit wem würdest du das machen?"
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "trocken",
+          "text": "Papillon wollte auch mitmachen. Mit Flügeln wird es kein Händchenhalten, haben sie gesagt. Zwei Menschen haben es dann ohne mich geschafft."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "pruefend",
+          "text": "Name: Eure Hände als Gipsfigur.\nBesonderheit: Loslassen erst nach dem Festwerden.\nGeeignet für: Paare mit etwas Geduld."
+        }
+      ],
+      "social": [
+        {
+          "text": "Händchenhalten, nur dass es danach im Regal steht. Ein Bastelset für zwei.",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        },
+        {
+          "text": "Wessen Hand würdest du in Gips verewigen?",
+          "hashtags": "#funddestages #geschenkidee #gibteswirklich"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "Makai Handabformset mit Videoanleitung für Zwei Personen 3D Abformset Gipsabdruck Set für Hände …",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B09RQ4JZS4",
+        "B0BN61BPXC"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0063",
+    "titel": "Huckepack-Kostüm",
+    "gattung": "kostuem-huckepack",
+    "suchbegriff": "Huckepack Kostüm Erwachsene",
+    "haendler": "amazon",
+    "asin": "B018IMUYLG",
+    "kategorie": "spielwaren",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "karneval",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Kostüm mit falschen Beinen: Es sieht aus, als würde dich ein Bär auf dem Rücken tragen. Dabei läufst du selbst.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": false,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Du wirst scheinbar von einem Bären getragen.",
+      "k2": "Verbindet Verkleidung und optische Täuschung.",
+      "k3": "Man schaut zweimal hin, wem welche Beine gehören.",
+      "k4": "Gibt es auch in Karnevalsläden.",
+      "k5": "Ein lustiges Geschenk vor Karneval.",
+      "k6": "Wird auf jeder Feier fotografiert.",
+      "n1": "Passt zu Karneval.",
+      "n2": "Kein passender Treffer in den beiden Video-Suchen vom 27.12.2026.",
+      "n3": "OpenRush: rund 1.000 Suchen im Monat, im Januar und Februar deutlich mehr.",
+      "p3": "Für ihn und für sie."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 20,
+      "kauf": 19,
+      "grund": 64
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Huckepack-Kostüm",
+        "p": "Ein Kostüm mit falschen Beinen: Es sieht aus, als würde dich ein Bär auf dem Rücken tragen. Dabei läufst du selbst. Am Ende des Abends hat trotzdem nur einer müde Füße. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "mini-geschichte",
+          "ton": "trocken",
+          "text": "Am Rosenmontag kommt ein Bär um die Ecke und trägt einen Mann auf dem Rücken. Der Mann beschwert sich über müde Füße. Das ist berechtigt."
+        },
+        {
+          "format": "urteil",
+          "ton": "pruefend",
+          "text": "Untersucht wurden vier Beine, zwei davon falsch. Ergebnis: Der Bär trägt niemanden, sieht aber sehr fleißig aus. Braucht das jemand? An Karneval ja."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Endlich einmal getragen werden, dachte Papillon. Dann habe ich gemerkt, dass man in diesem Bären selbst läuft. Schön war es trotzdem."
+        }
+      ],
+      "social": [
+        {
+          "text": "Es sieht aus, als würde dich ein Bär tragen. Laufen musst du selbst.",
+          "hashtags": "#funddestages #kurios #lustigegeschenke"
+        },
+        {
+          "text": "Wer aus deiner Runde würde an Karneval auf diesem Bären kommen?",
+          "hashtags": "#funddestages #gibteswirklich #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "Bodysocks Ride On Bear Costume (Adult) / Bären-Huckepack-Kostüm für Erwachsene",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Die Ersatz-Seiten der Suche zeigen andere Figuren (Alien, Kamel) und passen nicht zum Bären."
+    }
+  },
+  {
+    "id": "f-0064",
+    "titel": "Regenschirm als Hut",
+    "gattung": "schirm-hut",
+    "suchbegriff": "Regenschirmhut Erwachsene",
+    "haendler": "amazon",
+    "asin": "B07V5FQW94",
+    "kategorie": "sport",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "karneval",
+      "sommer"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie",
+      "familie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein kleiner bunter Regenschirm, den man als Hut auf dem Kopf trägt. Zusammenklappen lässt er sich auch.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Ein Schirm, den man auf dem Kopf trägt.",
+      "k2": "Verbindet Regenschirm und Hut.",
+      "k3": "Ein bunter Schirm auf dem Kopf ist nicht zu übersehen.",
+      "k4": "Hängt nicht im normalen Hutgeschäft.",
+      "k5": "Ein Spaßgeschenk für Karneval und Festival.",
+      "k6": "So ein Hut landet auf jedem Gruppenfoto.",
+      "n1": "Passt zu Karneval.",
+      "n2": "Kein passender Treffer in den beiden Video-Suchen vom 27.12.2026.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für ihn, für sie und für Familien."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 22,
+      "grund": 62
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Regenschirm als Hut",
+        "p": "Ein kleiner bunter Regenschirm, den man als Hut auf dem Kopf trägt. Zusammenklappen lässt er sich auch. Beide Hände bleiben frei, zum Beispiel zum Winken. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "absurd",
+          "text": "Name: Regenschirm als Hut.\nBesonderheit: Dach über dem Kopf, ganz ohne Miete.\nGeeignet für: Menschen, die beide Hände brauchen."
+        },
+        {
+          "format": "frage",
+          "ton": "trocken",
+          "text": "Schirm auf dem Kopf, Hände frei. Gesellschaftlich ist das noch nicht ganz geklärt. Würdest du damit zum Bäcker gehen?"
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "begeistert",
+          "text": "Beim Umzug fängt es an zu regnen, und alle suchen ein Dach. Nur eine Frau bleibt stehen und winkt weiter, mit einem bunten Schirm auf dem Kopf."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein Regenschirm, den man als Hut trägt. Beide Hände bleiben frei zum Winken.",
+          "hashtags": "#funddestages #kurios #gibteswirklich"
+        },
+        {
+          "text": "Mutig oder praktisch? Sag du es.",
+          "hashtags": "#funddestages #lustigegeschenke #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "Amacoam Regenschirmhut, Kopfregenschirm bunt, faltbar, für Karneval, Festival, Strand, Angeln, Einheitsgröße",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B088NPQY3L",
+        "B0BWMHW5KC"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Farbe kann je nach Auswahl auf der Seite anders sein."
+    }
+  },
+  {
+    "id": "f-0065",
+    "titel": "Socken als Rosenstrauß",
+    "gattung": "rosen-socken",
+    "suchbegriff": "Rosen Socken Box",
+    "haendler": "amazon",
+    "asin": "B08L1DY9DV",
+    "kategorie": "bekleidung",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "valentinstag",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "sie",
+      "paare"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Zwei Paar Socken, jedes zu einer Rosenknospe gerollt und in einer Geschenkbox verpackt.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": false,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Die Rosen sind in Wahrheit Socken.",
+      "k2": "Verbindet Blumen und Socken.",
+      "k3": "Man erkennt erst beim Auspacken, was es ist.",
+      "k4": "Gibt es nicht im Blumenladen.",
+      "k5": "Ein Valentinsgeschenk mit Augenzwinkern.",
+      "k6": "Eher ein stilles Geschenk als ein Video.",
+      "n1": "Passt zum Valentinstag.",
+      "n2": "Kein passender Treffer in den beiden Video-Suchen vom 27.12.2026.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für sie und für Paare."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 60
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Socken als Rosenstrauß",
+        "p": "Zwei Paar Socken, jedes zu einer Rosenknospe gerollt und in einer Geschenkbox verpackt. Diese Rosen brauchen kein Wasser, höchstens ab und zu eine Waschmaschine. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "papillon-spricht",
+          "ton": "absurd",
+          "text": "Als Schmetterling prüft Papillon jede Rose persönlich. Diese hier riecht nach nichts und passt an den Fuß. Ich habe Fragen."
+        },
+        {
+          "format": "urteil",
+          "ton": "begeistert",
+          "text": "Rosen, die eigentlich Socken sind, hübsch in einer Box. Braucht das jemand? Ja, alle, die Blumen mögen und trotzdem kalte Füße haben."
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "pruefend",
+          "text": "Zum Valentinstag stehen Rosen auf dem Tisch. Nach einer Woche ist keine verblüht, dafür fehlt eine. Sie wurde an einem linken Fuß gefunden."
+        }
+      ],
+      "social": [
+        {
+          "text": "Rosen zum Valentinstag, nur dass man sie anziehen kann.",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        },
+        {
+          "text": "Blumen oder Socken? Hier musst du dich nicht entscheiden.",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "Rainbow Socks - Damen Rosen Socken Box Geschenk - 2 Paar - Größen EU 41-46",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Auf der gefundenen Seite ist Größe 41 bis 46 voreingestellt; die kleinere Größe muss man dort auswählen."
+    }
+  },
+  {
+    "id": "f-0066",
+    "titel": "Rubbelposter mit 100 Ideen für Dates",
+    "gattung": "date-poster",
+    "suchbegriff": "Rubbelposter 100 Dates Paare",
+    "haendler": "amazon",
+    "asin": "B0D2DBK7ZX",
+    "kategorie": "haushalt",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "valentinstag",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "paare"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Poster mit 100 Ideen für gemeinsame Dates. Was ihr erlebt habt, rubbelt ihr frei.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": false,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Rubbellos und Paarabend in einem.",
+      "k2": "Verbindet Wandbild und Rubbellos.",
+      "k3": "Sieht zuerst aus wie ein normales Poster.",
+      "k4": "Kennt man eher aus dem Internet als aus dem Laden.",
+      "k5": "Ein Geschenk, das ein ganzes Jahr beschäftigt.",
+      "k6": "Freigerubbelte Dates werden gern gezeigt.",
+      "n1": "Passt zum Valentinstag.",
+      "n2": "Kein passender Treffer in den beiden Video-Suchen vom 27.12.2026.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Paare."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 10,
+      "kauf": 25,
+      "grund": 60
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Rubbelposter mit 100 Ideen für Dates",
+        "p": "Ein Poster mit 100 Ideen für gemeinsame Dates. Was ihr erlebt habt, rubbelt ihr frei. Die Frage „Was machen wir heute?“ hat damit hundert Antworten an der Wand. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "steckbrief",
+          "ton": "trocken",
+          "text": "Name: Rubbelposter mit 100 Ideen für Dates.\nBesonderheit: erst erleben, dann rubbeln.\nGeeignet für: Paare, die sonst eine Stunde überlegen."
+        },
+        {
+          "format": "frage",
+          "ton": "begeistert",
+          "text": "Hundert Ideen für Dates hängen an der Wand, und nach jedem wird eine freigerubbelt. Welches Date steht bei euch ganz oben?"
+        },
+        {
+          "format": "urteil",
+          "ton": "absurd",
+          "text": "Ein Poster, das erst zufrieden ist, wenn ihr hundertmal ausgegangen seid. Braucht das jemand? Das Sofa sagt nein, das Poster hat aber mehr Argumente."
+        }
+      ],
+      "social": [
+        {
+          "text": "100 Ideen für Dates auf einem Poster. Erleben, freirubbeln, nächstes Date.",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        },
+        {
+          "text": "Wie viele Dates schafft ihr in einem Jahr?",
+          "hashtags": "#funddestages #geschenkidee #gibteswirklich"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "LEBENSKOMPASS Rubbelposter für Paare – 100 Date-Ideen & Bucket List für Paare …",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B08TQNMHVP",
+        "B09B7JKZ85"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0067",
+    "titel": "Mütze mit eingebauter Lampe",
+    "gattung": "licht-muetze",
+    "suchbegriff": "Mütze mit LED Licht",
+    "haendler": "amazon",
+    "asin": "B0BJSJN38H",
+    "kategorie": "bekleidung",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "winter",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "er",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Eine Strickmütze mit fünf kleinen Lampen vorn am Rand. Aufgeladen wird das Licht mit einem USB-Kabel.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": false,
+      "k5": true,
+      "k6": false,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Der Kopf wird zur Taschenlampe.",
+      "k2": "Verbindet Wintermütze und Stirnlampe.",
+      "k3": "Eine leuchtende Mütze fällt im Dunkeln auf.",
+      "k4": "Gibt es im Winter auch im Baumarkt.",
+      "k5": "Ein brauchbares Geschenk für dunkle Monate.",
+      "k6": "Eher nützlich als zum Herzeigen.",
+      "n1": "Passt zum Winter.",
+      "n2": "Kein passender Treffer in den beiden Video-Suchen vom 27.12.2026.",
+      "n3": "OpenRush: rund 2.400 Suchen im Monat, im Winter deutlich mehr.",
+      "p3": "Für ihn und für sie."
+    },
+    "score": {
+      "kurios": 20,
+      "nachfrage": 20,
+      "kauf": 25,
+      "grund": 65
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Mütze mit eingebauter Lampe",
+        "p": "Eine Strickmütze mit fünf kleinen Lampen vorn am Rand. Aufgeladen wird das Licht mit einem USB-Kabel. Wer im Dunkeln den Schlüssel sucht, schaut einfach hin. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "urteil",
+          "ton": "pruefend",
+          "text": "Getestet wurde die Suche nach dem Schlüsselloch bei Nacht. Die Mütze leuchtet dorthin, wo man hinschaut. Braucht das jemand? Alle mit einer dunklen Haustür."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Motten finden diese Mütze wunderbar, sagt Papillon. Ich als Tagfalter fand sie einfach nur hell und warm. Wir haben uns gut verstanden."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "trocken",
+          "text": "Name: Mütze mit eingebauter Lampe.\nBesonderheit: leuchtet dahin, wo du hinschaust.\nGeeignet für: den letzten Weg mit dem Hund."
+        }
+      ],
+      "social": [
+        {
+          "text": "Eine Strickmütze mit Lampen vorn am Rand. Der Winter ist dunkel genug.",
+          "hashtags": "#funddestages #geschenkidee #kurios"
+        },
+        {
+          "text": "Wer geht bei euch abends noch im Dunkeln raus?",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "COZOME Mütze mit 5 LED Licht, USB Wiederaufladbar Wintermütze Herren, Strickmütze mit Stirnlampe …",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0CL97FHF5",
+        "B097RD6KY4"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
+  },
+  {
+    "id": "f-0068",
+    "titel": "Tassenwärmer als Keks",
+    "gattung": "tassen-waermer",
+    "suchbegriff": "USB Tassenwärmer Keks",
+    "haendler": "amazon",
+    "asin": "B07FVXXQF2",
+    "kategorie": "elektronik",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "winter",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "kollegen",
+      "sie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein Untersetzer, der aussieht wie ein großer Keks. Am USB-Anschluss wird er warm, damit der Tee nicht so schnell kalt wird.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": false,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Der Untersetzer sieht aus wie Gebäck.",
+      "k2": "Verbindet Keks und Heizplatte.",
+      "k3": "Man möchte zuerst hineinbeißen.",
+      "k4": "Gibt es kaum im normalen Haushaltsladen.",
+      "k5": "Ein kleines Geschenk für den Schreibtisch.",
+      "k6": "Eher ein stilles Schreibtisch-Ding.",
+      "n1": "Passt zum Winter.",
+      "n2": "Kein passender Treffer in den beiden Video-Suchen vom 27.12.2026.",
+      "n3": "OpenRush: „Tassenwärmer“ rund 2.400 Suchen im Monat, im Winter deutlich mehr.",
+      "p3": "Für Kollegen und für sie."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 20,
+      "kauf": 19,
+      "grund": 64
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Tassenwärmer als Keks",
+        "p": "Ein Untersetzer, der aussieht wie ein großer Keks. Am USB-Anschluss wird er warm, damit der Tee nicht so schnell kalt wird. Reinbeißen lohnt sich nicht. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "frage",
+          "ton": "absurd",
+          "text": "Auf dem Schreibtisch liegt ein warmer Keks, und obendrauf steht eine Tasse. Der Keks hat sich dazu nicht geäußert. Wer von euch hätte trotzdem hineingebissen?"
+        },
+        {
+          "format": "mini-geschichte",
+          "ton": "begeistert",
+          "text": "Nachmittags im Büro, draußen Schnee, der Tee steht auf einem warmen Keks. Die Kollegin fragt dreimal, ob man den essen kann. Kann man nicht."
+        },
+        {
+          "format": "urteil",
+          "ton": "trocken",
+          "text": "Ein Keks mit USB-Kabel, der die Tasse warm hält. Braucht das jemand? Wer seinen Tee immer vergisst, schon."
+        }
+      ],
+      "social": [
+        {
+          "text": "Sieht aus wie ein Keks, wärmt die Tasse. Bitte nicht hineinbeißen.",
+          "hashtags": "#funddestages #kurios #geschenkidee"
+        },
+        {
+          "text": "Wie oft trinkst du deinen Tee kalt, weil du ihn vergessen hast?",
+          "hashtags": "#funddestages #gibteswirklich #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "Legami Warm It Up - USB Tassenwärmer - Cookie",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0G3Q7Z6F7",
+        "B07GWGTPP5"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Käufer schreiben, dass Getränke damit eher lauwarm als heiß bleiben."
+    }
+  },
+  {
+    "id": "f-0069",
+    "titel": "Gefängnis für Handys",
+    "gattung": "handy-gefaengnis",
+    "suchbegriff": "Handy Gefängnis mit Timer",
+    "haendler": "amazon",
+    "asin": "B08M5S454S",
+    "kategorie": "elektronik",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "valentinstag",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "paare",
+      "familie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein kleiner Käfig mit Schloss und Zeituhr. Platz ist für fünf Handys, solange ihr zusammen am Tisch sitzt.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": false,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Handys kommen hinter Gitter.",
+      "k2": "Verbindet Gefängniszelle und Handyhalter.",
+      "k3": "Ein Käfig mit Handys darin fällt sofort auf.",
+      "k4": "Gibt es nicht im normalen Laden.",
+      "k5": "Ein Geschenk für Paare und Familien am Esstisch.",
+      "k6": "Eingesperrte Handys werden gern herumgezeigt.",
+      "n1": "Passt zum Valentinstag.",
+      "n2": "Kein passender Treffer in den beiden Video-Suchen vom 27.12.2026.",
+      "n3": "Nicht bei OpenRush abgefragt, daher unbekannt und Nein.",
+      "p3": "Für Paare und Familien."
+    },
+    "score": {
+      "kurios": 30,
+      "nachfrage": 10,
+      "kauf": 19,
+      "grund": 59
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Gefängnis für Handys",
+        "p": "Ein kleiner Käfig mit Schloss und Zeituhr. Platz ist für fünf Handys, solange ihr zusammen am Tisch sitzt. Besuchszeiten legt ihr selbst fest. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "mini-geschichte",
+          "ton": "absurd",
+          "text": "Fünf Handys sitzen seit dem Abendessen in einer Zelle. Eines behauptet, es sei unschuldig. Am Tisch wird zum ersten Mal seit Langem wieder erzählt."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "pruefend",
+          "text": "Name: Gefängnis für Handys.\nBesonderheit: fünf Plätze, ein Schloss, eine Zeituhr.\nGeeignet für: Abende, an denen ihr euch ansehen wollt."
+        },
+        {
+          "format": "papillon-spricht",
+          "ton": "trocken",
+          "text": "Eingesperrt gehört niemand, findet Papillon. Bei Handys am Esstisch mache ich eine Ausnahme."
+        }
+      ],
+      "social": [
+        {
+          "text": "Ein Käfig mit Schloss für fünf Handys. Und plötzlich reden alle miteinander.",
+          "hashtags": "#funddestages #kurios #geschenkidee"
+        },
+        {
+          "text": "Wessen Handy müsste bei euch als Erstes in die Zelle?",
+          "hashtags": "#funddestages #lustigegeschenke #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "Tianbi Handy-Gefängnis, verschlossener Smartphone-Standhalter, Platz für 5 Handys, Timer-Funktion …",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B08M67L3XN",
+        "B08LZ3P7CW"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": "Unsicher, ob die Zeituhr das Schloss öffnet oder nur klingelt. Der Text verspricht deshalb nichts dazu."
+    }
+  },
+  {
+    "id": "f-0070",
+    "titel": "Kleiner Schokobrunnen für zu Hause",
+    "gattung": "schoko-brunnen",
+    "suchbegriff": "Schokobrunnen klein",
+    "haendler": "amazon",
+    "asin": "B0BGNSDXCQ",
+    "kategorie": "kueche",
+    "preisklasse": "bis_40",
+    "anlaesse": [
+      "valentinstag",
+      "geburtstag"
+    ],
+    "zielgruppe": [
+      "paare",
+      "familie"
+    ],
+    "wichtel_max_cent": 0,
+    "notiz": "Ein kleiner Brunnen mit drei Etagen, über die warme Schokolade läuft. Obst darunter halten, fertig.",
+    "quelle": {
+      "art": "redaktion",
+      "url": "",
+      "gesehen_am": "2026-12-27"
+    },
+    "kriterien": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": false,
+      "k5": true,
+      "k6": true,
+      "n1": true,
+      "n2": false,
+      "n3": true,
+      "p3": true,
+      "sperre": ""
+    },
+    "kriterien_begruendung": {
+      "k1": "Schokolade fließt wie Wasser aus einem Brunnen.",
+      "k2": "Verbindet Springbrunnen und Nachtisch.",
+      "k3": "Fließende Schokolade zieht jeden Blick an.",
+      "k4": "Gibt es auch im Elektromarkt.",
+      "k5": "Ein Geschenk für Naschkatzen.",
+      "k6": "Fließende Schokolade wird gern gefilmt.",
+      "n1": "Passt zum Valentinstag.",
+      "n2": "Kein passender Treffer in den beiden Video-Suchen vom 27.12.2026.",
+      "n3": "OpenRush: „Schokobrunnen“ rund 9.900 Suchen im Monat.",
+      "p3": "Für Paare und Familien."
+    },
+    "score": {
+      "kurios": 25,
+      "nachfrage": 20,
+      "kauf": 25,
+      "grund": 70
+    },
+    "status": "vorschlag",
+    "paket": "KW-2026-53",
+    "texte": {
+      "web": {
+        "h": "Kleiner Schokobrunnen für zu Hause",
+        "p": "Ein kleiner Brunnen mit drei Etagen, über die warme Schokolade läuft. Obst darunter halten, fertig. Erdbeeren gelten damit offiziell als Badegäste. Der Knopf führt direkt zum Produkt bei Amazon."
+      },
+      "kanal": [
+        {
+          "format": "papillon-spricht",
+          "ton": "begeistert",
+          "text": "Nektar ist ja schön und gut, aber Papillon hat jetzt einen Brunnen mit warmer Schokolade gesehen. Ich ziehe um."
+        },
+        {
+          "format": "steckbrief",
+          "ton": "absurd",
+          "text": "Name: Kleiner Schokobrunnen für zu Hause.\nBesonderheit: drei Etagen, alle mit Aussicht auf Schokolade.\nGeeignet für: Erdbeeren, die baden wollen."
+        },
+        {
+          "format": "frage",
+          "ton": "pruefend",
+          "text": "Versuch am Küchentisch: drei Etagen, warme Schokolade, eine Schale Obst. Das Obst war zuerst alle. Was würdest du als Erstes darunterhalten?"
+        }
+      ],
+      "social": [
+        {
+          "text": "Drei Etagen, warme Schokolade, eine Schale Obst. Mehr Plan braucht der Abend nicht.",
+          "hashtags": "#funddestages #geschenkidee #papillon"
+        },
+        {
+          "text": "Erdbeere, Banane oder gleich der Finger?",
+          "hashtags": "#funddestages #lustigegeschenke #papillon"
+        }
+      ]
+    },
+    "freigabe": "",
+    "angelegt": "2026-12-27",
+    "geaendert": "2026-12-27",
+    "produkt": {
+      "titel_gesehen": "Bestron Schokoladenbrunnen, 3 Etagen, kleiner Schokobrunnen mit Warmhaltefunktion, 60 Watt, Pink",
+      "gefunden_am": "2026-12-27",
+      "gefunden_ueber": "websuche",
+      "ersatz": [
+        "B0BGNTN889",
+        "B0FN78721T"
+      ],
+      "geprueft_am": null,
+      "geprueft_von": null,
+      "pruef_beleg": null,
+      "hinweis": ""
+    }
   }
 ]
