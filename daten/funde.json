@@ -656,7 +656,7 @@
     "gattung": "gag-schuhe",
     "suchbegriff": "Fisch Badelatschen",
     "haendler": "amazon",
-    "asin": "B08MC27537",
+    "asin": "B0732R51FR",
     "kategorie": "schuhe",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -731,15 +731,15 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "Uniqstore Unisex Sandalen Flip Flops Fisch Hausschuhe Strand Dusche",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "Uniqstore Sandalen Tricky Fisch Hausschuhe, Herren Grün 44/45",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
       "ersatz": [],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)",
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 12.99 €",
       "hinweis": "Schuhe: Größen wählt der Käufer auf der Seite."
     }
   },
@@ -1485,7 +1485,7 @@
     "gattung": "gag-kleidung",
     "suchbegriff": "Pizza Socken Box",
     "haendler": "amazon",
-    "asin": "B0B6DNKK9L",
+    "asin": "B0DLVTMKNL",
     "kategorie": "bekleidung",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -1497,7 +1497,7 @@
       "sie",
       "kollegen"
     ],
-    "wichtel_max_cent": 1500,
+    "wichtel_max_cent": 2500,
     "notiz": "Socken, gefaltet und verpackt wie eine Pizza im Lieferkarton.",
     "quelle": {
       "art": "redaktion",
@@ -1560,17 +1560,15 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "Lustige Pizza Socken Box Herren Damen …",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B09LLMQWLW"
-      ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)"
+      "titel_gesehen": "Lustige Pizza Socken Box Herren Damen L-XL",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 20.99 €"
     }
   },
   {
@@ -1673,7 +1671,7 @@
     "gattung": "buero-helfer",
     "suchbegriff": "Tischstaubsauger Marienkäfer",
     "haendler": "amazon",
-    "asin": "B06XFNCHWT",
+    "asin": "B07HJ1N3CR",
     "kategorie": "haushalt",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -1747,17 +1745,17 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "Roter Marienkäfer Elektrischer Tisch Staubsauger Mini Staub Reiniger",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "Xrten Mini Elektrischer Tischstaubsauger Roter Marienkäfer",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
       "ersatz": [
         "B0BRNDKMJH"
       ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)"
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 13.95 €"
     }
   },
   {
@@ -1948,7 +1946,7 @@
     "gattung": "waerme",
     "suchbegriff": "Wärmflasche Kuscheltier",
     "haendler": "amazon",
-    "asin": "B0FNR8SSTJ",
+    "asin": "B0BVVQQJN8",
     "kategorie": "haushalt",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -2023,17 +2021,15 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "Wärmflasche mit Bezug Tier, Wärmflasche flauschig 1 L (Kuh)",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B0DGP6DP9D"
-      ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)"
+      "titel_gesehen": "soxo Tier Wärmflasche Mit Bezug - Plüsch 1,8l (Katze)",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 17.99 €"
     }
   },
   {
@@ -2042,7 +2038,7 @@
     "gattung": "gag-schuhe",
     "suchbegriff": "Einhorn Hausschuhe Erwachsene",
     "haendler": "amazon",
-    "asin": "B07HHZGLN1",
+    "asin": "B07DG9MSVT",
     "kategorie": "schuhe",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -2116,17 +2112,17 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "Nest Home Einhorn Hausschuhe Einhorn Slipper Plüsch … Erwachsene",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "corimori Plüsch Hausschuhe Einhorn „Ruby“ Einheitsgr. 34-44",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
       "ersatz": [
         "B0DQWPZL6M"
       ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)",
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 24.99 €",
       "hinweis": "Schuhe: Größen wählt der Käufer auf der Seite."
     }
   },
@@ -2688,7 +2684,7 @@
     "gattung": "weihnachten-kleidung",
     "suchbegriff": "Weihnachtspullover LED",
     "haendler": "amazon",
-    "asin": "B08NGRSLNM",
+    "asin": "B0HMZM6RJG",
     "kategorie": "bekleidung",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -2763,17 +2759,15 @@
     },
     "freigabe": "Mo 2026-11-25 12:3x Claude-Chat (alle 30)",
     "angelegt": "2026-11-19",
-    "geaendert": "2026-11-25",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "JOYIN Damen-Weihnachtspullover mit LED-Beleuchtung, Lichterkette",
-      "gefunden_am": "2026-11-25",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B085SG3VKV"
-      ],
-      "geprueft_am": "2026-11-25",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "Mo 25.11.2026 16:25 im Hauptchat „Amazon-Engine“: „Alle passen“ (Antwort auf die Prüfliste mit 30 Links, weitergereicht von Claude Fable)",
+      "titel_gesehen": "Hässliche Weihnachtspullover LED Beleuchtung, Größe L",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 27.98 €",
       "hinweis": "UNSICHER: Damenmodell. Der Text richtet sich an alle."
     }
   },
@@ -3898,7 +3892,7 @@
     "gattung": "mikrowellen-reiniger",
     "suchbegriff": "Angry Mama Mikrowellenreiniger",
     "haendler": "amazon",
-    "asin": "B07CX6SX4L",
+    "asin": "B08PBHL6WT",
     "kategorie": "haushalt",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -3989,18 +3983,17 @@
       "bezug": "F-AE-20261206"
     },
     "angelegt": "2026-12-06",
-    "geaendert": "2026-12-06",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "Brainstream Angry Mama Microwave Cleaner, Green + Purple, Cleaning Figure for Microwave …",
-      "gefunden_am": "2026-12-06",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "4 Stücke Mikrowelle Reiniger Angry Mama, Cool Mama",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
       "ersatz": [
-        "B07PJRWDRZ",
-        "B0838KQRHQ"
+        "B07PJRWDRZ"
       ],
-      "geprueft_am": "2026-12-06",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261206",
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 15.99 €",
       "hinweis": "Viele Händler verkaufen dieselbe Figur; Farbe kann abweichen."
     }
   },
@@ -4121,7 +4114,7 @@
     "gattung": "schneemann-set",
     "suchbegriff": "Schneemann Set Hut Schal Karottennase",
     "haendler": "amazon",
-    "asin": "B0DLL2MB32",
+    "asin": "B07JBTFZVB",
     "kategorie": "outdoor",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -4212,18 +4205,15 @@
       "bezug": "F-AE-20261206"
     },
     "angelegt": "2026-12-06",
-    "geaendert": "2026-12-06",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "Marooma 16-teiliges Schneemann-Dekorationsset, Niedliches Schneemann-Bastelset, Lustiges Bau-Schneemann-Zubehör …",
-      "gefunden_am": "2026-12-06",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B07JBTFZVB",
-        "B0BFQHQ5Z3"
-      ],
-      "geprueft_am": "2026-12-06",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261206",
+      "titel_gesehen": "Amosfun 14pcs Schneemann Dekorieren Dressing Kits Hut Schal ",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 25.69 €",
       "hinweis": "Laut Suchtreffer 16 Teile mit Hut, Schal, Nase und Knöpfen; genaue Teile auf der Seite prüfen."
     }
   },
@@ -4456,7 +4446,7 @@
     "gattung": "katzen-fenster",
     "suchbegriff": "Katzen Fensterliege Saugnapf",
     "haendler": "amazon",
-    "asin": "B0BW5ZB43S",
+    "asin": "B0FP55V3V1",
     "kategorie": "haustier",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -4547,18 +4537,15 @@
       "bezug": "F-AE-20261206"
     },
     "angelegt": "2026-12-06",
-    "geaendert": "2026-12-06",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "SEELENTIER Cat Window Lounger Hammock Cat Bed Window Hammock for Cats up to 20 kg …",
-      "gefunden_am": "2026-12-06",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B0C2H7G254",
-        "B0CD3M5R2L"
-      ],
-      "geprueft_am": "2026-12-06",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261206",
+      "titel_gesehen": "CheerPals 62cm Fensterliege für Katzen mit Saugnäpfen, M",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 33.99 €",
       "hinweis": "Tragkraft je Modell unterschiedlich, laut Händler bis 20 kg; hält nur an glatten Scheiben."
     }
   },
@@ -5016,7 +5003,7 @@
     "gattung": "sushi-bazooka",
     "suchbegriff": "Sushi Bazooka Set",
     "haendler": "amazon",
-    "asin": "B0DPGSYW59",
+    "asin": "B0CP4XHC72",
     "kategorie": "kueche",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -5107,18 +5094,15 @@
       "bezug": "F-AE-20261220"
     },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-22",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "Pukpu Sushi Maker Bazooka 8-teilig – Sushi Set zum Selber Machen für Anfänger …",
-      "gefunden_am": "2026-12-20",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B0CP4XHC72",
-        "B0D3P6JC2W"
-      ],
-      "geprueft_am": "2026-12-22",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261220",
+      "titel_gesehen": "CHRI Sushi Maker Bazooka,Sushi Set zum Selber Machen mit Bam",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 12.99 €",
       "hinweis": "Set mit Rollmatte und weiterem Zubehör; im Text nur die Bazooka genannt."
     }
   },
@@ -5128,7 +5112,7 @@
     "gattung": "ruehr-becher",
     "suchbegriff": "selbstrührender Becher",
     "haendler": "amazon",
-    "asin": "B0D7CQMX2W",
+    "asin": "B0DRCMP578",
     "kategorie": "kueche",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -5219,18 +5203,15 @@
       "bezug": "F-AE-20261220"
     },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-22",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "Selbstrührender Becher, wiederaufladbarer, automatischer magnetischer selbstrührender Kaffeebecher …",
-      "gefunden_am": "2026-12-20",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B0BTT4KCRR",
-        "B0DRCMP578"
-      ],
-      "geprueft_am": "2026-12-22",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261220",
+      "titel_gesehen": "Nikou 380ml Selbstrührende Tasse,Magnetische Selbstrührende ",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 22.19 €",
       "hinweis": ""
     }
   },
@@ -5350,7 +5331,7 @@
     "gattung": "hoodie-decke",
     "suchbegriff": "Hoodie Decke",
     "haendler": "amazon",
-    "asin": "B0BBVLB9FQ",
+    "asin": "B093PHTM2N",
     "kategorie": "bekleidung",
     "preisklasse": "bis_40",
     "anlaesse": [
@@ -5440,18 +5421,15 @@
       "bezug": "F-AE-20261220"
     },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-22",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "JOJJJOJ Hoodie-Decke, übergroße Kapuzenpullover-Decke mit Riesentasche, Sherpa-Fleece …",
-      "gefunden_am": "2026-12-20",
-      "gefunden_ueber": "websuche",
-      "ersatz": [
-        "B0DL56H2JV",
-        "B0BKPY9FZ9"
-      ],
-      "geprueft_am": "2026-12-22",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261220",
+      "titel_gesehen": "BEDSURE Hoodie Decke mit Ärmeln - Grau 95x85cm",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
+      "ersatz": [],
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 19.99 €",
       "hinweis": "Es gibt viele Muster; das gefundene Modell ist bedruckt."
     }
   },
@@ -5461,7 +5439,7 @@
     "gattung": "fern-lampe",
     "suchbegriff": "Freundschaftslampe",
     "haendler": "amazon",
-    "asin": "B0C5WTJC4N",
+    "asin": "B0B4JWSVY5",
     "kategorie": "haushalt",
     "preisklasse": "ueber_80",
     "anlaesse": [
@@ -5551,18 +5529,17 @@
       "bezug": "F-AE-20261220"
     },
     "angelegt": "2026-12-20",
-    "geaendert": "2026-12-22",
+    "geaendert": "2026-12-27",
     "produkt": {
-      "titel_gesehen": "LuvLink Freundschaftslampe v2.0 – erweiterte WLAN-Reichweite – einfache Bluetooth-Einrichtung (2er-Set)",
-      "gefunden_am": "2026-12-20",
-      "gefunden_ueber": "websuche",
+      "titel_gesehen": "ZOCI VOCI Telepathie Freundschafts lampen – Langstrecken Wif",
+      "gefunden_am": "2026-12-24",
+      "gefunden_ueber": "keepa",
       "ersatz": [
-        "B0B4K1T1SY",
-        "B0B4JWSVY5"
+        "B0B4K1T1SY"
       ],
-      "geprueft_am": "2026-12-22",
-      "geprueft_von": "Mo",
-      "pruef_beleg": "F-AE-20261220",
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Claude im Auftrag von Mo",
+      "pruef_beleg": "Mo 19.12.2026 22:05 im Thread „Amazon-Links mit Keepa optimieren“: „Mach Du!!“; laut zentraler Keepa-Liste vom 2026-12-24 lieferbar, 89.00 €",
       "hinweis": "Preisklasse geschätzt; braucht WLAN an beiden Orten."
     }
   },
