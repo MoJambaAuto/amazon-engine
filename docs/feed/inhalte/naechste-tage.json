@@ -1,40 +1,6 @@
 {
-  "erzeugt": "2026-12-26T10:54:41.370Z",
+  "erzeugt": "2026-12-27T06:35:42.363Z",
   "tage": [
-    {
-      "datum": "2026-12-26",
-      "anlaesse": [
-        "weihnachten",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0315",
-        "t": "Was war dein schönstes Weihnachtsgeschenk – und von wem?"
-      },
-      "piek": {
-        "id": "pk-0072",
-        "c": "frage",
-        "t": "Frag {r} heute: „Welcher Moment an Weihnachten war dein schönster?“"
-      },
-      "wissen": {
-        "id": "wi-0088",
-        "t": "Aurorafalter-Raupen sitzen oft mit dem Rücken nach unten an ihrer Futterpflanze. Diese Haltung nehmen sie instinktiv ein – so sind sie besonders gut getarnt."
-      },
-      "quiz": {
-        "id": "qz-0091",
-        "w": 0,
-        "s": "Der Faulbaumbläuling hat eine Spannweite von mehr als vier Zentimetern.",
-        "x": "Er misst nur 20 bis 30 Millimeter."
-      },
-      "erinnerung": {
-        "id": "er-0031",
-        "t": "Weißt du noch unser erstes gemeinsames Weihnachten? Was war anders als sonst?"
-      },
-      "date": {
-        "id": "dt-0043",
-        "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
-      }
-    },
     {
       "datum": "2026-12-27",
       "anlaesse": [
@@ -464,6 +430,39 @@
       "erinnerung": {
         "id": "er-0231",
         "t": "Weißt du noch, was dir durch den Kopf ging, bevor du die wichtigsten Menschen in meinem Leben zum ersten Mal getroffen hast?"
+      },
+      "date": {
+        "id": "dt-0079",
+        "t": "Schlittenfahren, Schneemann bauen oder eine Runde durch den Winterwald."
+      }
+    },
+    {
+      "datum": "2027-01-09",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0057",
+        "t": "Wann hast du dich zuletzt um mich gesorgt?"
+      },
+      "piek": {
+        "id": "pk-0186",
+        "c": "frage",
+        "t": "Frag {r} heute nach einem Traum, den {r} noch nie erzählt hat."
+      },
+      "wissen": {
+        "id": "wi-0132",
+        "t": "Die Raupen des Hufeisenklee-Gelblings leben nur an Bunter Kronwicke und Hufeisenklee – daher sein Name."
+      },
+      "quiz": {
+        "id": "qz-0280",
+        "w": 1,
+        "s": "Im wissenschaftlichen Namen des Schönbären steckt eine „kleine Herrin“.",
+        "x": "Das bedeutet „dominula“."
+      },
+      "erinnerung": {
+        "id": "er-0144",
+        "t": "Weißt du noch, wie wir einmal fast etwas Wichtiges verpasst hätten?"
       },
       "date": {
         "id": "dt-0079",

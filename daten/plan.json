@@ -289,5 +289,12 @@
     "ton": "pruefend",
     "format": "steckbrief",
     "fassung": 0
+  },
+  "2027-01-09": {
+    "art": "fund",
+    "fund": "f-0057",
+    "ton": "trocken",
+    "format": "mini-geschichte",
+    "fassung": 0
   }
 }
