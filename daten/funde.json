@@ -6175,7 +6175,7 @@
       "kauf": 25,
       "grund": 70
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -6210,7 +6210,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -6218,9 +6222,9 @@
       "gefunden_am": "2026-12-27",
       "gefunden_ueber": "websuche",
       "ersatz": [],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": "Bisher kaum Käufermeinungen. Keine Ersatzseite mit beweglicher Zunge gefunden."
     }
   },
@@ -6279,7 +6283,7 @@
       "kauf": 25,
       "grund": 70
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -6314,7 +6318,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -6325,9 +6333,9 @@
         "B09RQ4JZS4",
         "B0BN61BPXC"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": ""
     }
   },
@@ -6386,7 +6394,7 @@
       "kauf": 19,
       "grund": 64
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -6421,7 +6429,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -6429,9 +6441,9 @@
       "gefunden_am": "2026-12-27",
       "gefunden_ueber": "websuche",
       "ersatz": [],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": "Die Ersatz-Seiten der Suche zeigen andere Figuren (Alien, Kamel) und passen nicht zum Bären."
     }
   },
@@ -6491,7 +6503,7 @@
       "kauf": 22,
       "grund": 62
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -6526,7 +6538,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -6537,9 +6553,9 @@
         "B088NPQY3L",
         "B0BWMHW5KC"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": "Farbe kann je nach Auswahl auf der Seite anders sein."
     }
   },
@@ -6598,7 +6614,7 @@
       "kauf": 25,
       "grund": 60
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -6633,7 +6649,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -6641,9 +6661,9 @@
       "gefunden_am": "2026-12-27",
       "gefunden_ueber": "websuche",
       "ersatz": [],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": "Auf der gefundenen Seite ist Größe 41 bis 46 voreingestellt; die kleinere Größe muss man dort auswählen."
     }
   },
@@ -6701,7 +6721,7 @@
       "kauf": 25,
       "grund": 60
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -6736,7 +6756,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -6747,9 +6771,9 @@
         "B08TQNMHVP",
         "B09B7JKZ85"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": ""
     }
   },
@@ -6808,7 +6832,7 @@
       "kauf": 25,
       "grund": 65
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -6843,7 +6867,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -6854,9 +6882,9 @@
         "B0CL97FHF5",
         "B097RD6KY4"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": ""
     }
   },
@@ -6915,7 +6943,7 @@
       "kauf": 19,
       "grund": 64
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -6950,7 +6978,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -6961,9 +6993,9 @@
         "B0G3Q7Z6F7",
         "B07GWGTPP5"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": "Käufer schreiben, dass Getränke damit eher lauwarm als heiß bleiben."
     }
   },
@@ -7022,7 +7054,7 @@
       "kauf": 19,
       "grund": 59
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -7057,7 +7089,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -7068,9 +7104,9 @@
         "B08M67L3XN",
         "B08LZ3P7CW"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": "Unsicher, ob die Zeituhr das Schloss öffnet oder nur klingelt. Der Text verspricht deshalb nichts dazu."
     }
   },
@@ -7129,7 +7165,7 @@
       "kauf": 25,
       "grund": 70
     },
-    "status": "vorschlag",
+    "status": "freigegeben",
     "paket": "KW-2026-53",
     "texte": {
       "web": {
@@ -7164,7 +7200,11 @@
         }
       ]
     },
-    "freigabe": "",
+    "freigabe": {
+      "von": "Mo",
+      "am": "2026-12-27",
+      "bezug": "F-AE-20261227"
+    },
     "angelegt": "2026-12-27",
     "geaendert": "2026-12-27",
     "produkt": {
@@ -7175,9 +7215,9 @@
         "B0BGNTN889",
         "B0FN78721T"
       ],
-      "geprueft_am": null,
-      "geprueft_von": null,
-      "pruef_beleg": null,
+      "geprueft_am": "2026-12-27",
+      "geprueft_von": "Mo",
+      "pruef_beleg": "F-AE-20261227",
       "hinweis": ""
     }
   }
