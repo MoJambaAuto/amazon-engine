@@ -1,0 +1,72 @@
+{
+  "quelle": "https://trends.google.com/trending/rss?geo=DE",
+  "abgerufen": "2026-12-27T09:51:20.376Z",
+  "eintraege": [
+    {
+      "titel": "wladimir putin",
+      "datum": "Sun, 27 Dec 2026 01:30:00 -0800"
+    },
+    {
+      "titel": "oliver pocher",
+      "datum": "Sun, 27 Dec 2026 01:30:00 -0800"
+    },
+    {
+      "titel": "are morde staffel 2",
+      "datum": "Sun, 27 Dec 2026 01:30:00 -0800"
+    },
+    {
+      "titel": "alica schmidt",
+      "datum": "Sun, 27 Dec 2026 01:20:00 -0800"
+    },
+    {
+      "titel": "kirche",
+      "datum": "Sun, 27 Dec 2026 01:20:00 -0800"
+    },
+    {
+      "titel": "sacha boey",
+      "datum": "Sun, 27 Dec 2026 01:10:00 -0800"
+    },
+    {
+      "titel": "musiala",
+      "datum": "Sun, 27 Dec 2026 01:10:00 -0800"
+    },
+    {
+      "titel": "u20 eishockey-wm",
+      "datum": "Sun, 27 Dec 2026 01:00:00 -0800"
+    },
+    {
+      "titel": "tadej pogačar",
+      "datum": "Sun, 27 Dec 2026 01:00:00 -0800"
+    },
+    {
+      "titel": "renovierung",
+      "datum": "Sun, 27 Dec 2026 00:50:00 -0800"
+    }
+  ],
+  "anlaesse_naechste_45_tage": [
+    {
+      "schluessel": "silvester",
+      "name": "Silvester",
+      "von": "2026-12-10",
+      "bis": "2026-12-31"
+    },
+    {
+      "schluessel": "winter",
+      "name": "Winter",
+      "von": "2026-12-01",
+      "bis": "2027-02-28"
+    },
+    {
+      "schluessel": "valentinstag",
+      "name": "Valentinstag",
+      "von": "2027-01-15",
+      "bis": "2027-02-14"
+    },
+    {
+      "schluessel": "karneval",
+      "name": "Karneval",
+      "von": "2027-01-10",
+      "bis": "2027-02-09"
+    }
+  ]
+}
