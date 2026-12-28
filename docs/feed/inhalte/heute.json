@@ -1,35 +1,35 @@
 {
-  "erzeugt": "2026-12-27T15:54:19.495Z",
-  "datum": "2026-12-27",
+  "erzeugt": "2026-12-28T06:35:12.071Z",
+  "datum": "2026-12-28",
   "anlaesse": [
     "silvester",
     "winter"
   ],
   "frage": {
-    "id": "fr-0318",
-    "t": "Was nimmst du aus diesem Jahr unbedingt mit?"
+    "id": "fr-0159",
+    "t": "Welcher Tag aus deiner Vergangenheit würdest du gern noch einmal erleben?"
   },
   "piek": {
-    "id": "pk-0223",
-    "c": "neu",
-    "t": "Schreibt heute einander drei Wünsche fürs neue Jahr auf und tauscht die Zettel."
+    "id": "pk-0140",
+    "c": "unaufgefordert",
+    "t": "Stell heute für {r} den Wecker auf eine schönere Weckmusik."
   },
   "wissen": {
-    "id": "wi-0062",
-    "t": "Der Grüne Zipfelfalter ist klein, schimmert grün und ist anspruchslos: Er kann sich von vielen verschiedenen Pflanzen ernähren."
+    "id": "wi-0036",
+    "t": "Der Schwalbenschwanz überwintert als Puppe, grau oder grün getarnt."
   },
   "quiz": {
-    "id": "qz-0043",
+    "id": "qz-0039",
     "w": 1,
-    "s": "Der Braune Bär leidet unter künstlichem Licht in der Nacht.",
-    "x": "Er ist ein Nachtfalter."
+    "s": "Beim Tagfalter-Monitoring wurden schon fast 4,4 Millionen Falter gezählt.",
+    "x": "Auf 1.620 Zählstrecken."
   },
   "erinnerung": {
-    "id": "er-0030",
-    "t": "Weißt du noch, was wir uns beim ersten gemeinsamen Jahreswechsel gewünscht haben?"
+    "id": "er-0104",
+    "t": "Weißt du noch die kleine Geste, die mir bei dir besonders geblieben ist?"
   },
   "date": {
-    "id": "dt-0043",
-    "t": "Gegenseitig die Haare machen oder frisieren – mit Spiegel und Musik."
+    "id": "dt-0007",
+    "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
   }
 }
