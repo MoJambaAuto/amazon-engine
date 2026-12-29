@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-0017",
+    "slug": "f-0017-pizza-socken-im-karton",
+    "datum": "2026-12-29",
+    "titel": "Pizza-Socken im Karton",
+    "text_h": "Pizza-Socken: verpackt wie zum Mitnehmen",
+    "text_p": "Socken, gefaltet und verpackt wie eine Pizza im Karton. Beim Öffnen wartet jeder auf den Duft – und bekommt Socken. Ein Geschenk für Pizza-Fans in der Wichtelrunde. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B0DLVTMKNL",
+    "link": "https://www.amazon.de/dp/B0DLVTMKNL/ref=nosim?tag=schmetterlingsfutter-21",
+    "anlaesse": [
+      "wichteln",
+      "geburtstag"
+    ],
+    "kategorie": "bekleidung"
+  },
+  {
     "id": "f-0023",
     "slug": "f-0023-einhorn-hausschuhe-fuer-erwachsene",
     "datum": "2026-12-28",

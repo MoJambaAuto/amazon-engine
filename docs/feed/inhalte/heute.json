@@ -1,32 +1,32 @@
 {
-  "erzeugt": "2026-12-28T12:57:19.854Z",
-  "datum": "2026-12-28",
+  "erzeugt": "2026-12-29T12:20:51.781Z",
+  "datum": "2026-12-29",
   "anlaesse": [
     "silvester",
     "winter"
   ],
   "frage": {
-    "id": "fr-0159",
-    "t": "Welcher Tag aus deiner Vergangenheit würdest du gern noch einmal erleben?"
+    "id": "fr-0104",
+    "t": "Was wollen wir im neuen Jahr zum ersten Mal zusammen machen?"
   },
   "piek": {
-    "id": "pk-0140",
-    "c": "unaufgefordert",
-    "t": "Stell heute für {r} den Wecker auf eine schönere Weckmusik."
+    "id": "pk-0073",
+    "c": "neu",
+    "t": "Schreibt heute zusammen auf, was ihr im neuen Jahr gemeinsam erleben wollt."
   },
   "wissen": {
-    "id": "wi-0036",
-    "t": "Der Schwalbenschwanz überwintert als Puppe, grau oder grün getarnt."
+    "id": "wi-0089",
+    "t": "Das Verbreitungsgebiet des Aurorafalters reicht von Europa bis nach Japan."
   },
   "quiz": {
-    "id": "qz-0039",
+    "id": "qz-0101",
     "w": 1,
-    "s": "Beim Tagfalter-Monitoring wurden schon fast 4,4 Millionen Falter gezählt.",
-    "x": "Auf 1.620 Zählstrecken."
+    "s": "Die Raupen des Großen Fuchses fressen vor allem Sal-Weide.",
+    "x": "Auch Zitterpappel und Apfelbaum stehen auf dem Speiseplan."
   },
   "erinnerung": {
-    "id": "er-0104",
-    "t": "Weißt du noch die kleine Geste, die mir bei dir besonders geblieben ist?"
+    "id": "er-0058",
+    "t": "Weißt du noch unsere erste gemeinsame Reise im Auto oder Zug? Was lief als Musik?"
   },
   "date": {
     "id": "dt-0007",

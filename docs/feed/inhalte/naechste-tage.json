@@ -1,40 +1,6 @@
 {
-  "erzeugt": "2026-12-28T12:57:19.854Z",
+  "erzeugt": "2026-12-29T12:20:51.781Z",
   "tage": [
-    {
-      "datum": "2026-12-28",
-      "anlaesse": [
-        "silvester",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0159",
-        "t": "Welcher Tag aus deiner Vergangenheit würdest du gern noch einmal erleben?"
-      },
-      "piek": {
-        "id": "pk-0140",
-        "c": "unaufgefordert",
-        "t": "Stell heute für {r} den Wecker auf eine schönere Weckmusik."
-      },
-      "wissen": {
-        "id": "wi-0036",
-        "t": "Der Schwalbenschwanz überwintert als Puppe, grau oder grün getarnt."
-      },
-      "quiz": {
-        "id": "qz-0039",
-        "w": 1,
-        "s": "Beim Tagfalter-Monitoring wurden schon fast 4,4 Millionen Falter gezählt.",
-        "x": "Auf 1.620 Zählstrecken."
-      },
-      "erinnerung": {
-        "id": "er-0104",
-        "t": "Weißt du noch die kleine Geste, die mir bei dir besonders geblieben ist?"
-      },
-      "date": {
-        "id": "dt-0007",
-        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
-      }
-    },
     {
       "datum": "2026-12-29",
       "anlaesse": [
@@ -466,6 +432,39 @@
       "date": {
         "id": "dt-0079",
         "t": "Schlittenfahren, Schneemann bauen oder eine Runde durch den Winterwald."
+      }
+    },
+    {
+      "datum": "2027-01-11",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0007",
+        "t": "Welches Lied erinnert dich an uns?"
+      },
+      "piek": {
+        "id": "pk-0026",
+        "c": "unaufgefordert",
+        "t": "Kümmer dich heute um eine Sache auf der Liste von {r}."
+      },
+      "wissen": {
+        "id": "wi-0006",
+        "t": "Wo viele verschiedene Falter fliegen, geht es der Landschaft meist gut. Schmetterlinge zeigen an, wie intakt ein Lebensraum ist."
+      },
+      "quiz": {
+        "id": "qz-0176",
+        "w": 0,
+        "s": "Der Gelbwürfelige Dickkopffalter fliegt vor allem im Oktober.",
+        "x": "Er fliegt etwa von Mitte Mai bis Juni."
+      },
+      "erinnerung": {
+        "id": "er-0080",
+        "t": "Weißt du noch, was wir an dem Tag trugen, als wir ein Foto gemacht haben, das wir lieben?"
+      },
+      "date": {
+        "id": "dt-0018",
+        "t": "Massage-Abend: Jeder bekommt zehn Minuten, mit Musik und warmen Händen."
       }
     }
   ]
