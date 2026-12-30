@@ -1,40 +1,6 @@
 {
-  "erzeugt": "2026-12-29T12:20:51.781Z",
+  "erzeugt": "2026-12-30T11:46:38.814Z",
   "tage": [
-    {
-      "datum": "2026-12-29",
-      "anlaesse": [
-        "silvester",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0104",
-        "t": "Was wollen wir im neuen Jahr zum ersten Mal zusammen machen?"
-      },
-      "piek": {
-        "id": "pk-0073",
-        "c": "neu",
-        "t": "Schreibt heute zusammen auf, was ihr im neuen Jahr gemeinsam erleben wollt."
-      },
-      "wissen": {
-        "id": "wi-0089",
-        "t": "Das Verbreitungsgebiet des Aurorafalters reicht von Europa bis nach Japan."
-      },
-      "quiz": {
-        "id": "qz-0101",
-        "w": 1,
-        "s": "Die Raupen des Großen Fuchses fressen vor allem Sal-Weide.",
-        "x": "Auch Zitterpappel und Apfelbaum stehen auf dem Speiseplan."
-      },
-      "erinnerung": {
-        "id": "er-0058",
-        "t": "Weißt du noch unsere erste gemeinsame Reise im Auto oder Zug? Was lief als Musik?"
-      },
-      "date": {
-        "id": "dt-0007",
-        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
-      }
-    },
     {
       "datum": "2026-12-30",
       "anlaesse": [
@@ -461,6 +427,39 @@
       "erinnerung": {
         "id": "er-0080",
         "t": "Weißt du noch, was wir an dem Tag trugen, als wir ein Foto gemacht haben, das wir lieben?"
+      },
+      "date": {
+        "id": "dt-0018",
+        "t": "Massage-Abend: Jeder bekommt zehn Minuten, mit Musik und warmen Händen."
+      }
+    },
+    {
+      "datum": "2027-01-12",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0285",
+        "t": "Was würdest du gern von mir über meine Kindheit wissen?"
+      },
+      "piek": {
+        "id": "pk-0164",
+        "c": "dankbar",
+        "t": "Danke {r} heute dafür, dass {r} dich auch an schlechten Tagen mag."
+      },
+      "wissen": {
+        "id": "wi-0133",
+        "t": "Die Goldene Acht hat viele Namen, zum Beispiel Kleines Posthörnchen, Weißklee-Gelbling oder Gelber Heufalter."
+      },
+      "quiz": {
+        "id": "qz-0137",
+        "w": 0,
+        "s": "Das Große Ochsenauge ist eine Libelle.",
+        "x": "Es ist ein Tagfalter mit einem Augenfleck auf jedem Vorderflügel."
+      },
+      "erinnerung": {
+        "id": "er-0177",
+        "t": "Weißt du noch, wie wir einmal klatschnass irgendwo angekommen sind?"
       },
       "date": {
         "id": "dt-0018",

@@ -1,32 +1,32 @@
 {
-  "erzeugt": "2026-12-29T12:20:51.781Z",
-  "datum": "2026-12-29",
+  "erzeugt": "2026-12-30T11:46:38.814Z",
+  "datum": "2026-12-30",
   "anlaesse": [
     "silvester",
     "winter"
   ],
   "frage": {
-    "id": "fr-0104",
-    "t": "Was wollen wir im neuen Jahr zum ersten Mal zusammen machen?"
+    "id": "fr-0317",
+    "t": "Was war für dich der schönste Moment des vergangenen Jahres?"
   },
   "piek": {
-    "id": "pk-0073",
-    "c": "neu",
-    "t": "Schreibt heute zusammen auf, was ihr im neuen Jahr gemeinsam erleben wollt."
+    "id": "pk-0004",
+    "c": "aufmerksamkeit",
+    "t": "Schick {r} heute ein Lied, das dich an {r} erinnert."
   },
   "wissen": {
-    "id": "wi-0089",
-    "t": "Das Verbreitungsgebiet des Aurorafalters reicht von Europa bis nach Japan."
+    "id": "wi-0098",
+    "t": "Sehr junge C-Falter-Raupen tragen lange Härchen. Erst die älteren haben Dornen."
   },
   "quiz": {
-    "id": "qz-0101",
-    "w": 1,
-    "s": "Die Raupen des Großen Fuchses fressen vor allem Sal-Weide.",
-    "x": "Auch Zitterpappel und Apfelbaum stehen auf dem Speiseplan."
+    "id": "qz-0033",
+    "w": 0,
+    "s": "Tagpfauenaugen gibt es in Deutschland nur im Flachland.",
+    "x": "Man findet sie bis in die Gipfellagen der Mittelgebirge."
   },
   "erinnerung": {
-    "id": "er-0058",
-    "t": "Weißt du noch unsere erste gemeinsame Reise im Auto oder Zug? Was lief als Musik?"
+    "id": "er-0042",
+    "t": "Weißt du noch, welches Essen wir nie vergessen werden?"
   },
   "date": {
     "id": "dt-0007",
