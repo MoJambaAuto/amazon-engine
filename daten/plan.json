@@ -313,5 +313,12 @@
     "ton": "trocken",
     "format": "urteil",
     "fassung": 0
+  },
+  "2027-01-13": {
+    "art": "fund",
+    "fund": "f-0067",
+    "ton": "pruefend",
+    "format": "urteil",
+    "fassung": 0
   }
 }

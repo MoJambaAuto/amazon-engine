@@ -1,32 +1,32 @@
 {
-  "erzeugt": "2026-12-30T11:46:38.814Z",
-  "datum": "2026-12-30",
+  "erzeugt": "2026-12-31T06:36:03.394Z",
+  "datum": "2026-12-31",
   "anlaesse": [
     "silvester",
     "winter"
   ],
   "frage": {
-    "id": "fr-0317",
-    "t": "Was war für dich der schönste Moment des vergangenen Jahres?"
+    "id": "fr-0106",
+    "t": "Wofür bist du in diesem Jahr am dankbarsten?"
   },
   "piek": {
-    "id": "pk-0004",
+    "id": "pk-0075",
     "c": "aufmerksamkeit",
-    "t": "Schick {r} heute ein Lied, das dich an {r} erinnert."
+    "t": "Küss {r} heute um Mitternacht, als wäre es das erste Mal."
   },
   "wissen": {
-    "id": "wi-0098",
-    "t": "Sehr junge C-Falter-Raupen tragen lange Härchen. Erst die älteren haben Dornen."
+    "id": "wi-0142",
+    "t": "Die Raupen des Brombeer-Zipfelfalters fressen unter anderem Färber-Ginster, Heidelbeere und Fingerkräuter."
   },
   "quiz": {
-    "id": "qz-0033",
+    "id": "qz-0124",
     "w": 0,
-    "s": "Tagpfauenaugen gibt es in Deutschland nur im Flachland.",
-    "x": "Man findet sie bis in die Gipfellagen der Mittelgebirge."
+    "s": "Der Baum-Weißling fliegt in drei Generationen pro Jahr.",
+    "x": "Es gibt nur eine Generation, etwa von Mitte Mai bis Ende Juli."
   },
   "erinnerung": {
-    "id": "er-0042",
-    "t": "Weißt du noch, welches Essen wir nie vergessen werden?"
+    "id": "er-0030",
+    "t": "Weißt du noch, was wir uns beim ersten gemeinsamen Jahreswechsel gewünscht haben?"
   },
   "date": {
     "id": "dt-0007",
