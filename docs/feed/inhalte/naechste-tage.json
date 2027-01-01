@@ -1,40 +1,6 @@
 {
-  "erzeugt": "2026-12-31T12:09:30.404Z",
+  "erzeugt": "2027-01-01T06:35:47.421Z",
   "tage": [
-    {
-      "datum": "2026-12-31",
-      "anlaesse": [
-        "silvester",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0106",
-        "t": "Wofür bist du in diesem Jahr am dankbarsten?"
-      },
-      "piek": {
-        "id": "pk-0075",
-        "c": "aufmerksamkeit",
-        "t": "Küss {r} heute um Mitternacht, als wäre es das erste Mal."
-      },
-      "wissen": {
-        "id": "wi-0142",
-        "t": "Die Raupen des Brombeer-Zipfelfalters fressen unter anderem Färber-Ginster, Heidelbeere und Fingerkräuter."
-      },
-      "quiz": {
-        "id": "qz-0124",
-        "w": 0,
-        "s": "Der Baum-Weißling fliegt in drei Generationen pro Jahr.",
-        "x": "Es gibt nur eine Generation, etwa von Mitte Mai bis Ende Juli."
-      },
-      "erinnerung": {
-        "id": "er-0030",
-        "t": "Weißt du noch, was wir uns beim ersten gemeinsamen Jahreswechsel gewünscht haben?"
-      },
-      "date": {
-        "id": "dt-0007",
-        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
-      }
-    },
     {
       "datum": "2027-01-01",
       "anlaesse": [
@@ -459,6 +425,39 @@
       "erinnerung": {
         "id": "er-0352",
         "t": "Weißt du noch, welche Mütze oder welcher Schal von mir dir besser stand als mir?"
+      },
+      "date": {
+        "id": "dt-0018",
+        "t": "Massage-Abend: Jeder bekommt zehn Minuten, mit Musik und warmen Händen."
+      }
+    },
+    {
+      "datum": "2027-01-14",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0264",
+        "t": "Welche Überraschung würdest du dir von mir wünschen – klein oder groß?"
+      },
+      "piek": {
+        "id": "pk-0043",
+        "c": "frage",
+        "t": "Frag {r} heute: „Was ist dir gerade wichtig, worüber wir nie reden?“"
+      },
+      "wissen": {
+        "id": "wi-0213",
+        "t": "Der Trauermantel hat samtig-braune Flügel mit hellgelbem Rand und bis zu sieben Zentimeter Spannweite."
+      },
+      "quiz": {
+        "id": "qz-0087",
+        "w": 0,
+        "s": "Distelfalter-Raupen fressen ausschließlich Disteln.",
+        "x": "Oft sitzen sie an der Großen Brennnessel. Auch Wegerich und Malvengewächse stehen auf dem Speiseplan."
+      },
+      "erinnerung": {
+        "id": "er-0234",
+        "t": "Weißt du noch, wann du mir zum ersten Mal den Ort gezeigt hast, an dem du aufgewachsen bist?"
       },
       "date": {
         "id": "dt-0018",

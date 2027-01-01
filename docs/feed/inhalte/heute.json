@@ -1,28 +1,28 @@
 {
-  "erzeugt": "2026-12-31T12:09:30.404Z",
-  "datum": "2026-12-31",
+  "erzeugt": "2027-01-01T06:35:47.421Z",
+  "datum": "2027-01-01",
   "anlaesse": [
     "silvester",
     "winter"
   ],
   "frage": {
-    "id": "fr-0106",
-    "t": "Wofür bist du in diesem Jahr am dankbarsten?"
+    "id": "fr-0319",
+    "t": "Was soll im neuen Jahr leichter werden?"
   },
   "piek": {
-    "id": "pk-0075",
-    "c": "aufmerksamkeit",
-    "t": "Küss {r} heute um Mitternacht, als wäre es das erste Mal."
+    "id": "pk-0222",
+    "c": "dankbar",
+    "t": "Schreib {r} heute einen Dank für das vergangene Jahr auf eine Karte."
   },
   "wissen": {
-    "id": "wi-0142",
-    "t": "Die Raupen des Brombeer-Zipfelfalters fressen unter anderem Färber-Ginster, Heidelbeere und Fingerkräuter."
+    "id": "wi-0078",
+    "t": "Ein Zitronenfalter hat 50 bis 60 Millimeter Flügelspannweite."
   },
   "quiz": {
-    "id": "qz-0124",
-    "w": 0,
-    "s": "Der Baum-Weißling fliegt in drei Generationen pro Jahr.",
-    "x": "Es gibt nur eine Generation, etwa von Mitte Mai bis Ende Juli."
+    "id": "qz-0079",
+    "w": 1,
+    "s": "C-Falter überwintern als erwachsene Falter.",
+    "x": "Es sind Tiere der zweiten Generation mit eher dunklen Flügelunterseiten."
   },
   "erinnerung": {
     "id": "er-0030",

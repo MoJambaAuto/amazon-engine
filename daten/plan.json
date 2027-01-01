@@ -320,5 +320,12 @@
     "ton": "pruefend",
     "format": "urteil",
     "fassung": 0
+  },
+  "2027-01-14": {
+    "art": "fund",
+    "fund": "f-0070",
+    "ton": "begeistert",
+    "format": "papillon-spricht",
+    "fassung": 0
   }
 }

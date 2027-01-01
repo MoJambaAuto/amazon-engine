@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-0002",
+    "slug": "f-0002-toiletten-golf",
+    "datum": "2027-01-01",
+    "titel": "Toiletten-Golf",
+    "text_h": "Toiletten-Golf: Putten auf dem stillen Örtchen",
+    "text_p": "Putting-Grün, Schläger und Bälle für das stille Örtchen. Golf dort, wo man ohnehin sitzt. Für alle, die keine Minute ungenutzt lassen wollen. Der Knopf führt direkt zum Produkt bei Amazon.",
+    "asin": "B0CW9HMLQD",
+    "link": "https://www.amazon.de/dp/B0CW9HMLQD/ref=nosim?tag=schmetterlingsfutter-21",
+    "anlaesse": [
+      "wichteln",
+      "vatertag"
+    ],
+    "kategorie": "spielwaren"
+  },
+  {
     "id": "f-0045",
     "slug": "f-0045-vokuhila-peruecke",
     "datum": "2026-12-31",
