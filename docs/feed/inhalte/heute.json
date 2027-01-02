@@ -1,32 +1,31 @@
 {
-  "erzeugt": "2027-01-01T12:38:49.724Z",
-  "datum": "2027-01-01",
+  "erzeugt": "2027-01-02T06:34:59.731Z",
+  "datum": "2027-01-02",
   "anlaesse": [
-    "silvester",
     "winter"
   ],
   "frage": {
-    "id": "fr-0319",
-    "t": "Was soll im neuen Jahr leichter werden?"
+    "id": "fr-0072",
+    "t": "Was brauchst du, wenn du traurig bist?"
   },
   "piek": {
-    "id": "pk-0222",
-    "c": "dankbar",
-    "t": "Schreib {r} heute einen Dank für das vergangene Jahr auf eine Karte."
+    "id": "pk-0122",
+    "c": "aufmerksamkeit",
+    "t": "Schau heute mit {r} zusammen aus dem Fenster und sagt euch, was ihr seht."
   },
   "wissen": {
-    "id": "wi-0078",
-    "t": "Ein Zitronenfalter hat 50 bis 60 Millimeter Flügelspannweite."
+    "id": "wi-0066",
+    "t": "Der Große Fuchs ist in Deutschland langfristig sehr stark zurückgegangen."
   },
   "quiz": {
-    "id": "qz-0079",
-    "w": 1,
-    "s": "C-Falter überwintern als erwachsene Falter.",
-    "x": "Es sind Tiere der zweiten Generation mit eher dunklen Flügelunterseiten."
+    "id": "qz-0010",
+    "w": 0,
+    "s": "Der Schwalbenschwanz ist in Deutschland vom Aussterben bedroht.",
+    "x": "Er gilt nicht mehr als gefährdet, der Bestand hat sich erholt."
   },
   "erinnerung": {
-    "id": "er-0030",
-    "t": "Weißt du noch, was wir uns beim ersten gemeinsamen Jahreswechsel gewünscht haben?"
+    "id": "er-0102",
+    "t": "Weißt du noch, wie wir zusammen etwas Neues gelernt haben?"
   },
   "date": {
     "id": "dt-0007",

@@ -1,40 +1,6 @@
 {
-  "erzeugt": "2027-01-01T12:38:49.724Z",
+  "erzeugt": "2027-01-02T06:34:59.731Z",
   "tage": [
-    {
-      "datum": "2027-01-01",
-      "anlaesse": [
-        "silvester",
-        "winter"
-      ],
-      "frage": {
-        "id": "fr-0319",
-        "t": "Was soll im neuen Jahr leichter werden?"
-      },
-      "piek": {
-        "id": "pk-0222",
-        "c": "dankbar",
-        "t": "Schreib {r} heute einen Dank für das vergangene Jahr auf eine Karte."
-      },
-      "wissen": {
-        "id": "wi-0078",
-        "t": "Ein Zitronenfalter hat 50 bis 60 Millimeter Flügelspannweite."
-      },
-      "quiz": {
-        "id": "qz-0079",
-        "w": 1,
-        "s": "C-Falter überwintern als erwachsene Falter.",
-        "x": "Es sind Tiere der zweiten Generation mit eher dunklen Flügelunterseiten."
-      },
-      "erinnerung": {
-        "id": "er-0030",
-        "t": "Weißt du noch, was wir uns beim ersten gemeinsamen Jahreswechsel gewünscht haben?"
-      },
-      "date": {
-        "id": "dt-0007",
-        "t": "Zeitkapsel: Jeder schreibt einen Brief an euch beide in einem Jahr. Verschließen und wegstellen."
-      }
-    },
     {
       "datum": "2027-01-02",
       "anlaesse": [
@@ -458,6 +424,39 @@
       "erinnerung": {
         "id": "er-0234",
         "t": "Weißt du noch, wann du mir zum ersten Mal den Ort gezeigt hast, an dem du aufgewachsen bist?"
+      },
+      "date": {
+        "id": "dt-0018",
+        "t": "Massage-Abend: Jeder bekommt zehn Minuten, mit Musik und warmen Händen."
+      }
+    },
+    {
+      "datum": "2027-01-15",
+      "anlaesse": [
+        "winter"
+      ],
+      "frage": {
+        "id": "fr-0008",
+        "t": "Was möchtest du unbedingt noch mit mir erleben?"
+      },
+      "piek": {
+        "id": "pk-0329",
+        "c": "neu",
+        "t": "Schreibt heute eine Liste der fünf besten Orte zum Küssen in eurer Umgebung – und testet einen."
+      },
+      "wissen": {
+        "id": "wi-0212",
+        "t": "Das Kleine Wiesenvögelchen heißt auch Kleiner Heufalter. Seine Raupen fressen verschiedene Gräser."
+      },
+      "quiz": {
+        "id": "qz-0254",
+        "w": 0,
+        "s": "Die meisten heimischen Tagfalter überwintern als fertiger Falter.",
+        "x": "Das schaffen nur sieben Arten. Die anderen überwintern als Ei, Raupe oder Puppe oder ziehen nach Süden."
+      },
+      "erinnerung": {
+        "id": "er-0006",
+        "t": "Weißt du noch unseren ersten gemeinsamen Urlaub? Was war das Schönste daran?"
       },
       "date": {
         "id": "dt-0018",
